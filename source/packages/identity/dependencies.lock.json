@@ -1,0 +1,29 @@
+{
+  "schema": "building-carbon-identity-dependencies/0.1",
+  "crypto_backend": "OpenSSL >= 3.0; system development dependency, runtime version recorded by tests",
+  "json_boundary": "Jansson stays inside libjwt; application JSON uses existing yyjson/contracts",
+  "network_inside_libjwt": false,
+  "jansson_linkage": "static PIC, hidden inside libjwt.so with --exclude-libs,ALL; no global Jansson SONAME shadowing",
+  "additional_native_dependencies": [
+    {
+      "name": "jansson",
+      "version": "2.15.1",
+      "archive": "jansson-2.15.1.tar.gz",
+      "source_dir": "jansson-2.15.1",
+      "url": "https://github.com/akheron/jansson/releases/download/v2.15.1/jansson-2.15.1.tar.gz",
+      "sha256": "0c7114dc0b2d22a670724a1f95922029d7077c19dbf79a584cb8084d2f267f2f",
+      "digest_source": "https://api.github.com/repos/akheron/jansson/releases/tags/v2.15.1",
+      "license": "MIT"
+    },
+    {
+      "name": "libjwt",
+      "version": "3.6.1",
+      "archive": "libjwt-3.6.1.tar.xz",
+      "source_dir": "libjwt-3.6.1",
+      "url": "https://github.com/benmcollins/libjwt/releases/download/v3.6.1/libjwt-3.6.1.tar.xz",
+      "sha256": "4bfa88be3b396f8ba9315c5ed82f6ae4a60b29e9775524a1a8024a618201c1f1",
+      "digest_source": "https://api.github.com/repos/benmcollins/libjwt/releases/tags/v3.6.1",
+      "license": "MPL-2.0"
+    }
+  ]
+}

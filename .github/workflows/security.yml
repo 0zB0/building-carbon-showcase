@@ -1,0 +1,53 @@
+name: Security review
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  schedule:
+    - cron: '37 5 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  security:
+    name: Export security checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+      - name: Audit npm lockfile
+        run: npm audit --package-lock-only --ignore-scripts --audit-level=moderate
+      - name: Scan tracked source, archives and Git history for secrets
+        run: |
+          set -euo pipefail
+          scan_dir=$(mktemp -d)
+          trap 'rm -rf "$scan_dir"' EXIT
+          archive="$scan_dir/gitleaks.tar.gz"
+          curl --silent --show-error --fail --location --retry 3 \
+            'https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_linux_x64.tar.gz' \
+            --output "$archive"
+          echo "551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb  $archive" | sha256sum --check
+          tar -xzf "$archive" -C "$scan_dir" gitleaks
+          "$scan_dir/gitleaks" git --redact --no-banner
+          "$scan_dir/gitleaks" dir --max-archive-depth 2 --redact --no-banner
+      - name: Inspect code for security findings
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          set -euo pipefail
+          image='semgrep/semgrep@sha256:6b9720fe4840fd9469f9189ce61a8cfa5ff6200c786e7ef5a822c3ec58f880c8'
+          args=(--config p/security-audit --config p/owasp-top-ten --config p/c
+                --metrics off --disable-version-check --exclude validators.generated.mjs)
+          if [[ -n "$BASE_SHA" ]]; then
+            args+=(--baseline-commit "$BASE_SHA" --error)
+          fi
+          docker run --rm --volume "$PWD:/src" --workdir /src \
+            --env GIT_CONFIG_COUNT=1 --env GIT_CONFIG_KEY_0=safe.directory \
+            --env GIT_CONFIG_VALUE_0=/src --entrypoint semgrep "$image" scan "${args[@]}"

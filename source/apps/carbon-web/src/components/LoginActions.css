@@ -1,0 +1,42 @@
+.connection-actions.login-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 176px minmax(0, 1fr);
+  align-items: center;
+  gap: 24px;
+}
+.login-layout > .button {
+  width: 100%;
+  justify-content: center;
+  white-space: normal;
+  text-align: center;
+}
+.login-qr {
+  display: block;
+  border-radius: 6px;
+  background: #fff;
+  line-height: 0;
+}
+.login-qr img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+}
+@media (max-width: 540px) {
+  .connection-screen.connection-minimal {
+    padding: 24px 16px;
+  }
+  .connection-minimal .connection-panel {
+    padding: 24px 16px;
+  }
+  .connection-actions.login-layout {
+    grid-template-columns: minmax(0, 1fr) clamp(96px, 30vw, 144px) minmax(0, 1fr);
+    gap: 8px;
+  }
+  .connection-actions.login-layout > .button {
+    min-height: 44px;
+    padding: 8px 6px;
+    font-size: 13px;
+    line-height: 1.4;
+  }
+}

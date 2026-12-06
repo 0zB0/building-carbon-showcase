@@ -1,0 +1,57 @@
+{
+  "lock_version": "1.0.0",
+  "verified_on": "2026-11-06",
+  "dependencies": [
+    {
+      "name": "pdfium-linux-x64",
+      "version": "158.0.8125.0",
+      "archive": "pdfium-linux-x64.tgz",
+      "url": "https://github.com/bblanchon/pdfium-binaries/releases/download/chromium/8125/pdfium-linux-x64.tgz",
+      "sha256": "e1c3ce6e270cb5e0c20816b379ad9f2c1309972697c505f508de92bf5e7d6659",
+      "digest_provenance": "Publisher release asset SHA-256 from GitHub release API independently compared to downloaded bytes; Sigstore attestation retained, cryptographic attestation verification not claimed",
+      "maximum_archive_bytes": 16777216
+    },
+    {
+      "name": "pdfium-linux-musl-x64",
+      "version": "158.0.8125.0",
+      "archive": "pdfium-linux-musl-x64.tgz",
+      "url": "https://github.com/bblanchon/pdfium-binaries/releases/download/chromium/8125/pdfium-linux-musl-x64.tgz",
+      "sha256": "280e965dd262d22e7c34e5eda1052a072553db50fa4e92be3399ac484e43eb39",
+      "digest_provenance": "Publisher release asset SHA-256 from GitHub release API",
+      "maximum_archive_bytes": 16777216
+    },
+    {
+      "name": "pdfium-attestation",
+      "version": "chromium/8125",
+      "archive": "pdfium-attestation.json",
+      "url": "https://github.com/bblanchon/pdfium-binaries/releases/download/chromium/8125/pdfium-attestation.json",
+      "sha256": "a0964f520afc57593d285b081e23e401169cc42234f2d14f5bdb4a3add08c9b9",
+      "maximum_archive_bytes": 1048576
+    },
+    {
+      "name": "IfcOpenShell",
+      "version": "0.9.0post1",
+      "tag": "ifcopenshell-python-0.9.0post1",
+      "commit": "2744f8426bdef98a486406628a121298a5479690",
+      "archive": "IfcOpenShell-0.9.0post1.tar.gz",
+      "url": "https://codeload.github.com/IfcOpenShell/IfcOpenShell/tar.gz/refs/tags/ifcopenshell-python-0.9.0post1",
+      "sha256": "2776eef7ddc0137df317f0294623523dc4ccdaba468c172232cfdda13f4e912a",
+      "digest_provenance": "Locally measured HTTPS upstream source archive; tag commit independently read from upstream Git refs API; no upstream archive signature claimed",
+      "maximum_archive_bytes": 268435456,
+      "build_profile": "Shared IfcParse and native schema plugins IFC2X3/IFC4 only; no Python, geometry kernels, converter, database backends, network or AI"
+    },
+    {
+      "name": "Boost",
+      "version": "1.89.0",
+      "archive": "boost_1_89_0.tar.bz2",
+      "url": "https://archives.boost.io/release/1.89.0/source/boost_1_89_0.tar.bz2",
+      "sha256": "85a33fa22621b4f314f8e85e1a5e2a9363d22e4f4992925d4bb3bc631b5a0c7a",
+      "digest_provenance": "Independently compared upstream boost_1_89_0.tar.bz2.json SHA-256",
+      "maximum_archive_bytes": 268435456,
+      "build_profile": "Headers only, used by native IfcParse source; no host installation"
+    }
+  ],
+  "runtime_dependencies": ["yyjson 0.13.0 from the existing native prefix", "OpenSSL >=3.0 Crypto", "C++17 standard library for isolated IFC helper only"],
+  "separate_ocr_dependency_lock": "ocr-dependencies.lock.json",
+  "unimplemented_capabilities": ["IFC geometry/tessellation and opening subtraction", "IFC4X3 gold acceptance", "automatic normalized or accepted EPD/quantity observations", "IFCZIP decompression in this parser protocol"]
+}

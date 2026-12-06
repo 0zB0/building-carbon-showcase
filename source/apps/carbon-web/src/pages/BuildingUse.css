@@ -1,0 +1,44 @@
+.building-use-section {
+  margin-block: 16px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.building-use-section > summary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 18px 20px;
+  cursor: pointer;
+  list-style: none;
+  font-weight: 600;
+}
+
+.building-use-section > summary::-webkit-details-marker {
+  display: none;
+}
+
+.building-use-section > summary > svg:first-child {
+  color: var(--primary);
+  flex: none;
+}
+
+.building-use-section > summary > svg:last-child {
+  margin-left: auto;
+  flex: none;
+}
+
+.building-use-section[open] > summary > svg:last-child {
+  transform: rotate(180deg);
+}
+
+.building-use-section > summary:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.building-use-content {
+  padding: 0 20px 20px;
+  min-width: 0;
+}

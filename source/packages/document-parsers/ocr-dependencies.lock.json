@@ -1,0 +1,61 @@
+{
+  "lock_version": "1.0.0",
+  "verified_on": "2026-11-06",
+  "dependencies": [
+    {
+      "name": "Tesseract",
+      "version": "5.5.4",
+      "archive": "tesseract-5.5.4.tar.gz",
+      "url": "https://codeload.github.com/tesseract-ocr/tesseract/tar.gz/refs/tags/5.5.4",
+      "sha256": "a8dbf8b8c8ee427ff6ad1d99116502feaf59440af1adb893caf60a6576826cf4",
+      "maximum_archive_bytes": 33554432,
+      "digest_provenance": "Locally measured exact upstream HTTPS bytes; no signature verification claimed",
+      "commit": "7e548e6eff172f38f97664afe7f7ce40db36c8d6"
+    },
+    {
+      "name": "Leptonica",
+      "version": "1.87.0",
+      "archive": "leptonica-1.87.0.tar.gz",
+      "url": "https://github.com/DanBloomberg/leptonica/releases/download/1.87.0/leptonica-1.87.0.tar.gz",
+      "sha256": "c73363397f96eb1295602bf44d708a994ad42046c791bf03ea0505d829bdb6a7",
+      "maximum_archive_bytes": 33554432,
+      "digest_provenance": "GitHub publisher release asset SHA-256",
+      "commit": "13275a278eb55b5746e33f95fbf5a2c8f604b3ab"
+    },
+    {
+      "name": "tessdata-fast-eng",
+      "version": "87416418657359cb625c412a48b6e1d6d41c29bd",
+      "archive": "eng.traineddata",
+      "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/87416418657359cb625c412a48b6e1d6d41c29bd/eng.traineddata",
+      "sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2",
+      "maximum_archive_bytes": 33554432,
+      "digest_provenance": "Locally measured exact upstream HTTPS bytes; no signature verification claimed"
+    },
+    {
+      "name": "tessdata-fast-slv",
+      "version": "87416418657359cb625c412a48b6e1d6d41c29bd",
+      "archive": "slv.traineddata",
+      "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/87416418657359cb625c412a48b6e1d6d41c29bd/slv.traineddata",
+      "sha256": "b937632c17ce5fdf20535d25feec044da10a0c4c8234f4302d5606fd671cf60d",
+      "maximum_archive_bytes": 33554432,
+      "digest_provenance": "Locally measured exact upstream HTTPS bytes; no signature verification claimed"
+    },
+    {
+      "name": "tessdata-fast-license",
+      "version": "87416418657359cb625c412a48b6e1d6d41c29bd",
+      "archive": "tessdata-fast-LICENSE",
+      "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/87416418657359cb625c412a48b6e1d6d41c29bd/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "maximum_archive_bytes": 65536,
+      "digest_provenance": "Locally measured exact upstream HTTPS license bytes"
+    }
+  ],
+  "runtime_profile": {
+    "languages": "eng+slv",
+    "engine_mode": "LSTM_ONLY",
+    "network": false,
+    "openmp": false,
+    "image_file_codecs": false,
+    "numeric_acceptance": false
+  }
+}

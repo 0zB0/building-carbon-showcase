@@ -1,0 +1,19 @@
+title = "Building Carbon review export"
+[extend]
+useDefault = true
+
+[[rules]]
+id = "generic-api-key"
+  [[rules.allowlists]]
+  description = "Generated validator compares literal JSON property names, not credentials"
+  condition = "AND"
+  paths = ['''source/apps/carbon-web/src/api/validators\.generated\.mjs$''']
+  regexTarget = "secret"
+  regexes = ['''^(?:absolute_kgco2e|result_kgco2e)$''']
+
+  [[rules.allowlists]]
+  description = "Verification checklist prose about login/logout acceptance"
+  condition = "AND"
+  paths = ['''source/apps/carbon-web/tools/verify_frontend\.py$''']
+  regexTarget = "line"
+  regexes = ['''^\s*"Real configured Keycloak login, logout/expiry and project-role acceptance\.",$''']

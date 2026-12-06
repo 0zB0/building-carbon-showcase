@@ -1,0 +1,26 @@
+.table-mobile-list {
+  display: none;
+}
+@media (max-width: 760px) {
+  .data-table[data-mobile-cards] > .table-scroll {
+    display: none;
+  }
+  .data-table[data-mobile-cards] > .table-mobile-list {
+    display: block;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .table-mobile-list > li {
+    min-width: 0;
+    padding: 16px;
+    border-bottom: 1px solid var(--border);
+  }
+  .table-mobile-list > li:last-child {
+    border-bottom: 0;
+  }
+  .table-mobile-list > .table-mobile-empty {
+    padding: 24px 16px;
+    color: var(--muted);
+  }
+}

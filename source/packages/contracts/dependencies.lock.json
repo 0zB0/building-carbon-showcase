@@ -1,0 +1,17 @@
+{
+  "lock_version": "1.0.0",
+  "scope": "contract_and_decimal_foundation_not_full_product",
+  "established_native_lock": "../../native-smoke/dependencies.lock.json",
+  "additional_native_dependencies": [
+    {
+      "name": "pcre2",
+      "version": "10.49",
+      "archive": "pcre2-10.49.tar.gz",
+      "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.49/pcre2-10.49.tar.gz",
+      "sha256": "929f0b20e62879252a15886b06c89f1edef61a363cbd5826fb041080a5e557ae",
+      "digest_provenance": "GitHub upstream release asset digest retrieved from release API 2026-11-06; signature not verified",
+      "license": "BSD-3-Clause",
+      "purpose": "bounded UTF-8 matching of the audited JSON Schema pattern subset"
+    }
+  ]
+}

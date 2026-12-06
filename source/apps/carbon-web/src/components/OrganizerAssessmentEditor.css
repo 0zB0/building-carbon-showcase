@@ -1,0 +1,63 @@
+.organizer-assessment fieldset {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+
+.organizer-assessment textarea {
+  resize: vertical;
+}
+
+.organizer-assessment small {
+  color: var(--muted);
+}
+
+.organizer-assessment .field-label {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.organizer-assessment .field-label > label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.organizer-assessment .field-label > label > svg {
+  flex: none;
+  color: var(--primary);
+}
+
+.organizer-assessment .help-tip-trigger {
+  flex: none;
+  margin-left: auto;
+}
+
+.organizer-assessment .organizer-assessment-actions {
+  justify-content: flex-end;
+}
+
+.organizer-calculation-setup {
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+}
+
+.organizer-calculation-setup h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.organizer-calculation-setup .form-grid {
+  margin-block: 16px;
+}
+
+.organizer-calculation-setup .actions {
+  align-items: center;
+  gap: 12px;
+}

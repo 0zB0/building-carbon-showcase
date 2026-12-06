@@ -1,0 +1,82 @@
+.model-help-control {
+  display: inline-flex;
+  position: relative;
+  min-width: 0;
+}
+.model-help-control > .icon-select {
+  flex: 1;
+}
+.organizer-project[data-model-help='off'] .model-help-control > .button {
+  padding-inline-end: 12px;
+}
+.organizer-project[data-model-help='off'] .model-help-control > .icon-select > summary {
+  padding-inline-end: 10px;
+}
+.organizer-project[data-model-help='off'] .organizer-fact > span {
+  padding-inline-end: 0;
+}
+.model-help-control > .button,
+.study-view-tools .model-help-control > .button,
+.model-help-control > .icon-select > summary {
+  padding-inline-end: 30px;
+}
+.organizer-fact {
+  position: relative;
+}
+.organizer-fact > span {
+  padding-inline-end: 16px;
+}
+.organizer-fact > .bullet-help-trigger,
+.model-help-control > .bullet-help-trigger {
+  position: absolute;
+  top: 3px;
+  right: 3px;
+  width: 18px;
+  height: 18px;
+  min-width: 18px;
+  min-height: 18px;
+  padding: 2px;
+  z-index: 1;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+}
+.bullet-help-trigger > svg {
+  width: 13px;
+  height: 13px;
+}
+.organizer-fact > .bullet-help-trigger:hover,
+.organizer-fact > .bullet-help-trigger:focus-visible,
+.model-help-control > .bullet-help-trigger:hover,
+.model-help-control > .bullet-help-trigger:focus-visible {
+  color: light-dark(var(--primary), #80bdef);
+  background: var(--primary-soft);
+}
+.tooltip-content.tooltip-bullet-content {
+  z-index: 1200;
+  max-width: min(360px, calc(100vw - 24px), var(--radix-tooltip-content-available-width));
+  padding: 14px 16px;
+  border: 1px solid var(--border-strong);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: 0 10px 32px #0004;
+  line-height: 1.55;
+  overflow-y: auto;
+}
+.tooltip-bullet-title {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.tooltip-bullet-content ul {
+  display: grid;
+  gap: 6px;
+  padding: 0 0 0 18px;
+  margin: 0;
+  list-style: disc;
+}
+.tooltip-bullet-content .tooltip-arrow {
+  fill: var(--surface);
+}

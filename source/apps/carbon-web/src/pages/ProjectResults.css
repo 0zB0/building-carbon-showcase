@@ -1,0 +1,132 @@
+.results-settings,
+.results-variant-facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(170px, 100%), 1fr));
+  gap: 20px;
+  margin: 24px 0;
+}
+.results-settings dt,
+.results-variant-facts dt {
+  color: var(--muted);
+  font-size: 13px;
+}
+.results-settings dd,
+.results-variant-facts dd {
+  margin: 7px 0 0;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.results-settings dd {
+  font-size: 19px;
+}
+.results-settings small {
+  font-size: 12px;
+  font-weight: 400;
+}
+.results-source-variants {
+  border-top: 1px solid var(--border);
+  margin-top: 24px;
+  padding-top: 20px;
+}
+.results-source-variants h3,
+.results-example-grid h3 {
+  margin-top: 0;
+}
+.results-examples {
+  margin: 32px 0;
+}
+.results-example-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+.results-example-grid > .panel {
+  margin: 0;
+  min-width: 0;
+}
+.results-tools {
+  display: grid;
+  gap: 12px;
+  margin-top: 28px;
+}
+.results-tools > details {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+}
+.results-tools > details > summary {
+  padding: 18px 20px;
+  cursor: pointer;
+  font-weight: 600;
+}
+.results-tool-content {
+  padding: 0 20px 20px;
+}
+.results-evidence-table {
+  overflow: auto;
+  max-width: 100%;
+  margin: 18px 0;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+.results-evidence-table table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+.results-evidence-table th,
+.results-evidence-table td {
+  padding: 12px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--border);
+  min-width: 100px;
+}
+.results-evidence-table th {
+  font-weight: 600;
+}
+.results-cell-note {
+  display: block;
+  color: var(--muted);
+  font-size: 11px;
+  margin-top: 4px;
+  overflow-wrap: anywhere;
+}
+.results-evidence-details {
+  border-top: 1px solid var(--border);
+  margin-top: 16px;
+}
+.results-evidence-details > summary {
+  cursor: pointer;
+  font-weight: 600;
+  padding: 16px 0;
+}
+.results-evidence-body {
+  padding-bottom: 16px;
+}
+.results-workbook {
+  max-height: 480px;
+}
+.results-candidate {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 16px;
+  margin: 12px 0;
+}
+.results-candidate h4 {
+  margin: 0;
+}
+.results-material-evidence {
+  margin-bottom: 28px;
+}
+.project-results > .panel {
+  min-width: 0;
+}
+@media (max-width: 700px) {
+  .results-example-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .results-tool-content {
+    padding: 0 10px 10px;
+  }
+}

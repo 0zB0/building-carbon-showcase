@@ -1,0 +1,2875 @@
+{
+  "generator_version": "0.1.0",
+  "dialect": "2020-12",
+  "source_files": [
+    {
+      "family": "base",
+      "path": "specification/schemas/domain.schema.json",
+      "sha256": "9399e459a061a431635e3c886e34e423d5e395a1a097e34ab1e76845beb6942d",
+      "definitions": 144
+    },
+    {
+      "family": "whole_life",
+      "path": "specification/extensions/whole-life-inputs-0.3.0/schemas/domain.schema.json",
+      "sha256": "ed54819004e06fd3bd63c801059723df052d044d8bb4735a30c5f35c047a2f04",
+      "definitions": 105
+    },
+    {
+      "family": "quantity",
+      "path": "specification/extensions/quantity-imports-0.2.0/schemas/domain.schema.json",
+      "sha256": "f3c12ee5f3579915e5562c56e7885e991782c77139ea1aa8b2af8ab3930c8f47",
+      "definitions": 40
+    },
+    {
+      "family": "server",
+      "path": "specification/deployment/server-0.1.0/server.schema.json",
+      "sha256": "70981f68383719c6470ba93be74a1ffc5a9cb1fe43b38b925ff70251fdbc0d30",
+      "definitions": 48
+    },
+    {
+      "family": "ui",
+      "path": "implementation/contracts/ui-0.1.0.schema.json",
+      "sha256": "8d7634b9a842fb6429f1801e0efd29bea89a0c4fc803d4d1358994eee47a6c7f",
+      "definitions": 9
+    },
+    {
+      "family": "whole_life_rt",
+      "path": "implementation/contracts/whole-life-runtime-0.1.0.schema.json",
+      "sha256": "63ea784b3acacbcae8e775c6fdf8d553c5ef4be8a4b8cb70f47b0ca398c27c0d",
+      "definitions": 2
+    },
+    {
+      "family": "policy_rt",
+      "path": "implementation/contracts/policy-runtime-0.1.0.schema.json",
+      "sha256": "9fc64cc249b9967e08d35acf91c29e3d70428aabb846e63af3718261e3e48997",
+      "definitions": 1
+    },
+    {
+      "family": "epd_rt",
+      "path": "implementation/contracts/epd-normalization-0.1.0.schema.json",
+      "sha256": "4be9ec36e2daf5e6379341ebda98fec863ca63445a4c14ac9ce7a0a2ad76df25",
+      "definitions": 9
+    },
+    {
+      "family": "epd_set_rt",
+      "path": "implementation/contracts/epd-source-set-0.1.0.schema.json",
+      "sha256": "154977d1fb8f6073bf9fe3aa45128a32da6d363617eb36fe7d4a93f65514a77e",
+      "definitions": 16
+    },
+    {
+      "family": "ifc_rt",
+      "path": "implementation/contracts/ifc-interpretation-0.1.0.schema.json",
+      "sha256": "fd7d3be0011ed55ceefd7e6e5b26d533c1df1dee6ab088cd68af30358fd6f6bb",
+      "definitions": 13
+    },
+    {
+      "family": "inventory_rt",
+      "path": "implementation/contracts/inventory-completeness-0.1.0.schema.json",
+      "sha256": "58b17c63a4090878dc27b2ea4144b9f4232be231e76ddc4ae1c5031fefcb06cb",
+      "definitions": 4
+    },
+    {
+      "family": "source_rt",
+      "path": "implementation/contracts/source-retrieval-0.1.0.schema.json",
+      "sha256": "56e0b52e342a0233b09d1a1de9ba01ccee1711f3f162a04a7150fcc868e6f504",
+      "definitions": 3
+    },
+    {
+      "family": "export_rt",
+      "path": "implementation/contracts/export-custody-0.1.0.schema.json",
+      "sha256": "20378aec71b12b205e199eedf2a613185bf3c5d989e18f66d9c293e2ec9f3d4e",
+      "definitions": 7
+    },
+    {
+      "family": "physical_rt",
+      "path": "implementation/contracts/physical-preview-0.1.0.schema.json",
+      "sha256": "ea35d75379d8e0bd8b6cf1cdfdcd07fc6cc0323193bdbe52766adf79da59bb6a",
+      "definitions": 9
+    },
+    {
+      "family": "energy_rt",
+      "path": "implementation/contracts/operational-energy-source-0.1.0.schema.json",
+      "sha256": "6877c4c0b4f960be1c9197a2a7bca12464970c82a22e101cbfe0615aa792cf39",
+      "definitions": 7
+    },
+    {
+      "family": "pv_numeric_rt",
+      "path": "implementation/contracts/operational-energy-source-0.2.0.schema.json",
+      "sha256": "d131662efbbb484311eef68fdc1096d2bac9448c4607255eb42fac365157c880",
+      "definitions": 7
+    },
+    {
+      "family": "maintenance_rt",
+      "path": "implementation/contracts/declared-maintenance-0.1.0.schema.json",
+      "sha256": "83b32cc813238a5a98b1f0bd1388b8dbfc6572694c7b980f802c9bb3d4893b9f",
+      "definitions": 8
+    },
+    {
+      "family": "average_rt",
+      "path": "implementation/contracts/average-replacements-0.1.0.schema.json",
+      "sha256": "ee5a4ca1343b208cb3c81ba075386ca563300f16bc767022f79398763b4e7482",
+      "definitions": 15
+    },
+    {
+      "family": "average_v2_rt",
+      "path": "implementation/contracts/average-replacements-0.2.0.schema.json",
+      "sha256": "4c03f775612e33d55ba23fc28dc72797b4785c852b19f927547d6aa4681264a6",
+      "definitions": 36
+    },
+    {
+      "family": "water_cycle_rt",
+      "path": "implementation/contracts/water-cycles-0.1.0.schema.json",
+      "sha256": "a67319e95871e71de7c0e9b6f4b030cd3b59224877f589d37762df4f3e1de090",
+      "definitions": 11
+    },
+    {
+      "family": "review_batch_rt",
+      "path": "implementation/contracts/review-batches-0.1.0.schema.json",
+      "sha256": "ad40ccb8f7457a728c344034ad9ad577314c3eabf0286e448b7d6268a8fa7bb4",
+      "definitions": 3
+    },
+    {
+      "family": "template_annual_energy",
+      "path": "specification/templates/annual_energy.schema.json",
+      "sha256": "202776a8284ed7fadea029e437cb470f5574f8ed29bdb5cdc780183e4ba0b09f",
+      "definitions": 0
+    },
+    {
+      "family": "template_annual_water",
+      "path": "specification/templates/annual_water.schema.json",
+      "sha256": "69052826c11a1a1541bbf71e6c3fc1ae2056f17f24deed308418d97bf33fae91",
+      "definitions": 0
+    },
+    {
+      "family": "template_equipment_schedule",
+      "path": "specification/templates/equipment_schedule.schema.json",
+      "sha256": "2c5a8011f87708bf350ccdefbddf2cdd13040e0a292ff5736f3c49870e1dbc16",
+      "definitions": 0
+    },
+    {
+      "family": "template_lifecycle_events",
+      "path": "specification/templates/lifecycle_events.schema.json",
+      "sha256": "f4b9d34047c9d970d3d93677c5e57c68a3899041e832477b27c0022a07dc3bde",
+      "definitions": 0
+    },
+    {
+      "family": "template_material_schedule",
+      "path": "specification/templates/material_schedule.schema.json",
+      "sha256": "6eb78b69f0de8a7282cce75ee5b88b895598343429d167f91b55dd3598ef687c",
+      "definitions": 0
+    },
+    {
+      "family": "template_source_intensity",
+      "path": "specification/templates/source_intensity.schema.json",
+      "sha256": "8abe0bcd4dec02ffffa3f0b188c265c9a5e9033a57182bc1d35f38fb0bd64efe",
+      "definitions": 0
+    },
+    {
+      "family": "template_transport_legs",
+      "path": "specification/templates/transport_legs.schema.json",
+      "sha256": "6ccd412231df7abbe68d95f90ca64cff9a799dfd00012a5ee968240227f51864",
+      "definitions": 0
+    }
+  ],
+  "named_definitions": 497,
+  "generated_views": 525,
+  "resolved_references": 3492,
+  "keywords": {
+    "$defs": 21,
+    "$id": 28,
+    "$ref": 3492,
+    "$schema": 28,
+    "additionalProperties": 1217,
+    "allOf": 63,
+    "anyOf": 24,
+    "const": 1215,
+    "description": 50,
+    "else": 23,
+    "enum": 555,
+    "format": 28,
+    "if": 96,
+    "items": 793,
+    "maxItems": 276,
+    "maxLength": 423,
+    "maximum": 120,
+    "minItems": 514,
+    "minLength": 1070,
+    "minProperties": 1,
+    "minimum": 224,
+    "not": 21,
+    "oneOf": 471,
+    "pattern": 68,
+    "properties": 1403,
+    "required": 1323,
+    "then": 96,
+    "title": 28,
+    "type": 4234,
+    "uniqueItems": 121,
+    "x-canonicalization": 1,
+    "x-canonicalization-v1": 1,
+    "x-discriminator": 2,
+    "x-semantic-validation": 12
+  },
+  "formats": [
+    "binary",
+    "date",
+    "date-time",
+    "uri",
+    "uuid"
+  ],
+  "binary_format_policy": "annotation_only_not_content_validation",
+  "pattern_translations": {
+    "Z$": "Z\\z",
+    "^(0|[1-9][0-9]*)(\\.[0-9]*[1-9])?$": "^(0|[1-9][0-9]*)(\\.[0-9]*[1-9])?\\z",
+    "^(?:0(?:\\.[0-9]*[1-9])?|1)$": "^(?:0(?:\\.[0-9]*[1-9])?|1)\\z",
+    "^(?:0|[1-9][0-9]*)(?:\\.[0-9]*[1-9])?$": "^(?:0|[1-9][0-9]*)(?:\\.[0-9]*[1-9])?\\z",
+    "^(?:|/.*)$": "^(?:|/[^\\x{000A}\\x{000D}\\x{2028}\\x{2029}]*)\\z",
+    "^-?(?:0|[1-9][0-9]*)(?:\\.[0-9]*[1-9])?$": "^-?(?:0|[1-9][0-9]*)(?:\\.[0-9]*[1-9])?\\z",
+    "^/": "^/",
+    "^/[A-Za-z0-9/_-]+$": "^/[A-Za-z0-9/_-]+\\z",
+    "^/api/v1/artifacts/[0-9a-f-]+/content$": "^/api/v1/artifacts/[0-9a-f-]+/content\\z",
+    "^/api/v1/jobs/": "^/api/v1/jobs/",
+    "^/api/v1/jobs/.*/events$": "^/api/v1/jobs/[^\\x{000A}\\x{000D}\\x{2028}\\x{2029}]*/events\\z",
+    "^0(?:\\.0+)?$": "^0(?:\\.0+)?\\z",
+    "^Ifc[A-Za-z0-9]+$": "^Ifc[A-Za-z0-9]+\\z",
+    "^[0-9a-fA-F:.]+$": "^[0-9a-fA-F:.]+\\z",
+    "^[A-Z]{2}$": "^[A-Z]{2}\\z",
+    "^[A-Z]{3}$": "^[A-Z]{3}\\z",
+    "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,199}$": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,199}\\z",
+    "^[A-Za-z][A-Za-z0-9_.:-]{0,127}$": "^[A-Za-z][A-Za-z0-9_.:-]{0,127}\\z",
+    "^[a-f0-9]{64}$": "^[a-f0-9]{64}\\z",
+    "^[a-z0-9./_-]+@sha256:[a-f0-9]{64}$": "^[a-z0-9./_-]+@sha256:[a-f0-9]{64}\\z",
+    "^existing-secret://[a-z0-9][a-z0-9/_-]{0,199}$": "^existing-secret://[a-z0-9][a-z0-9/_-]{0,199}\\z",
+    "^https://[^/?#@\\s]+(?:/[^?#\\s]*)?$": "^https://[^/?#@\\x{0009}-\\x{000D}\\x{0020}\\x{00A0}\\x{1680}\\x{2000}-\\x{200A}\\x{2028}\\x{2029}\\x{202F}\\x{205F}\\x{3000}\\x{FEFF}]+(?:/[^?#\\x{0009}-\\x{000D}\\x{0020}\\x{00A0}\\x{1680}\\x{2000}-\\x{200A}\\x{2028}\\x{2029}\\x{202F}\\x{205F}\\x{3000}\\x{FEFF}]*)?\\z",
+    "^https?://": "^https?://"
+  },
+  "typescript_policy": "static readonly shapes plus mandatory runtime validation; conditions are not inferred from aliases",
+  "semantic_validation": "not implemented by structural schemas",
+  "definitions": [
+    {
+      "family": "base",
+      "definition": "@root",
+      "c_type": "BcBase_Root"
+    },
+    {
+      "family": "base",
+      "definition": "Id",
+      "c_type": "BcBase_Id"
+    },
+    {
+      "family": "base",
+      "definition": "Hash",
+      "c_type": "BcBase_Hash"
+    },
+    {
+      "family": "base",
+      "definition": "Decimal",
+      "c_type": "BcBase_Decimal"
+    },
+    {
+      "family": "base",
+      "definition": "NonnegativeDecimal",
+      "c_type": "BcBase_NonnegativeDecimal"
+    },
+    {
+      "family": "base",
+      "definition": "PositiveDecimal",
+      "c_type": "BcBase_PositiveDecimal"
+    },
+    {
+      "family": "base",
+      "definition": "Fraction",
+      "c_type": "BcBase_Fraction"
+    },
+    {
+      "family": "base",
+      "definition": "UtcTimestamp",
+      "c_type": "BcBase_UtcTimestamp"
+    },
+    {
+      "family": "base",
+      "definition": "Identifier",
+      "c_type": "BcBase_Identifier"
+    },
+    {
+      "family": "base",
+      "definition": "RevisionRef",
+      "c_type": "BcBase_RevisionRef"
+    },
+    {
+      "family": "base",
+      "definition": "ModuleRef",
+      "c_type": "BcBase_ModuleRef"
+    },
+    {
+      "family": "base",
+      "definition": "UnitRef",
+      "c_type": "BcBase_UnitRef"
+    },
+    {
+      "family": "base",
+      "definition": "Measurement",
+      "c_type": "BcBase_Measurement"
+    },
+    {
+      "family": "base",
+      "definition": "DataStatus",
+      "c_type": "BcBase_DataStatus"
+    },
+    {
+      "family": "base",
+      "definition": "SourceLocator",
+      "c_type": "BcBase_SourceLocator"
+    },
+    {
+      "family": "base",
+      "definition": "Evidence",
+      "c_type": "BcBase_Evidence"
+    },
+    {
+      "family": "base",
+      "definition": "QuantityObservation",
+      "c_type": "BcBase_QuantityObservation"
+    },
+    {
+      "family": "base",
+      "definition": "ReferenceCondition",
+      "c_type": "BcBase_ReferenceCondition"
+    },
+    {
+      "family": "base",
+      "definition": "ReferenceBasis",
+      "c_type": "BcBase_ReferenceBasis"
+    },
+    {
+      "family": "base",
+      "definition": "ConversionObservation",
+      "c_type": "BcBase_ConversionObservation"
+    },
+    {
+      "family": "base",
+      "definition": "MethodReference",
+      "c_type": "BcBase_MethodReference"
+    },
+    {
+      "family": "base",
+      "definition": "ImpactObservation",
+      "c_type": "BcBase_ImpactObservation"
+    },
+    {
+      "family": "base",
+      "definition": "ModuleDefinition",
+      "c_type": "BcBase_ModuleDefinition"
+    },
+    {
+      "family": "base",
+      "definition": "UnitDefinition",
+      "c_type": "BcBase_UnitDefinition"
+    },
+    {
+      "family": "base",
+      "definition": "ModuleRegistryRevision",
+      "c_type": "BcBase_ModuleRegistryRevision"
+    },
+    {
+      "family": "base",
+      "definition": "ProfileRule",
+      "c_type": "BcBase_ProfileRule"
+    },
+    {
+      "family": "base",
+      "definition": "ReportSet",
+      "c_type": "BcBase_ReportSet"
+    },
+    {
+      "family": "base",
+      "definition": "MethodologyProfileRevision",
+      "c_type": "BcBase_MethodologyProfileRevision"
+    },
+    {
+      "family": "base",
+      "definition": "MappingPredicate",
+      "c_type": "BcBase_MappingPredicate"
+    },
+    {
+      "family": "base",
+      "definition": "MappingRule",
+      "c_type": "BcBase_MappingRule"
+    },
+    {
+      "family": "base",
+      "definition": "ConditionResult",
+      "c_type": "BcBase_ConditionResult"
+    },
+    {
+      "family": "base",
+      "definition": "MappingDecision",
+      "c_type": "BcBase_MappingDecision"
+    },
+    {
+      "family": "base",
+      "definition": "ReviewRequest",
+      "c_type": "BcBase_ReviewRequest"
+    },
+    {
+      "family": "base",
+      "definition": "ReviewDecision",
+      "c_type": "BcBase_ReviewDecision"
+    },
+    {
+      "family": "base",
+      "definition": "ScenarioChange",
+      "c_type": "BcBase_ScenarioChange"
+    },
+    {
+      "family": "base",
+      "definition": "DependencyNode",
+      "c_type": "BcBase_DependencyNode"
+    },
+    {
+      "family": "base",
+      "definition": "DependencyEdge",
+      "c_type": "BcBase_DependencyEdge"
+    },
+    {
+      "family": "base",
+      "definition": "ChangePreview",
+      "c_type": "BcBase_ChangePreview"
+    },
+    {
+      "family": "base",
+      "definition": "ScenarioRevision",
+      "c_type": "BcBase_ScenarioRevision"
+    },
+    {
+      "family": "base",
+      "definition": "CoverageCell",
+      "c_type": "BcBase_CoverageCell"
+    },
+    {
+      "family": "base",
+      "definition": "CoverageReport",
+      "c_type": "BcBase_CoverageReport"
+    },
+    {
+      "family": "base",
+      "definition": "ConversionStep",
+      "c_type": "BcBase_ConversionStep"
+    },
+    {
+      "family": "base",
+      "definition": "CalculationLine",
+      "c_type": "BcBase_CalculationLine"
+    },
+    {
+      "family": "base",
+      "definition": "CalculationSnapshot",
+      "c_type": "BcBase_CalculationSnapshot"
+    },
+    {
+      "family": "base",
+      "definition": "ProviderUsage",
+      "c_type": "BcBase_ProviderUsage"
+    },
+    {
+      "family": "base",
+      "definition": "JobAttempt",
+      "c_type": "BcBase_JobAttempt"
+    },
+    {
+      "family": "base",
+      "definition": "Job",
+      "c_type": "BcBase_Job"
+    },
+    {
+      "family": "base",
+      "definition": "Problem",
+      "c_type": "BcBase_Problem"
+    },
+    {
+      "family": "base",
+      "definition": "ProjectCreate",
+      "c_type": "BcBase_ProjectCreate"
+    },
+    {
+      "family": "base",
+      "definition": "Project",
+      "c_type": "BcBase_Project"
+    },
+    {
+      "family": "base",
+      "definition": "ProjectPatch",
+      "c_type": "BcBase_ProjectPatch"
+    },
+    {
+      "family": "base",
+      "definition": "SourceInput",
+      "c_type": "BcBase_SourceInput"
+    },
+    {
+      "family": "base",
+      "definition": "ImportRequest",
+      "c_type": "BcBase_ImportRequest"
+    },
+    {
+      "family": "base",
+      "definition": "ImportMultipartRequest",
+      "c_type": "BcBase_ImportMultipartRequest"
+    },
+    {
+      "family": "base",
+      "definition": "ImportIssue",
+      "c_type": "BcBase_ImportIssue"
+    },
+    {
+      "family": "base",
+      "definition": "ImportPreview",
+      "c_type": "BcBase_ImportPreview"
+    },
+    {
+      "family": "base",
+      "definition": "CommitRequest",
+      "c_type": "BcBase_CommitRequest"
+    },
+    {
+      "family": "base",
+      "definition": "MappingPreviewRequest",
+      "c_type": "BcBase_MappingPreviewRequest"
+    },
+    {
+      "family": "base",
+      "definition": "MappingPreview",
+      "c_type": "BcBase_MappingPreview"
+    },
+    {
+      "family": "base",
+      "definition": "MappingCommitRequest",
+      "c_type": "BcBase_MappingCommitRequest"
+    },
+    {
+      "family": "base",
+      "definition": "ScenarioCreateRequest",
+      "c_type": "BcBase_ScenarioCreateRequest"
+    },
+    {
+      "family": "base",
+      "definition": "ScenarioCreationResult",
+      "c_type": "BcBase_ScenarioCreationResult"
+    },
+    {
+      "family": "base",
+      "definition": "CalculationRequest",
+      "c_type": "BcBase_CalculationRequest"
+    },
+    {
+      "family": "base",
+      "definition": "CalculationLinePage",
+      "c_type": "BcBase_CalculationLinePage"
+    },
+    {
+      "family": "base",
+      "definition": "ComparisonRequest",
+      "c_type": "BcBase_ComparisonRequest"
+    },
+    {
+      "family": "base",
+      "definition": "Comparison",
+      "c_type": "BcBase_Comparison"
+    },
+    {
+      "family": "base",
+      "definition": "ReportRequest",
+      "c_type": "BcBase_ReportRequest"
+    },
+    {
+      "family": "base",
+      "definition": "PublishedReport",
+      "c_type": "BcBase_PublishedReport"
+    },
+    {
+      "family": "base",
+      "definition": "CancelRequest",
+      "c_type": "BcBase_CancelRequest"
+    },
+    {
+      "family": "base",
+      "definition": "AsyncOperation",
+      "c_type": "BcBase_AsyncOperation"
+    },
+    {
+      "family": "base",
+      "definition": "JobEvent",
+      "c_type": "BcBase_JobEvent"
+    },
+    {
+      "family": "base",
+      "definition": "Capabilities",
+      "c_type": "BcBase_Capabilities"
+    },
+    {
+      "family": "base",
+      "definition": "ProjectPage",
+      "c_type": "BcBase_ProjectPage"
+    },
+    {
+      "family": "base",
+      "definition": "ScenarioPage",
+      "c_type": "BcBase_ScenarioPage"
+    },
+    {
+      "family": "base",
+      "definition": "ProfilePage",
+      "c_type": "BcBase_ProfilePage"
+    },
+    {
+      "family": "base",
+      "definition": "ProductProperty",
+      "c_type": "BcBase_ProductProperty"
+    },
+    {
+      "family": "base",
+      "definition": "ApplicationRequirement",
+      "c_type": "BcBase_ApplicationRequirement"
+    },
+    {
+      "family": "base",
+      "definition": "ApplicationRequirementSet",
+      "c_type": "BcBase_ApplicationRequirementSet"
+    },
+    {
+      "family": "base",
+      "definition": "ProductRevision",
+      "c_type": "BcBase_ProductRevision"
+    },
+    {
+      "family": "base",
+      "definition": "MaterialUseRevision",
+      "c_type": "BcBase_MaterialUseRevision"
+    },
+    {
+      "family": "base",
+      "definition": "LifecycleEvent",
+      "c_type": "BcBase_LifecycleEvent"
+    },
+    {
+      "family": "base",
+      "definition": "PhysicalFlow",
+      "c_type": "BcBase_PhysicalFlow"
+    },
+    {
+      "family": "base",
+      "definition": "ProcessOverride",
+      "c_type": "BcBase_ProcessOverride"
+    },
+    {
+      "family": "base",
+      "definition": "CalculationInputBundle",
+      "c_type": "BcBase_CalculationInputBundle"
+    },
+    {
+      "family": "base",
+      "definition": "InputBundle",
+      "c_type": "BcBase_InputBundle"
+    },
+    {
+      "family": "base",
+      "definition": "PublicationGuard",
+      "c_type": "BcBase_PublicationGuard"
+    },
+    {
+      "family": "base",
+      "definition": "CoverageAlignment",
+      "c_type": "BcBase_CoverageAlignment"
+    },
+    {
+      "family": "base",
+      "definition": "CancellationAccepted",
+      "c_type": "BcBase_CancellationAccepted"
+    },
+    {
+      "family": "base",
+      "definition": "FactorSelection",
+      "c_type": "BcBase_FactorSelection"
+    },
+    {
+      "family": "base",
+      "definition": "DeclarationRevision",
+      "c_type": "BcBase_DeclarationRevision"
+    },
+    {
+      "family": "base",
+      "definition": "AssessmentScope",
+      "c_type": "BcBase_AssessmentScope"
+    },
+    {
+      "family": "base",
+      "definition": "QuantitySelection",
+      "c_type": "BcBase_QuantitySelection"
+    },
+    {
+      "family": "base",
+      "definition": "TransportLeg",
+      "c_type": "BcBase_TransportLeg"
+    },
+    {
+      "family": "base",
+      "definition": "TransportPlan",
+      "c_type": "BcBase_TransportPlan"
+    },
+    {
+      "family": "base",
+      "definition": "LifecyclePlan",
+      "c_type": "BcBase_LifecyclePlan"
+    },
+    {
+      "family": "base",
+      "definition": "EnergyInput",
+      "c_type": "BcBase_EnergyInput"
+    },
+    {
+      "family": "base",
+      "definition": "WaterInput",
+      "c_type": "BcBase_WaterInput"
+    },
+    {
+      "family": "base",
+      "definition": "ManualCatalog",
+      "c_type": "BcBase_ManualCatalog"
+    },
+    {
+      "family": "base",
+      "definition": "ResourceType",
+      "c_type": "BcBase_ResourceType"
+    },
+    {
+      "family": "base",
+      "definition": "RevisionedResource",
+      "c_type": "BcBase_RevisionedResource"
+    },
+    {
+      "family": "base",
+      "definition": "ResourceWriteRequest",
+      "c_type": "BcBase_ResourceWriteRequest"
+    },
+    {
+      "family": "base",
+      "definition": "ChangePreviewRequest",
+      "c_type": "BcBase_ChangePreviewRequest"
+    },
+    {
+      "family": "base",
+      "definition": "LibraryIdentity",
+      "c_type": "BcBase_LibraryIdentity"
+    },
+    {
+      "family": "base",
+      "definition": "LibraryUpdatePreviewRequest",
+      "c_type": "BcBase_LibraryUpdatePreviewRequest"
+    },
+    {
+      "family": "base",
+      "definition": "AssessmentState",
+      "c_type": "BcBase_AssessmentState"
+    },
+    {
+      "family": "base",
+      "definition": "AssessmentTransitionRequest",
+      "c_type": "BcBase_AssessmentTransitionRequest"
+    },
+    {
+      "family": "base",
+      "definition": "ReportTransitionRequest",
+      "c_type": "BcBase_ReportTransitionRequest"
+    },
+    {
+      "family": "base",
+      "definition": "PropertyTestMethod",
+      "c_type": "BcBase_PropertyTestMethod"
+    },
+    {
+      "family": "base",
+      "definition": "ProductSubstitutionState",
+      "c_type": "BcBase_ProductSubstitutionState"
+    },
+    {
+      "family": "base",
+      "definition": "ProductSubstitutionChange",
+      "c_type": "BcBase_ProductSubstitutionChange"
+    },
+    {
+      "family": "base",
+      "definition": "QuantityOverrideState",
+      "c_type": "BcBase_QuantityOverrideState"
+    },
+    {
+      "family": "base",
+      "definition": "QuantityOverrideChange",
+      "c_type": "BcBase_QuantityOverrideChange"
+    },
+    {
+      "family": "base",
+      "definition": "TransportChangeState",
+      "c_type": "BcBase_TransportChangeState"
+    },
+    {
+      "family": "base",
+      "definition": "TransportChangeChange",
+      "c_type": "BcBase_TransportChangeChange"
+    },
+    {
+      "family": "base",
+      "definition": "LifecycleChangeState",
+      "c_type": "BcBase_LifecycleChangeState"
+    },
+    {
+      "family": "base",
+      "definition": "LifecycleChangeChange",
+      "c_type": "BcBase_LifecycleChangeChange"
+    },
+    {
+      "family": "base",
+      "definition": "EnergyChangeState",
+      "c_type": "BcBase_EnergyChangeState"
+    },
+    {
+      "family": "base",
+      "definition": "EnergyChangeChange",
+      "c_type": "BcBase_EnergyChangeChange"
+    },
+    {
+      "family": "base",
+      "definition": "ScopeChangeState",
+      "c_type": "BcBase_ScopeChangeState"
+    },
+    {
+      "family": "base",
+      "definition": "ScopeChangeChange",
+      "c_type": "BcBase_ScopeChangeChange"
+    },
+    {
+      "family": "base",
+      "definition": "BiogenicInitialSource",
+      "c_type": "BcBase_BiogenicInitialSource"
+    },
+    {
+      "family": "base",
+      "definition": "BiogenicStockMovement",
+      "c_type": "BcBase_BiogenicStockMovement"
+    },
+    {
+      "family": "base",
+      "definition": "BiogenicEndScenario",
+      "c_type": "BcBase_BiogenicEndScenario"
+    },
+    {
+      "family": "base",
+      "definition": "BiogenicStockRecord",
+      "c_type": "BcBase_BiogenicStockRecord"
+    },
+    {
+      "family": "base",
+      "definition": "SnapshotRef",
+      "c_type": "BcBase_SnapshotRef"
+    },
+    {
+      "family": "base",
+      "definition": "RecommendationProductPair",
+      "c_type": "BcBase_RecommendationProductPair"
+    },
+    {
+      "family": "base",
+      "definition": "RecommendationQuantityChange",
+      "c_type": "BcBase_RecommendationQuantityChange"
+    },
+    {
+      "family": "base",
+      "definition": "SensitivityCase",
+      "c_type": "BcBase_SensitivityCase"
+    },
+    {
+      "family": "base",
+      "definition": "RecommendationSensitivity",
+      "c_type": "BcBase_RecommendationSensitivity"
+    },
+    {
+      "family": "base",
+      "definition": "RecommendationHumanDecision",
+      "c_type": "BcBase_RecommendationHumanDecision"
+    },
+    {
+      "family": "base",
+      "definition": "RecommendationRevision",
+      "c_type": "BcBase_RecommendationRevision"
+    },
+    {
+      "family": "base",
+      "definition": "RecommendationRevisionDraft",
+      "c_type": "BcBase_RecommendationRevisionDraft"
+    },
+    {
+      "family": "base",
+      "definition": "RecommendationValidationContext",
+      "c_type": "BcBase_RecommendationValidationContext"
+    },
+    {
+      "family": "base",
+      "definition": "ResourceRevisionRef",
+      "c_type": "BcBase_ResourceRevisionRef"
+    },
+    {
+      "family": "base",
+      "definition": "ModelRevision",
+      "c_type": "BcBase_ModelRevision"
+    },
+    {
+      "family": "base",
+      "definition": "ElementRevision",
+      "c_type": "BcBase_ElementRevision"
+    },
+    {
+      "family": "base",
+      "definition": "MaterialUse",
+      "c_type": "BcBase_MaterialUse"
+    },
+    {
+      "family": "base",
+      "definition": "DatasetRecordKind",
+      "c_type": "BcBase_DatasetRecordKind"
+    },
+    {
+      "family": "base",
+      "definition": "DatasetSection",
+      "c_type": "BcBase_DatasetSection"
+    },
+    {
+      "family": "base",
+      "definition": "DatasetArtifactRef",
+      "c_type": "BcBase_DatasetArtifactRef"
+    },
+    {
+      "family": "base",
+      "definition": "DatasetManifest",
+      "c_type": "BcBase_DatasetManifest"
+    },
+    {
+      "family": "base",
+      "definition": "DatasetRecordsPage",
+      "c_type": "BcBase_DatasetRecordsPage"
+    },
+    {
+      "family": "base",
+      "definition": "AssessmentRevision",
+      "c_type": "BcBase_AssessmentRevision"
+    },
+    {
+      "family": "base",
+      "definition": "AssessmentRevisionView",
+      "c_type": "BcBase_AssessmentRevisionView"
+    },
+    {
+      "family": "base",
+      "definition": "SubstitutionContractContext",
+      "c_type": "BcBase_SubstitutionContractContext"
+    },
+    {
+      "family": "whole_life",
+      "definition": "@root",
+      "c_type": "BcWholeLife_Root"
+    },
+    {
+      "family": "whole_life",
+      "definition": "Id",
+      "c_type": "BcWholeLife_Id"
+    },
+    {
+      "family": "whole_life",
+      "definition": "Hash",
+      "c_type": "BcWholeLife_Hash"
+    },
+    {
+      "family": "whole_life",
+      "definition": "Decimal",
+      "c_type": "BcWholeLife_Decimal"
+    },
+    {
+      "family": "whole_life",
+      "definition": "PositiveDecimal",
+      "c_type": "BcWholeLife_PositiveDecimal"
+    },
+    {
+      "family": "whole_life",
+      "definition": "NonnegativeDecimal",
+      "c_type": "BcWholeLife_NonnegativeDecimal"
+    },
+    {
+      "family": "whole_life",
+      "definition": "Fraction",
+      "c_type": "BcWholeLife_Fraction"
+    },
+    {
+      "family": "whole_life",
+      "definition": "UtcTimestamp",
+      "c_type": "BcWholeLife_UtcTimestamp"
+    },
+    {
+      "family": "whole_life",
+      "definition": "RevisionRef",
+      "c_type": "BcWholeLife_RevisionRef"
+    },
+    {
+      "family": "whole_life",
+      "definition": "MethodReference",
+      "c_type": "BcWholeLife_MethodReference"
+    },
+    {
+      "family": "whole_life",
+      "definition": "Problem",
+      "c_type": "BcWholeLife_Problem"
+    },
+    {
+      "family": "whole_life",
+      "definition": "Interval",
+      "c_type": "BcWholeLife_Interval"
+    },
+    {
+      "family": "whole_life",
+      "definition": "GeoLocation",
+      "c_type": "BcWholeLife_GeoLocation"
+    },
+    {
+      "family": "whole_life",
+      "definition": "ReferenceConditions",
+      "c_type": "BcWholeLife_ReferenceConditions"
+    },
+    {
+      "family": "whole_life",
+      "definition": "Unit",
+      "c_type": "BcWholeLife_Unit"
+    },
+    {
+      "family": "whole_life",
+      "definition": "Coverage",
+      "c_type": "BcWholeLife_Coverage"
+    },
+    {
+      "family": "whole_life",
+      "definition": "TypedDependency",
+      "c_type": "BcWholeLife_TypedDependency"
+    },
+    {
+      "family": "whole_life",
+      "definition": "AreaRevision",
+      "c_type": "BcWholeLife_AreaRevision"
+    },
+    {
+      "family": "whole_life",
+      "definition": "ProjectContext",
+      "c_type": "BcWholeLife_ProjectContext"
+    },
+    {
+      "family": "whole_life",
+      "definition": "FactorRevision",
+      "c_type": "BcWholeLife_FactorRevision"
+    },
+    {
+      "family": "whole_life",
+      "definition": "UseSchedule",
+      "c_type": "BcWholeLife_UseSchedule"
+    },
+    {
+      "family": "whole_life",
+      "definition": "Zone",
+      "c_type": "BcWholeLife_Zone"
+    },
+    {
+      "family": "whole_life",
+      "definition": "EnvelopeElement",
+      "c_type": "BcWholeLife_EnvelopeElement"
+    },
+    {
+      "family": "whole_life",
+      "definition": "ClimateInput",
+      "c_type": "BcWholeLife_ClimateInput"
+    },
+    {
+      "family": "whole_life",
+      "definition": "BuildingDescription",
+      "c_type": "BcWholeLife_BuildingDescription"
+    },
+    {
+      "family": "whole_life",
+      "definition": "OperationalModelRevision",
+      "c_type": "BcWholeLife_OperationalModelRevision"
+    },
+    {
+      "family": "whole_life",
+      "definition": "TechnicalSystem",
+      "c_type": "BcWholeLife_TechnicalSystem"
+    },
+    {
+      "family": "whole_life",
+      "definition": "EquipmentInstance",
+      "c_type": "BcWholeLife_EquipmentInstance"
+    },
+    {
+      "family": "whole_life",
+      "definition": "RefrigerantMovement",
+      "c_type": "BcWholeLife_RefrigerantMovement"
+    },
+    {
+      "family": "whole_life",
+      "definition": "RefrigerantInventory",
+      "c_type": "BcWholeLife_RefrigerantInventory"
+    },
+    {
+      "family": "whole_life",
+      "definition": "EnergyDemand",
+      "c_type": "BcWholeLife_EnergyDemand"
+    },
+    {
+      "family": "whole_life",
+      "definition": "EnergyIntensity",
+      "c_type": "BcWholeLife_EnergyIntensity"
+    },
+    {
+      "family": "whole_life",
+      "definition": "DeliveredEnergy",
+      "c_type": "BcWholeLife_DeliveredEnergy"
+    },
+    {
+      "family": "whole_life",
+      "definition": "DemandConversion",
+      "c_type": "BcWholeLife_DemandConversion"
+    },
+    {
+      "family": "whole_life",
+      "definition": "EnergyBalance",
+      "c_type": "BcWholeLife_EnergyBalance"
+    },
+    {
+      "family": "whole_life",
+      "definition": "WaterInputExtension",
+      "c_type": "BcWholeLife_WaterInputExtension"
+    },
+    {
+      "family": "whole_life",
+      "definition": "PhysicalConversion",
+      "c_type": "BcWholeLife_PhysicalConversion"
+    },
+    {
+      "family": "whole_life",
+      "definition": "Shipment",
+      "c_type": "BcWholeLife_Shipment"
+    },
+    {
+      "family": "whole_life",
+      "definition": "TransportLegExtension",
+      "c_type": "BcWholeLife_TransportLegExtension"
+    },
+    {
+      "family": "whole_life",
+      "definition": "DeclaredEventAggregation",
+      "c_type": "BcWholeLife_DeclaredEventAggregation"
+    },
+    {
+      "family": "whole_life",
+      "definition": "LifecycleEventExtension",
+      "c_type": "BcWholeLife_LifecycleEventExtension"
+    },
+    {
+      "family": "whole_life",
+      "definition": "TreatmentFlow",
+      "c_type": "BcWholeLife_TreatmentFlow"
+    },
+    {
+      "family": "whole_life",
+      "definition": "ConstructionActivity",
+      "c_type": "BcWholeLife_ConstructionActivity"
+    },
+    {
+      "family": "whole_life",
+      "definition": "ExtensionPolicy",
+      "c_type": "BcWholeLife_ExtensionPolicy"
+    },
+    {
+      "family": "whole_life",
+      "definition": "ExtensionResourceType",
+      "c_type": "BcWholeLife_ExtensionResourceType"
+    },
+    {
+      "family": "whole_life",
+      "definition": "ProjectContextPayload",
+      "c_type": "BcWholeLife_ProjectContextPayload"
+    },
+    {
+      "family": "whole_life",
+      "definition": "OperationalModelsPayload",
+      "c_type": "BcWholeLife_OperationalModelsPayload"
+    },
+    {
+      "family": "whole_life",
+      "definition": "SystemsEquipmentPayload",
+      "c_type": "BcWholeLife_SystemsEquipmentPayload"
+    },
+    {
+      "family": "whole_life",
+      "definition": "OperationalInputsPayload",
+      "c_type": "BcWholeLife_OperationalInputsPayload"
+    },
+    {
+      "family": "whole_life",
+      "definition": "LifecycleInputsPayload",
+      "c_type": "BcWholeLife_LifecycleInputsPayload"
+    },
+    {
+      "family": "whole_life",
+      "definition": "TransportInputsPayload",
+      "c_type": "BcWholeLife_TransportInputsPayload"
+    },
+    {
+      "family": "whole_life",
+      "definition": "ExtensionResourcePayload",
+      "c_type": "BcWholeLife_ExtensionResourcePayload"
+    },
+    {
+      "family": "whole_life",
+      "definition": "ExtensionResourceRevision",
+      "c_type": "BcWholeLife_ExtensionResourceRevision"
+    },
+    {
+      "family": "whole_life",
+      "definition": "ExtensionResourceRef",
+      "c_type": "BcWholeLife_ExtensionResourceRef"
+    },
+    {
+      "family": "whole_life",
+      "definition": "BasePin",
+      "c_type": "BcWholeLife_BasePin"
+    },
+    {
+      "family": "whole_life",
+      "definition": "ExtensionState",
+      "c_type": "BcWholeLife_ExtensionState"
+    },
+    {
+      "family": "whole_life",
+      "definition": "ResourceSlot",
+      "c_type": "BcWholeLife_ResourceSlot"
+    },
+    {
+      "family": "whole_life",
+      "definition": "ResourceWriteRequest",
+      "c_type": "BcWholeLife_ResourceWriteRequest"
+    },
+    {
+      "family": "whole_life",
+      "definition": "ExtensionScenarioRevision",
+      "c_type": "BcWholeLife_ExtensionScenarioRevision"
+    },
+    {
+      "family": "whole_life",
+      "definition": "ExtensionChangePreviewRequest",
+      "c_type": "BcWholeLife_ExtensionChangePreviewRequest"
+    },
+    {
+      "family": "whole_life",
+      "definition": "ExtensionChangePreview",
+      "c_type": "BcWholeLife_ExtensionChangePreview"
+    },
+    {
+      "family": "whole_life",
+      "definition": "ExtensionCommitRequest",
+      "c_type": "BcWholeLife_ExtensionCommitRequest"
+    },
+    {
+      "family": "whole_life",
+      "definition": "ExtensionInputBundle",
+      "c_type": "BcWholeLife_ExtensionInputBundle"
+    },
+    {
+      "family": "whole_life",
+      "definition": "FreezeRequest",
+      "c_type": "BcWholeLife_FreezeRequest"
+    },
+    {
+      "family": "whole_life",
+      "definition": "ExtensionImportOptions",
+      "c_type": "BcWholeLife_ExtensionImportOptions"
+    },
+    {
+      "family": "whole_life",
+      "definition": "ExtensionImportMultipart",
+      "c_type": "BcWholeLife_ExtensionImportMultipart"
+    },
+    {
+      "family": "whole_life",
+      "definition": "ExtensionImportPreview",
+      "c_type": "BcWholeLife_ExtensionImportPreview"
+    },
+    {
+      "family": "whole_life",
+      "definition": "ImportCommitRequest",
+      "c_type": "BcWholeLife_ImportCommitRequest"
+    },
+    {
+      "family": "whole_life",
+      "definition": "ExtensionJob",
+      "c_type": "BcWholeLife_ExtensionJob"
+    },
+    {
+      "family": "whole_life",
+      "definition": "Capabilities",
+      "c_type": "BcWholeLife_Capabilities"
+    },
+    {
+      "family": "whole_life",
+      "definition": "ConnectedContext",
+      "c_type": "BcWholeLife_ConnectedContext"
+    },
+    {
+      "family": "whole_life",
+      "definition": "MappingRulesPayload",
+      "c_type": "BcWholeLife_MappingRulesPayload"
+    },
+    {
+      "family": "whole_life",
+      "definition": "CalculationPlan",
+      "c_type": "BcWholeLife_CalculationPlan"
+    },
+    {
+      "family": "whole_life",
+      "definition": "ExtendedCalculationRequest",
+      "c_type": "BcWholeLife_ExtendedCalculationRequest"
+    },
+    {
+      "family": "whole_life",
+      "definition": "ExtendedLedgerLine",
+      "c_type": "BcWholeLife_ExtendedLedgerLine"
+    },
+    {
+      "family": "whole_life",
+      "definition": "ExtendedCoverage",
+      "c_type": "BcWholeLife_ExtendedCoverage"
+    },
+    {
+      "family": "whole_life",
+      "definition": "ExtendedTotals",
+      "c_type": "BcWholeLife_ExtendedTotals"
+    },
+    {
+      "family": "whole_life",
+      "definition": "ExtendedCalculationSnapshot",
+      "c_type": "BcWholeLife_ExtendedCalculationSnapshot"
+    },
+    {
+      "family": "whole_life",
+      "definition": "ExtendedLinePage",
+      "c_type": "BcWholeLife_ExtendedLinePage"
+    },
+    {
+      "family": "whole_life",
+      "definition": "ExtendedComparisonRequest",
+      "c_type": "BcWholeLife_ExtendedComparisonRequest"
+    },
+    {
+      "family": "whole_life",
+      "definition": "ExtendedComparison",
+      "c_type": "BcWholeLife_ExtendedComparison"
+    },
+    {
+      "family": "whole_life",
+      "definition": "ExtendedAssessmentView",
+      "c_type": "BcWholeLife_ExtendedAssessmentView"
+    },
+    {
+      "family": "whole_life",
+      "definition": "ExtendedAssessmentTransitionRequest",
+      "c_type": "BcWholeLife_ExtendedAssessmentTransitionRequest"
+    },
+    {
+      "family": "whole_life",
+      "definition": "ExtendedReportRequest",
+      "c_type": "BcWholeLife_ExtendedReportRequest"
+    },
+    {
+      "family": "whole_life",
+      "definition": "ExtendedPublishedReport",
+      "c_type": "BcWholeLife_ExtendedPublishedReport"
+    },
+    {
+      "family": "whole_life",
+      "definition": "ExtendedReportTransitionRequest",
+      "c_type": "BcWholeLife_ExtendedReportTransitionRequest"
+    },
+    {
+      "family": "whole_life",
+      "definition": "HistoryItem",
+      "c_type": "BcWholeLife_HistoryItem"
+    },
+    {
+      "family": "whole_life",
+      "definition": "HistoryPage",
+      "c_type": "BcWholeLife_HistoryPage"
+    },
+    {
+      "family": "whole_life",
+      "definition": "CalculationPublicationContext",
+      "c_type": "BcWholeLife_CalculationPublicationContext"
+    },
+    {
+      "family": "whole_life",
+      "definition": "ComparisonContext",
+      "c_type": "BcWholeLife_ComparisonContext"
+    },
+    {
+      "family": "whole_life",
+      "definition": "ReportWorkflowContext",
+      "c_type": "BcWholeLife_ReportWorkflowContext"
+    },
+    {
+      "family": "whole_life",
+      "definition": "InputReviewDecision",
+      "c_type": "BcWholeLife_InputReviewDecision"
+    },
+    {
+      "family": "whole_life",
+      "definition": "PolicyWriteRequest",
+      "c_type": "BcWholeLife_PolicyWriteRequest"
+    },
+    {
+      "family": "whole_life",
+      "definition": "PolicyPage",
+      "c_type": "BcWholeLife_PolicyPage"
+    },
+    {
+      "family": "whole_life",
+      "definition": "BaseSupportRecord",
+      "c_type": "BcWholeLife_BaseSupportRecord"
+    },
+    {
+      "family": "whole_life",
+      "definition": "MappingPreviewView",
+      "c_type": "BcWholeLife_MappingPreviewView"
+    },
+    {
+      "family": "whole_life",
+      "definition": "EnergyBasis",
+      "c_type": "BcWholeLife_EnergyBasis"
+    },
+    {
+      "family": "whole_life",
+      "definition": "EnergyCarrier",
+      "c_type": "BcWholeLife_EnergyCarrier"
+    },
+    {
+      "family": "whole_life",
+      "definition": "EnergyCarrierRegistry",
+      "c_type": "BcWholeLife_EnergyCarrierRegistry"
+    },
+    {
+      "family": "whole_life",
+      "definition": "ScenarioHead",
+      "c_type": "BcWholeLife_ScenarioHead"
+    },
+    {
+      "family": "whole_life",
+      "definition": "ScenarioPage",
+      "c_type": "BcWholeLife_ScenarioPage"
+    },
+    {
+      "family": "whole_life",
+      "definition": "ScenarioDiscoveryContext",
+      "c_type": "BcWholeLife_ScenarioDiscoveryContext"
+    },
+    {
+      "family": "whole_life",
+      "definition": "EnergyAllocationBranch",
+      "c_type": "BcWholeLife_EnergyAllocationBranch"
+    },
+    {
+      "family": "whole_life",
+      "definition": "EnergySourceAllocation",
+      "c_type": "BcWholeLife_EnergySourceAllocation"
+    },
+    {
+      "family": "whole_life",
+      "definition": "EnergyAllocationRef",
+      "c_type": "BcWholeLife_EnergyAllocationRef"
+    },
+    {
+      "family": "whole_life",
+      "definition": "ModuleMapping",
+      "c_type": "BcWholeLife_ModuleMapping"
+    },
+    {
+      "family": "quantity",
+      "definition": "@root",
+      "c_type": "BcQuantity_Root"
+    },
+    {
+      "family": "quantity",
+      "definition": "Capabilities",
+      "c_type": "BcQuantity_Capabilities"
+    },
+    {
+      "family": "quantity",
+      "definition": "InventoryCreate",
+      "c_type": "BcQuantity_InventoryCreate"
+    },
+    {
+      "family": "quantity",
+      "definition": "InventorySlot",
+      "c_type": "BcQuantity_InventorySlot"
+    },
+    {
+      "family": "quantity",
+      "definition": "InventoryPage",
+      "c_type": "BcQuantity_InventoryPage"
+    },
+    {
+      "family": "quantity",
+      "definition": "ProjectIndex",
+      "c_type": "BcQuantity_ProjectIndex"
+    },
+    {
+      "family": "quantity",
+      "definition": "PrepareOptions",
+      "c_type": "BcQuantity_PrepareOptions"
+    },
+    {
+      "family": "quantity",
+      "definition": "PrepareMultipart",
+      "c_type": "BcQuantity_PrepareMultipart"
+    },
+    {
+      "family": "quantity",
+      "definition": "NormalizedRow",
+      "c_type": "BcQuantity_NormalizedRow"
+    },
+    {
+      "family": "quantity",
+      "definition": "IdentityBinding",
+      "c_type": "BcQuantity_IdentityBinding"
+    },
+    {
+      "family": "quantity",
+      "definition": "InventoryEntry",
+      "c_type": "BcQuantity_InventoryEntry"
+    },
+    {
+      "family": "quantity",
+      "definition": "InventoryRevision",
+      "c_type": "BcQuantity_InventoryRevision"
+    },
+    {
+      "family": "quantity",
+      "definition": "InventoryRevisionPage",
+      "c_type": "BcQuantity_InventoryRevisionPage"
+    },
+    {
+      "family": "quantity",
+      "definition": "DependencyDiagnostic",
+      "c_type": "BcQuantity_DependencyDiagnostic"
+    },
+    {
+      "family": "quantity",
+      "definition": "CorePublication",
+      "c_type": "BcQuantity_CorePublication"
+    },
+    {
+      "family": "quantity",
+      "definition": "ImportPreview",
+      "c_type": "BcQuantity_ImportPreview"
+    },
+    {
+      "family": "quantity",
+      "definition": "CommitCommand",
+      "c_type": "BcQuantity_CommitCommand"
+    },
+    {
+      "family": "quantity",
+      "definition": "ImportReceipt",
+      "c_type": "BcQuantity_ImportReceipt"
+    },
+    {
+      "family": "quantity",
+      "definition": "ImportResource",
+      "c_type": "BcQuantity_ImportResource"
+    },
+    {
+      "family": "quantity",
+      "definition": "ImportPage",
+      "c_type": "BcQuantity_ImportPage"
+    },
+    {
+      "family": "quantity",
+      "definition": "ReplayProbe",
+      "c_type": "BcQuantity_ReplayProbe"
+    },
+    {
+      "family": "quantity",
+      "definition": "WorkflowContext",
+      "c_type": "BcQuantity_WorkflowContext"
+    },
+    {
+      "family": "quantity",
+      "definition": "DiscoveryContext",
+      "c_type": "BcQuantity_DiscoveryContext"
+    },
+    {
+      "family": "quantity",
+      "definition": "ApplicationRequirementsResource",
+      "c_type": "BcQuantity_ApplicationRequirementsResource"
+    },
+    {
+      "family": "quantity",
+      "definition": "SupportContext",
+      "c_type": "BcQuantity_SupportContext"
+    },
+    {
+      "family": "quantity",
+      "definition": "SourceArtifactRecord",
+      "c_type": "BcQuantity_SourceArtifactRecord"
+    },
+    {
+      "family": "quantity",
+      "definition": "RawCsvCells",
+      "c_type": "BcQuantity_RawCsvCells"
+    },
+    {
+      "family": "quantity",
+      "definition": "SourceRowBinding",
+      "c_type": "BcQuantity_SourceRowBinding"
+    },
+    {
+      "family": "quantity",
+      "definition": "InputState",
+      "c_type": "BcQuantity_InputState"
+    },
+    {
+      "family": "quantity",
+      "definition": "CoreScenarioHead",
+      "c_type": "BcQuantity_CoreScenarioHead"
+    },
+    {
+      "family": "quantity",
+      "definition": "RebasePreviewRequest",
+      "c_type": "BcQuantity_RebasePreviewRequest"
+    },
+    {
+      "family": "quantity",
+      "definition": "DatasetPinChange",
+      "c_type": "BcQuantity_DatasetPinChange"
+    },
+    {
+      "family": "quantity",
+      "definition": "RebasePreview",
+      "c_type": "BcQuantity_RebasePreview"
+    },
+    {
+      "family": "quantity",
+      "definition": "RebaseCommitCommand",
+      "c_type": "BcQuantity_RebaseCommitCommand"
+    },
+    {
+      "family": "quantity",
+      "definition": "RebaseReceipt",
+      "c_type": "BcQuantity_RebaseReceipt"
+    },
+    {
+      "family": "quantity",
+      "definition": "RebaseResource",
+      "c_type": "BcQuantity_RebaseResource"
+    },
+    {
+      "family": "quantity",
+      "definition": "RebasePage",
+      "c_type": "BcQuantity_RebasePage"
+    },
+    {
+      "family": "quantity",
+      "definition": "ProvenanceBridge",
+      "c_type": "BcQuantity_ProvenanceBridge"
+    },
+    {
+      "family": "quantity",
+      "definition": "RebaseReplayProbe",
+      "c_type": "BcQuantity_RebaseReplayProbe"
+    },
+    {
+      "family": "quantity",
+      "definition": "RebaseWorkflowContext",
+      "c_type": "BcQuantity_RebaseWorkflowContext"
+    },
+    {
+      "family": "quantity",
+      "definition": "RebaseDiscoveryContext",
+      "c_type": "BcQuantity_RebaseDiscoveryContext"
+    },
+    {
+      "family": "server",
+      "definition": "@root",
+      "c_type": "BcServer_Root"
+    },
+    {
+      "family": "server",
+      "definition": "Hash",
+      "c_type": "BcServer_Hash"
+    },
+    {
+      "family": "server",
+      "definition": "Id",
+      "c_type": "BcServer_Id"
+    },
+    {
+      "family": "server",
+      "definition": "HttpsUrl",
+      "c_type": "BcServer_HttpsUrl"
+    },
+    {
+      "family": "server",
+      "definition": "AbsolutePath",
+      "c_type": "BcServer_AbsolutePath"
+    },
+    {
+      "family": "server",
+      "definition": "ExistingSecretRef",
+      "c_type": "BcServer_ExistingSecretRef"
+    },
+    {
+      "family": "server",
+      "definition": "Decimal",
+      "c_type": "BcServer_Decimal"
+    },
+    {
+      "family": "server",
+      "definition": "Actor",
+      "c_type": "BcServer_Actor"
+    },
+    {
+      "family": "server",
+      "definition": "Pin",
+      "c_type": "BcServer_Pin"
+    },
+    {
+      "family": "server",
+      "definition": "Role",
+      "c_type": "BcServer_Role"
+    },
+    {
+      "family": "server",
+      "definition": "Action",
+      "c_type": "BcServer_Action"
+    },
+    {
+      "family": "server",
+      "definition": "DatabaseStore",
+      "c_type": "BcServer_DatabaseStore"
+    },
+    {
+      "family": "server",
+      "definition": "ImagePin",
+      "c_type": "BcServer_ImagePin"
+    },
+    {
+      "family": "server",
+      "definition": "PublishedPort",
+      "c_type": "BcServer_PublishedPort"
+    },
+    {
+      "family": "server",
+      "definition": "PrivateService",
+      "c_type": "BcServer_PrivateService"
+    },
+    {
+      "family": "server",
+      "definition": "Topology",
+      "c_type": "BcServer_Topology"
+    },
+    {
+      "family": "server",
+      "definition": "Stack",
+      "c_type": "BcServer_Stack"
+    },
+    {
+      "family": "server",
+      "definition": "JwksPolicy",
+      "c_type": "BcServer_JwksPolicy"
+    },
+    {
+      "family": "server",
+      "definition": "OidcPolicy",
+      "c_type": "BcServer_OidcPolicy"
+    },
+    {
+      "family": "server",
+      "definition": "AuthorizationPolicy",
+      "c_type": "BcServer_AuthorizationPolicy"
+    },
+    {
+      "family": "server",
+      "definition": "DatabasePolicy",
+      "c_type": "BcServer_DatabasePolicy"
+    },
+    {
+      "family": "server",
+      "definition": "StoragePolicy",
+      "c_type": "BcServer_StoragePolicy"
+    },
+    {
+      "family": "server",
+      "definition": "JobsPolicy",
+      "c_type": "BcServer_JobsPolicy"
+    },
+    {
+      "family": "server",
+      "definition": "BackupPolicy",
+      "c_type": "BcServer_BackupPolicy"
+    },
+    {
+      "family": "server",
+      "definition": "AiPolicy",
+      "c_type": "BcServer_AiPolicy"
+    },
+    {
+      "family": "server",
+      "definition": "ObservabilityPolicy",
+      "c_type": "BcServer_ObservabilityPolicy"
+    },
+    {
+      "family": "server",
+      "definition": "ServerProfile",
+      "c_type": "BcServer_ServerProfile"
+    },
+    {
+      "family": "server",
+      "definition": "JwksKeyMetadata",
+      "c_type": "BcServer_JwksKeyMetadata"
+    },
+    {
+      "family": "server",
+      "definition": "JwksMetadata",
+      "c_type": "BcServer_JwksMetadata"
+    },
+    {
+      "family": "server",
+      "definition": "TokenProbe",
+      "c_type": "BcServer_TokenProbe"
+    },
+    {
+      "family": "server",
+      "definition": "Membership",
+      "c_type": "BcServer_Membership"
+    },
+    {
+      "family": "server",
+      "definition": "ResourceDefinition",
+      "c_type": "BcServer_ResourceDefinition"
+    },
+    {
+      "family": "server",
+      "definition": "ResourceNamespace",
+      "c_type": "BcServer_ResourceNamespace"
+    },
+    {
+      "family": "server",
+      "definition": "ScopedObject",
+      "c_type": "BcServer_ScopedObject"
+    },
+    {
+      "family": "server",
+      "definition": "AuthorizationProbe",
+      "c_type": "BcServer_AuthorizationProbe"
+    },
+    {
+      "family": "server",
+      "definition": "PublicationCommand",
+      "c_type": "BcServer_PublicationCommand"
+    },
+    {
+      "family": "server",
+      "definition": "OperationScope",
+      "c_type": "BcServer_OperationScope"
+    },
+    {
+      "family": "server",
+      "definition": "CasCondition",
+      "c_type": "BcServer_CasCondition"
+    },
+    {
+      "family": "server",
+      "definition": "RetainedPin",
+      "c_type": "BcServer_RetainedPin"
+    },
+    {
+      "family": "server",
+      "definition": "PublicationProbe",
+      "c_type": "BcServer_PublicationProbe"
+    },
+    {
+      "family": "server",
+      "definition": "JobProbe",
+      "c_type": "BcServer_JobProbe"
+    },
+    {
+      "family": "server",
+      "definition": "DecimalRow",
+      "c_type": "BcServer_DecimalRow"
+    },
+    {
+      "family": "server",
+      "definition": "StorageProbe",
+      "c_type": "BcServer_StorageProbe"
+    },
+    {
+      "family": "server",
+      "definition": "BackupArtifact",
+      "c_type": "BcServer_BackupArtifact"
+    },
+    {
+      "family": "server",
+      "definition": "BackupFile",
+      "c_type": "BcServer_BackupFile"
+    },
+    {
+      "family": "server",
+      "definition": "BackupProbe",
+      "c_type": "BcServer_BackupProbe"
+    },
+    {
+      "family": "server",
+      "definition": "SourcePermission",
+      "c_type": "BcServer_SourcePermission"
+    },
+    {
+      "family": "server",
+      "definition": "AiProbe",
+      "c_type": "BcServer_AiProbe"
+    },
+    {
+      "family": "server",
+      "definition": "ServerVector",
+      "c_type": "BcServer_ServerVector"
+    },
+    {
+      "family": "ui",
+      "definition": "@root",
+      "c_type": "BcUi_Root"
+    },
+    {
+      "family": "ui",
+      "definition": "ScenarioSummary",
+      "c_type": "BcUi_ScenarioSummary"
+    },
+    {
+      "family": "ui",
+      "definition": "ScenarioSummaryPage",
+      "c_type": "BcUi_ScenarioSummaryPage"
+    },
+    {
+      "family": "ui",
+      "definition": "CalculationSummary",
+      "c_type": "BcUi_CalculationSummary"
+    },
+    {
+      "family": "ui",
+      "definition": "CalculationCoveragePage",
+      "c_type": "BcUi_CalculationCoveragePage"
+    },
+    {
+      "family": "ui",
+      "definition": "AssessmentInputReviewPage",
+      "c_type": "BcUi_AssessmentInputReviewPage"
+    },
+    {
+      "family": "ui",
+      "definition": "ComparisonSummary",
+      "c_type": "BcUi_ComparisonSummary"
+    },
+    {
+      "family": "ui",
+      "definition": "ComparisonItemPage",
+      "c_type": "BcUi_ComparisonItemPage"
+    },
+    {
+      "family": "ui",
+      "definition": "ScenarioSubjectReview",
+      "c_type": "BcUi_ScenarioSubjectReview"
+    },
+    {
+      "family": "ui",
+      "definition": "ScenarioSubjectPage",
+      "c_type": "BcUi_ScenarioSubjectPage"
+    },
+    {
+      "family": "whole_life_rt",
+      "definition": "@root",
+      "c_type": "BcWholeLifeRt_Root"
+    },
+    {
+      "family": "whole_life_rt",
+      "definition": "PolicyConfigureRequest",
+      "c_type": "BcWholeLifeRt_PolicyConfigureRequest"
+    },
+    {
+      "family": "whole_life_rt",
+      "definition": "InputAcceptanceReview",
+      "c_type": "BcWholeLifeRt_InputAcceptanceReview"
+    },
+    {
+      "family": "policy_rt",
+      "definition": "@root",
+      "c_type": "BcPolicyRt_Root"
+    },
+    {
+      "family": "policy_rt",
+      "definition": "PolicyBindingPage",
+      "c_type": "BcPolicyRt_PolicyBindingPage"
+    },
+    {
+      "family": "epd_rt",
+      "definition": "@root",
+      "c_type": "BcEpdRt_Root"
+    },
+    {
+      "family": "epd_rt",
+      "definition": "Source",
+      "c_type": "BcEpdRt_Source"
+    },
+    {
+      "family": "epd_rt",
+      "definition": "ModuleBinding",
+      "c_type": "BcEpdRt_ModuleBinding"
+    },
+    {
+      "family": "epd_rt",
+      "definition": "ImpactBinding",
+      "c_type": "BcEpdRt_ImpactBinding"
+    },
+    {
+      "family": "epd_rt",
+      "definition": "ContextInput",
+      "c_type": "BcEpdRt_ContextInput"
+    },
+    {
+      "family": "epd_rt",
+      "definition": "Context",
+      "c_type": "BcEpdRt_Context"
+    },
+    {
+      "family": "epd_rt",
+      "definition": "ReviewInput",
+      "c_type": "BcEpdRt_ReviewInput"
+    },
+    {
+      "family": "epd_rt",
+      "definition": "Review",
+      "c_type": "BcEpdRt_Review"
+    },
+    {
+      "family": "epd_rt",
+      "definition": "ContextDetails",
+      "c_type": "BcEpdRt_ContextDetails"
+    },
+    {
+      "family": "epd_rt",
+      "definition": "ContextPage",
+      "c_type": "BcEpdRt_ContextPage"
+    },
+    {
+      "family": "epd_set_rt",
+      "definition": "@root",
+      "c_type": "BcEpdSetRt_Root"
+    },
+    {
+      "family": "epd_set_rt",
+      "definition": "DeclarationIdentity",
+      "c_type": "BcEpdSetRt_DeclarationIdentity"
+    },
+    {
+      "family": "epd_set_rt",
+      "definition": "Source",
+      "c_type": "BcEpdSetRt_Source"
+    },
+    {
+      "family": "epd_set_rt",
+      "definition": "Claim",
+      "c_type": "BcEpdSetRt_Claim"
+    },
+    {
+      "family": "epd_set_rt",
+      "definition": "Representation",
+      "c_type": "BcEpdSetRt_Representation"
+    },
+    {
+      "family": "epd_set_rt",
+      "definition": "SourceSetInput",
+      "c_type": "BcEpdSetRt_SourceSetInput"
+    },
+    {
+      "family": "epd_set_rt",
+      "definition": "CellScope",
+      "c_type": "BcEpdSetRt_CellScope"
+    },
+    {
+      "family": "epd_set_rt",
+      "definition": "CellObservation",
+      "c_type": "BcEpdSetRt_CellObservation"
+    },
+    {
+      "family": "epd_set_rt",
+      "definition": "Cell",
+      "c_type": "BcEpdSetRt_Cell"
+    },
+    {
+      "family": "epd_set_rt",
+      "definition": "SourceSet",
+      "c_type": "BcEpdSetRt_SourceSet"
+    },
+    {
+      "family": "epd_set_rt",
+      "definition": "CellDecision",
+      "c_type": "BcEpdSetRt_CellDecision"
+    },
+    {
+      "family": "epd_set_rt",
+      "definition": "SourceSetReviewInput",
+      "c_type": "BcEpdSetRt_SourceSetReviewInput"
+    },
+    {
+      "family": "epd_set_rt",
+      "definition": "SourceSetReview",
+      "c_type": "BcEpdSetRt_SourceSetReview"
+    },
+    {
+      "family": "epd_set_rt",
+      "definition": "ProgrammeStatusInput",
+      "c_type": "BcEpdSetRt_ProgrammeStatusInput"
+    },
+    {
+      "family": "epd_set_rt",
+      "definition": "ProgrammeStatus",
+      "c_type": "BcEpdSetRt_ProgrammeStatus"
+    },
+    {
+      "family": "epd_set_rt",
+      "definition": "SourceSetDetails",
+      "c_type": "BcEpdSetRt_SourceSetDetails"
+    },
+    {
+      "family": "epd_set_rt",
+      "definition": "SourceSetPage",
+      "c_type": "BcEpdSetRt_SourceSetPage"
+    },
+    {
+      "family": "ifc_rt",
+      "definition": "@root",
+      "c_type": "BcIfcRt_Root"
+    },
+    {
+      "family": "ifc_rt",
+      "definition": "Input",
+      "c_type": "BcIfcRt_Input"
+    },
+    {
+      "family": "ifc_rt",
+      "definition": "Receipt",
+      "c_type": "BcIfcRt_Receipt"
+    },
+    {
+      "family": "ifc_rt",
+      "definition": "ReplacementImportOptions",
+      "c_type": "BcIfcRt_ReplacementImportOptions"
+    },
+    {
+      "family": "ifc_rt",
+      "definition": "ReplacementPreviewInput",
+      "c_type": "BcIfcRt_ReplacementPreviewInput"
+    },
+    {
+      "family": "ifc_rt",
+      "definition": "ReplacementPreview",
+      "c_type": "BcIfcRt_ReplacementPreview"
+    },
+    {
+      "family": "ifc_rt",
+      "definition": "IdentityMappingInput",
+      "c_type": "BcIfcRt_IdentityMappingInput"
+    },
+    {
+      "family": "ifc_rt",
+      "definition": "IdentityMappingRevision",
+      "c_type": "BcIfcRt_IdentityMappingRevision"
+    },
+    {
+      "family": "ifc_rt",
+      "definition": "MappingConfirmInput",
+      "c_type": "BcIfcRt_MappingConfirmInput"
+    },
+    {
+      "family": "ifc_rt",
+      "definition": "ReplacementCommitInput",
+      "c_type": "BcIfcRt_ReplacementCommitInput"
+    },
+    {
+      "family": "ifc_rt",
+      "definition": "ReplacementReceipt",
+      "c_type": "BcIfcRt_ReplacementReceipt"
+    },
+    {
+      "family": "ifc_rt",
+      "definition": "QuantityDerivationProof",
+      "c_type": "BcIfcRt_QuantityDerivationProof"
+    },
+    {
+      "family": "ifc_rt",
+      "definition": "QuantityInterpretationInput",
+      "c_type": "BcIfcRt_QuantityInterpretationInput"
+    },
+    {
+      "family": "ifc_rt",
+      "definition": "QuantityInterpretationReceipt",
+      "c_type": "BcIfcRt_QuantityInterpretationReceipt"
+    },
+    {
+      "family": "inventory_rt",
+      "definition": "@root",
+      "c_type": "BcInventoryRt_Root"
+    },
+    {
+      "family": "inventory_rt",
+      "definition": "SourcePin",
+      "c_type": "BcInventoryRt_SourcePin"
+    },
+    {
+      "family": "inventory_rt",
+      "definition": "Declaration",
+      "c_type": "BcInventoryRt_Declaration"
+    },
+    {
+      "family": "inventory_rt",
+      "definition": "Input",
+      "c_type": "BcInventoryRt_Input"
+    },
+    {
+      "family": "inventory_rt",
+      "definition": "Receipt",
+      "c_type": "BcInventoryRt_Receipt"
+    },
+    {
+      "family": "source_rt",
+      "definition": "@root",
+      "c_type": "BcSourceRt_Root"
+    },
+    {
+      "family": "source_rt",
+      "definition": "Metadata",
+      "c_type": "BcSourceRt_Metadata"
+    },
+    {
+      "family": "source_rt",
+      "definition": "Receipt",
+      "c_type": "BcSourceRt_Receipt"
+    },
+    {
+      "family": "source_rt",
+      "definition": "Capabilities",
+      "c_type": "BcSourceRt_Capabilities"
+    },
+    {
+      "family": "export_rt",
+      "definition": "@root",
+      "c_type": "BcExportRt_Root"
+    },
+    {
+      "family": "export_rt",
+      "definition": "SnapshotPin",
+      "c_type": "BcExportRt_SnapshotPin"
+    },
+    {
+      "family": "export_rt",
+      "definition": "SourcePin",
+      "c_type": "BcExportRt_SourcePin"
+    },
+    {
+      "family": "export_rt",
+      "definition": "Receipt",
+      "c_type": "BcExportRt_Receipt"
+    },
+    {
+      "family": "export_rt",
+      "definition": "EpdCapture",
+      "c_type": "BcExportRt_EpdCapture"
+    },
+    {
+      "family": "export_rt",
+      "definition": "Document",
+      "c_type": "BcExportRt_Document"
+    },
+    {
+      "family": "export_rt",
+      "definition": "Export",
+      "c_type": "BcExportRt_Export"
+    },
+    {
+      "family": "export_rt",
+      "definition": "ArtifactRef",
+      "c_type": "BcExportRt_ArtifactRef"
+    },
+    {
+      "family": "physical_rt",
+      "definition": "@root",
+      "c_type": "BcPhysicalRt_Root"
+    },
+    {
+      "family": "physical_rt",
+      "definition": "PhysicalPreviewIndex",
+      "c_type": "BcPhysicalRt_PhysicalPreviewIndex"
+    },
+    {
+      "family": "physical_rt",
+      "definition": "PhysicalFlowChoice",
+      "c_type": "BcPhysicalRt_PhysicalFlowChoice"
+    },
+    {
+      "family": "physical_rt",
+      "definition": "PhysicalSourceLineChoice",
+      "c_type": "BcPhysicalRt_PhysicalSourceLineChoice"
+    },
+    {
+      "family": "physical_rt",
+      "definition": "PhysicalRecordPage",
+      "c_type": "BcPhysicalRt_PhysicalRecordPage"
+    },
+    {
+      "family": "physical_rt",
+      "definition": "PhysicalPreviewDocument",
+      "c_type": "BcPhysicalRt_PhysicalPreviewDocument"
+    },
+    {
+      "family": "physical_rt",
+      "definition": "PhysicalLifecycleResourceWrite",
+      "c_type": "BcPhysicalRt_PhysicalLifecycleResourceWrite"
+    },
+    {
+      "family": "physical_rt",
+      "definition": "TransportAllocationViewIndex",
+      "c_type": "BcPhysicalRt_TransportAllocationViewIndex"
+    },
+    {
+      "family": "physical_rt",
+      "definition": "TransportAllocationViewDocument",
+      "c_type": "BcPhysicalRt_TransportAllocationViewDocument"
+    },
+    {
+      "family": "physical_rt",
+      "definition": "TransportAllocationPage",
+      "c_type": "BcPhysicalRt_TransportAllocationPage"
+    },
+    {
+      "family": "energy_rt",
+      "definition": "@root",
+      "c_type": "BcEnergyRt_Root"
+    },
+    {
+      "family": "energy_rt",
+      "definition": "SourcePin",
+      "c_type": "BcEnergyRt_SourcePin"
+    },
+    {
+      "family": "energy_rt",
+      "definition": "RecordPin",
+      "c_type": "BcEnergyRt_RecordPin"
+    },
+    {
+      "family": "energy_rt",
+      "definition": "PvSourceDocument",
+      "c_type": "BcEnergyRt_PvSourceDocument"
+    },
+    {
+      "family": "energy_rt",
+      "definition": "PvSourceCheck",
+      "c_type": "BcEnergyRt_PvSourceCheck"
+    },
+    {
+      "family": "energy_rt",
+      "definition": "SourceUploadResult",
+      "c_type": "BcEnergyRt_SourceUploadResult"
+    },
+    {
+      "family": "energy_rt",
+      "definition": "SnapshotCapture",
+      "c_type": "BcEnergyRt_SnapshotCapture"
+    },
+    {
+      "family": "energy_rt",
+      "definition": "SourceChecksView",
+      "c_type": "BcEnergyRt_SourceChecksView"
+    },
+    {
+      "family": "pv_numeric_rt",
+      "definition": "@root",
+      "c_type": "BcPvNumericRt_Root"
+    },
+    {
+      "family": "pv_numeric_rt",
+      "definition": "SourcePin",
+      "c_type": "BcPvNumericRt_SourcePin"
+    },
+    {
+      "family": "pv_numeric_rt",
+      "definition": "PvSourceDocument",
+      "c_type": "BcPvNumericRt_PvSourceDocument"
+    },
+    {
+      "family": "pv_numeric_rt",
+      "definition": "AllocationView",
+      "c_type": "BcPvNumericRt_AllocationView"
+    },
+    {
+      "family": "pv_numeric_rt",
+      "definition": "PvSourceCheck",
+      "c_type": "BcPvNumericRt_PvSourceCheck"
+    },
+    {
+      "family": "pv_numeric_rt",
+      "definition": "SourceUploadResult",
+      "c_type": "BcPvNumericRt_SourceUploadResult"
+    },
+    {
+      "family": "pv_numeric_rt",
+      "definition": "SnapshotCapture",
+      "c_type": "BcPvNumericRt_SnapshotCapture"
+    },
+    {
+      "family": "pv_numeric_rt",
+      "definition": "SourceChecksView",
+      "c_type": "BcPvNumericRt_SourceChecksView"
+    },
+    {
+      "family": "maintenance_rt",
+      "definition": "@root",
+      "c_type": "BcMaintenanceRt_Root"
+    },
+    {
+      "family": "maintenance_rt",
+      "definition": "Selection",
+      "c_type": "BcMaintenanceRt_Selection"
+    },
+    {
+      "family": "maintenance_rt",
+      "definition": "BaseContext",
+      "c_type": "BcMaintenanceRt_BaseContext"
+    },
+    {
+      "family": "maintenance_rt",
+      "definition": "BindingWrite",
+      "c_type": "BcMaintenanceRt_BindingWrite"
+    },
+    {
+      "family": "maintenance_rt",
+      "definition": "Binding",
+      "c_type": "BcMaintenanceRt_Binding"
+    },
+    {
+      "family": "maintenance_rt",
+      "definition": "Projection",
+      "c_type": "BcMaintenanceRt_Projection"
+    },
+    {
+      "family": "maintenance_rt",
+      "definition": "Capture",
+      "c_type": "BcMaintenanceRt_Capture"
+    },
+    {
+      "family": "maintenance_rt",
+      "definition": "SourceSelectionPage",
+      "c_type": "BcMaintenanceRt_SourceSelectionPage"
+    },
+    {
+      "family": "maintenance_rt",
+      "definition": "BindingDetails",
+      "c_type": "BcMaintenanceRt_BindingDetails"
+    },
+    {
+      "family": "average_rt",
+      "definition": "@root",
+      "c_type": "BcAverageRt_Root"
+    },
+    {
+      "family": "average_rt",
+      "definition": "SourceArtifact",
+      "c_type": "BcAverageRt_SourceArtifact"
+    },
+    {
+      "family": "average_rt",
+      "definition": "SourceSelectionDescriptor",
+      "c_type": "BcAverageRt_SourceSelectionDescriptor"
+    },
+    {
+      "family": "average_rt",
+      "definition": "SourceAnchorPreparation",
+      "c_type": "BcAverageRt_SourceAnchorPreparation"
+    },
+    {
+      "family": "average_rt",
+      "definition": "SourceContext",
+      "c_type": "BcAverageRt_SourceContext"
+    },
+    {
+      "family": "average_rt",
+      "definition": "Calculation",
+      "c_type": "BcAverageRt_Calculation"
+    },
+    {
+      "family": "average_rt",
+      "definition": "ModelRevision",
+      "c_type": "BcAverageRt_ModelRevision"
+    },
+    {
+      "family": "average_rt",
+      "definition": "PreparedCandidate",
+      "c_type": "BcAverageRt_PreparedCandidate"
+    },
+    {
+      "family": "average_rt",
+      "definition": "TargetSelection",
+      "c_type": "BcAverageRt_TargetSelection"
+    },
+    {
+      "family": "average_rt",
+      "definition": "Binding",
+      "c_type": "BcAverageRt_Binding"
+    },
+    {
+      "family": "average_rt",
+      "definition": "Projection",
+      "c_type": "BcAverageRt_Projection"
+    },
+    {
+      "family": "average_rt",
+      "definition": "PeriodAttribution",
+      "c_type": "BcAverageRt_PeriodAttribution"
+    },
+    {
+      "family": "average_rt",
+      "definition": "SnapshotCapture",
+      "c_type": "BcAverageRt_SnapshotCapture"
+    },
+    {
+      "family": "average_rt",
+      "definition": "PrepareRequest",
+      "c_type": "BcAverageRt_PrepareRequest"
+    },
+    {
+      "family": "average_rt",
+      "definition": "BindRequest",
+      "c_type": "BcAverageRt_BindRequest"
+    },
+    {
+      "family": "average_rt",
+      "definition": "PeriodAttributionView",
+      "c_type": "BcAverageRt_PeriodAttributionView"
+    },
+    {
+      "family": "average_v2_rt",
+      "definition": "@root",
+      "c_type": "BcAverageV2Rt_Root"
+    },
+    {
+      "family": "average_v2_rt",
+      "definition": "SourcePin",
+      "c_type": "BcAverageV2Rt_SourcePin"
+    },
+    {
+      "family": "average_v2_rt",
+      "definition": "SourceArtifact",
+      "c_type": "BcAverageV2Rt_SourceArtifact"
+    },
+    {
+      "family": "average_v2_rt",
+      "definition": "SourceSelection",
+      "c_type": "BcAverageV2Rt_SourceSelection"
+    },
+    {
+      "family": "average_v2_rt",
+      "definition": "SourceFactsDocument",
+      "c_type": "BcAverageV2Rt_SourceFactsDocument"
+    },
+    {
+      "family": "average_v2_rt",
+      "definition": "SourcePlanIndex",
+      "c_type": "BcAverageV2Rt_SourcePlanIndex"
+    },
+    {
+      "family": "average_v2_rt",
+      "definition": "SourceAnchor",
+      "c_type": "BcAverageV2Rt_SourceAnchor"
+    },
+    {
+      "family": "average_v2_rt",
+      "definition": "RslWitness",
+      "c_type": "BcAverageV2Rt_RslWitness"
+    },
+    {
+      "family": "average_v2_rt",
+      "definition": "FormulaKey",
+      "c_type": "BcAverageV2Rt_FormulaKey"
+    },
+    {
+      "family": "average_v2_rt",
+      "definition": "Calculation",
+      "c_type": "BcAverageV2Rt_Calculation"
+    },
+    {
+      "family": "average_v2_rt",
+      "definition": "FactorModel",
+      "c_type": "BcAverageV2Rt_FactorModel"
+    },
+    {
+      "family": "average_v2_rt",
+      "definition": "Candidate",
+      "c_type": "BcAverageV2Rt_Candidate"
+    },
+    {
+      "family": "average_v2_rt",
+      "definition": "TargetSelection",
+      "c_type": "BcAverageV2Rt_TargetSelection"
+    },
+    {
+      "family": "average_v2_rt",
+      "definition": "Binding",
+      "c_type": "BcAverageV2Rt_Binding"
+    },
+    {
+      "family": "average_v2_rt",
+      "definition": "SourcePlanPrepareRequest",
+      "c_type": "BcAverageV2Rt_SourcePlanPrepareRequest"
+    },
+    {
+      "family": "average_v2_rt",
+      "definition": "SourcePlanSummary",
+      "c_type": "BcAverageV2Rt_SourcePlanSummary"
+    },
+    {
+      "family": "average_v2_rt",
+      "definition": "SourceFactorChoice",
+      "c_type": "BcAverageV2Rt_SourceFactorChoice"
+    },
+    {
+      "family": "average_v2_rt",
+      "definition": "SourceMaterialRow",
+      "c_type": "BcAverageV2Rt_SourceMaterialRow"
+    },
+    {
+      "family": "average_v2_rt",
+      "definition": "SourceMaterialPage",
+      "c_type": "BcAverageV2Rt_SourceMaterialPage"
+    },
+    {
+      "family": "average_v2_rt",
+      "definition": "ModelPrepareRequest",
+      "c_type": "BcAverageV2Rt_ModelPrepareRequest"
+    },
+    {
+      "family": "average_v2_rt",
+      "definition": "BindingCommonSelection",
+      "c_type": "BcAverageV2Rt_BindingCommonSelection"
+    },
+    {
+      "family": "average_v2_rt",
+      "definition": "BindingItemSelection",
+      "c_type": "BcAverageV2Rt_BindingItemSelection"
+    },
+    {
+      "family": "average_v2_rt",
+      "definition": "BindBatchRequest",
+      "c_type": "BcAverageV2Rt_BindBatchRequest"
+    },
+    {
+      "family": "average_v2_rt",
+      "definition": "BindBatchItemResult",
+      "c_type": "BcAverageV2Rt_BindBatchItemResult"
+    },
+    {
+      "family": "average_v2_rt",
+      "definition": "BindBatchReceipt",
+      "c_type": "BcAverageV2Rt_BindBatchReceipt"
+    },
+    {
+      "family": "average_v2_rt",
+      "definition": "SnapshotPin",
+      "c_type": "BcAverageV2Rt_SnapshotPin"
+    },
+    {
+      "family": "average_v2_rt",
+      "definition": "PeriodAttributionRow",
+      "c_type": "BcAverageV2Rt_PeriodAttributionRow"
+    },
+    {
+      "family": "average_v2_rt",
+      "definition": "BindingSelectionIndex",
+      "c_type": "BcAverageV2Rt_BindingSelectionIndex"
+    },
+    {
+      "family": "average_v2_rt",
+      "definition": "BindingProgressRow",
+      "c_type": "BcAverageV2Rt_BindingProgressRow"
+    },
+    {
+      "family": "average_v2_rt",
+      "definition": "BindingProgressPage",
+      "c_type": "BcAverageV2Rt_BindingProgressPage"
+    },
+    {
+      "family": "average_v2_rt",
+      "definition": "AttributionPage",
+      "c_type": "BcAverageV2Rt_AttributionPage"
+    },
+    {
+      "family": "average_v2_rt",
+      "definition": "AttributionPagePin",
+      "c_type": "BcAverageV2Rt_AttributionPagePin"
+    },
+    {
+      "family": "average_v2_rt",
+      "definition": "CustodyRecordPin",
+      "c_type": "BcAverageV2Rt_CustodyRecordPin"
+    },
+    {
+      "family": "average_v2_rt",
+      "definition": "CaptureCustodyDocument",
+      "c_type": "BcAverageV2Rt_CaptureCustodyDocument"
+    },
+    {
+      "family": "average_v2_rt",
+      "definition": "SnapshotCaptureIndex",
+      "c_type": "BcAverageV2Rt_SnapshotCaptureIndex"
+    },
+    {
+      "family": "average_v2_rt",
+      "definition": "PeriodSummary",
+      "c_type": "BcAverageV2Rt_PeriodSummary"
+    },
+    {
+      "family": "average_v2_rt",
+      "definition": "PeriodRows",
+      "c_type": "BcAverageV2Rt_PeriodRows"
+    },
+    {
+      "family": "water_cycle_rt",
+      "definition": "@root",
+      "c_type": "BcWaterCycleRt_Root"
+    },
+    {
+      "family": "water_cycle_rt",
+      "definition": "SourceArtifact",
+      "c_type": "BcWaterCycleRt_SourceArtifact"
+    },
+    {
+      "family": "water_cycle_rt",
+      "definition": "SourceDocument",
+      "c_type": "BcWaterCycleRt_SourceDocument"
+    },
+    {
+      "family": "water_cycle_rt",
+      "definition": "PrepareInput",
+      "c_type": "BcWaterCycleRt_PrepareInput"
+    },
+    {
+      "family": "water_cycle_rt",
+      "definition": "PreparedModel",
+      "c_type": "BcWaterCycleRt_PreparedModel"
+    },
+    {
+      "family": "water_cycle_rt",
+      "definition": "ReviewInput",
+      "c_type": "BcWaterCycleRt_ReviewInput"
+    },
+    {
+      "family": "water_cycle_rt",
+      "definition": "BindInput",
+      "c_type": "BcWaterCycleRt_BindInput"
+    },
+    {
+      "family": "water_cycle_rt",
+      "definition": "Binding",
+      "c_type": "BcWaterCycleRt_Binding"
+    },
+    {
+      "family": "water_cycle_rt",
+      "definition": "BindingSources",
+      "c_type": "BcWaterCycleRt_BindingSources"
+    },
+    {
+      "family": "water_cycle_rt",
+      "definition": "SnapshotCapture",
+      "c_type": "BcWaterCycleRt_SnapshotCapture"
+    },
+    {
+      "family": "water_cycle_rt",
+      "definition": "AttributionView",
+      "c_type": "BcWaterCycleRt_AttributionView"
+    },
+    {
+      "family": "water_cycle_rt",
+      "definition": "SourceChecksView",
+      "c_type": "BcWaterCycleRt_SourceChecksView"
+    },
+    {
+      "family": "review_batch_rt",
+      "definition": "@root",
+      "c_type": "BcReviewBatchRt_Root"
+    },
+    {
+      "family": "review_batch_rt",
+      "definition": "ReviewBatchItem",
+      "c_type": "BcReviewBatchRt_ReviewBatchItem"
+    },
+    {
+      "family": "review_batch_rt",
+      "definition": "ReviewBatchRequest",
+      "c_type": "BcReviewBatchRt_ReviewBatchRequest"
+    },
+    {
+      "family": "review_batch_rt",
+      "definition": "ReviewBatchReceipt",
+      "c_type": "BcReviewBatchRt_ReviewBatchReceipt"
+    },
+    {
+      "family": "template_annual_energy",
+      "definition": "@root",
+      "c_type": "BcTemplateAnnualEnergy_Root"
+    },
+    {
+      "family": "template_annual_water",
+      "definition": "@root",
+      "c_type": "BcTemplateAnnualWater_Root"
+    },
+    {
+      "family": "template_equipment_schedule",
+      "definition": "@root",
+      "c_type": "BcTemplateEquipmentSchedule_Root"
+    },
+    {
+      "family": "template_lifecycle_events",
+      "definition": "@root",
+      "c_type": "BcTemplateLifecycleEvents_Root"
+    },
+    {
+      "family": "template_material_schedule",
+      "definition": "@root",
+      "c_type": "BcTemplateMaterialSchedule_Root"
+    },
+    {
+      "family": "template_source_intensity",
+      "definition": "@root",
+      "c_type": "BcTemplateSourceIntensity_Root"
+    },
+    {
+      "family": "template_transport_legs",
+      "definition": "@root",
+      "c_type": "BcTemplateTransportLegs_Root"
+    }
+  ]
+}

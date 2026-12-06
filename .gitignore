@@ -1,0 +1,14 @@
+node_modules/
+dist/
+source/packages/contracts/dist/
+*.tsbuildinfo
+playwright-report/
+test-results/
+coverage/
+.env
+.env.*
+.npmrc
+*.pem
+*.key
+__pycache__/
+.local/

@@ -1,0 +1,3357 @@
+{
+  "source_commit": "a80a0cb94834dc0267f323aae9b60218eec04455",
+  "scope": "Selected core source and original frontend components; runnable public sample uses synthetic test fixtures.",
+  "excluded": [
+    "original Git history",
+    "production deployment and identities",
+    "organizer IFC/workbook/PDF assets",
+    "historical validation outputs",
+    "integrated presentation, energy and hardware applications",
+    "React Bits navigation and scanner code and original frontend entry point"
+  ],
+  "files": [
+    {
+      "path": "source/apps/carbon-api/api.c",
+      "original_path": "apps/carbon-api/api.c",
+      "sha256": "60ea6abf3ddabe7515792edbc0276d5d59732e7dbf520096b021d74bc8069393"
+    },
+    {
+      "path": "source/apps/carbon-api/api.h",
+      "original_path": "apps/carbon-api/api.h",
+      "sha256": "6ad2db8938fabba2af6723e0a67b1ba50623286e1dcb2f37b23588a605e49acd"
+    },
+    {
+      "path": "source/apps/carbon-api/artifacts.c",
+      "original_path": "apps/carbon-api/artifacts.c",
+      "sha256": "ea7f56e420c910c86a1bcc1f798f74aab43ae8ac1d2e3807fb6173f3d5091a58"
+    },
+    {
+      "path": "source/apps/carbon-api/assessments.c",
+      "original_path": "apps/carbon-api/assessments.c",
+      "sha256": "3e599903507cce03bb8e7db87657cec75b8000f977f3f408bc0c7fddfff7767f"
+    },
+    {
+      "path": "source/apps/carbon-api/average_replacements.c",
+      "original_path": "apps/carbon-api/average_replacements.c",
+      "sha256": "269483f58c04abcd74790612c84d06006b230c4ec5cc77ed9e6b5f6a2cb228ef"
+    },
+    {
+      "path": "source/apps/carbon-api/average_replacements.h",
+      "original_path": "apps/carbon-api/average_replacements.h",
+      "sha256": "24e4c4c2169fdece859af18026bf3527497d0c48d9686e7623b5211444e7a8b9"
+    },
+    {
+      "path": "source/apps/carbon-api/average_replacements_v2.c",
+      "original_path": "apps/carbon-api/average_replacements_v2.c",
+      "sha256": "048fd1d030c5b0d8523d55d4ac5dd38e424ddd574396fe93b939575624e72e33"
+    },
+    {
+      "path": "source/apps/carbon-api/average_replacements_v2.h",
+      "original_path": "apps/carbon-api/average_replacements_v2.h",
+      "sha256": "cf758fae5925a87aa9fd1a1468aa60d1da4f0c21bdb07970c33ca2ef48e48b5e"
+    },
+    {
+      "path": "source/apps/carbon-api/average_v2_authority.c",
+      "original_path": "apps/carbon-api/average_v2_authority.c",
+      "sha256": "f8f2a3daf084b0a9aef3cb45505cd80a8ada6ec111dc78e2a5f98dd5685b8d3f"
+    },
+    {
+      "path": "source/apps/carbon-api/average_v2_authority.h",
+      "original_path": "apps/carbon-api/average_v2_authority.h",
+      "sha256": "58f0302a82b254ad10e1450e3978318cd89ee64b00e1238b6417d6047813dc32"
+    },
+    {
+      "path": "source/apps/carbon-api/calculations.c",
+      "original_path": "apps/carbon-api/calculations.c",
+      "sha256": "a742a13e6f66ef800d4c60abcc7116eae056a4e8fc6e9fa32f48b292da38e603"
+    },
+    {
+      "path": "source/apps/carbon-api/calculations.h",
+      "original_path": "apps/carbon-api/calculations.h",
+      "sha256": "91c6a9144e6c5f48966a5363f1ca597c888b2c5a3b9c6965d4cf7fa3a92f1bf9"
+    },
+    {
+      "path": "source/apps/carbon-api/comparisons.c",
+      "original_path": "apps/carbon-api/comparisons.c",
+      "sha256": "81da6afd2c2b0491004c7b5219f6500545351589f39875d24e6f170256d72eb6"
+    },
+    {
+      "path": "source/apps/carbon-api/comparisons.h",
+      "original_path": "apps/carbon-api/comparisons.h",
+      "sha256": "af4af4b10da2fd2aa634baa30baf4f4a72e6af7a6adbc06f276723727f41149f"
+    },
+    {
+      "path": "source/apps/carbon-api/completeness.c",
+      "original_path": "apps/carbon-api/completeness.c",
+      "sha256": "c9285aeb50d207315f832dec8be5c9942692c58f3f8181a642b9c23eb174c944"
+    },
+    {
+      "path": "source/apps/carbon-api/completeness.h",
+      "original_path": "apps/carbon-api/completeness.h",
+      "sha256": "74222652d300097cbd86809c26cc36bf443bceb690f25ed9ce01b0fc32db8e7c"
+    },
+    {
+      "path": "source/apps/carbon-api/declared_maintenance.c",
+      "original_path": "apps/carbon-api/declared_maintenance.c",
+      "sha256": "463965b67fa949aad1cba850681da79a9fc5e074bde212dab1d2910e5f084181"
+    },
+    {
+      "path": "source/apps/carbon-api/declared_maintenance.h",
+      "original_path": "apps/carbon-api/declared_maintenance.h",
+      "sha256": "1c4a091cca95618a2c6d41682c9be8a6deb760f9ebe759a8aa6485e7f889fc20"
+    },
+    {
+      "path": "source/apps/carbon-api/declared_maintenance_choices.c",
+      "original_path": "apps/carbon-api/declared_maintenance_choices.c",
+      "sha256": "cb68e7cb8f1d06a7f315e4aa65922881999900bc636b483f688ac8bbdad7b645"
+    },
+    {
+      "path": "source/apps/carbon-api/declared_maintenance_choices.h",
+      "original_path": "apps/carbon-api/declared_maintenance_choices.h",
+      "sha256": "2ba7944f8764881a744dce3815ed2b02c09ef74d448f906092c8f8973d25de46"
+    },
+    {
+      "path": "source/apps/carbon-api/domain_store.c",
+      "original_path": "apps/carbon-api/domain_store.c",
+      "sha256": "78176154894307ed0848a93e012d9411be147d550d6fc62172c5053b247bd25b"
+    },
+    {
+      "path": "source/apps/carbon-api/domain_store.h",
+      "original_path": "apps/carbon-api/domain_store.h",
+      "sha256": "9aa43f290b98b120be71444fc6cce097d31cf64de383265c8bd3c2b3c8fae15f"
+    },
+    {
+      "path": "source/apps/carbon-api/epd_ai.c",
+      "original_path": "apps/carbon-api/epd_ai.c",
+      "sha256": "d08d4d421add850b5a06b8706d32fb4af81d3555f73da362e6f521148e6ac97a"
+    },
+    {
+      "path": "source/apps/carbon-api/epd_ai.h",
+      "original_path": "apps/carbon-api/epd_ai.h",
+      "sha256": "8c94909ac4494aafaae48f52b12f2f23e02fa57e56034db0ecced8b72c682632"
+    },
+    {
+      "path": "source/apps/carbon-api/epd_contexts.c",
+      "original_path": "apps/carbon-api/epd_contexts.c",
+      "sha256": "ba19fcb4b48b2b034980248ccbdc53157d69dcd9e97ba27f37533f2ace968604"
+    },
+    {
+      "path": "source/apps/carbon-api/epd_contexts.h",
+      "original_path": "apps/carbon-api/epd_contexts.h",
+      "sha256": "8d205da7130fc4216ff290e7681f29bbd48ed5f9a27d24bd0c0e22664c573238"
+    },
+    {
+      "path": "source/apps/carbon-api/epd_source_sets.c",
+      "original_path": "apps/carbon-api/epd_source_sets.c",
+      "sha256": "e209dd0086ec00a48a7e3efbf900319c7b7828a87d122a133154670e1a86bb24"
+    },
+    {
+      "path": "source/apps/carbon-api/epd_source_sets.h",
+      "original_path": "apps/carbon-api/epd_source_sets.h",
+      "sha256": "4550ce272e46e1cf9f92b9675e37527678f663de66229bd92a80e1880f9071de"
+    },
+    {
+      "path": "source/apps/carbon-api/guest_access.c",
+      "original_path": "apps/carbon-api/guest_access.c",
+      "sha256": "40264d805287c55ae37deccda84d35cad2d79b4c14b5a762e6e0fa0a0ea73abf"
+    },
+    {
+      "path": "source/apps/carbon-api/history.c",
+      "original_path": "apps/carbon-api/history.c",
+      "sha256": "354c05e1ff83fcf2f79efba8359d3d55e0f042e367d7c43b94be04d1ac65ee12"
+    },
+    {
+      "path": "source/apps/carbon-api/history.h",
+      "original_path": "apps/carbon-api/history.h",
+      "sha256": "e64f715a530ad4025be8b7b4fcfeb939bd2d82be02c604eb23dabe8e99141fab"
+    },
+    {
+      "path": "source/apps/carbon-api/http.c",
+      "original_path": "apps/carbon-api/http.c",
+      "sha256": "db543d78b8f872d8642689f0d8a27a4f86689309b3aeae0118c967735d0a5385"
+    },
+    {
+      "path": "source/apps/carbon-api/http.h",
+      "original_path": "apps/carbon-api/http.h",
+      "sha256": "025c54c1a205ed2afa56ed0243fdbbee951f55c0e97b43aa35e3a223da1888d6"
+    },
+    {
+      "path": "source/apps/carbon-api/ifc_interpretations.c",
+      "original_path": "apps/carbon-api/ifc_interpretations.c",
+      "sha256": "4aad23903850411e6f3598731eaaf1b5a1b31ec01b37e5aec7eb5a5f6aa3eaa0"
+    },
+    {
+      "path": "source/apps/carbon-api/ifc_interpretations.h",
+      "original_path": "apps/carbon-api/ifc_interpretations.h",
+      "sha256": "4b5ec95da05e1678448cdad16e6c8dd96ef73d9e775d345a0bc6c29e3c41f552"
+    },
+    {
+      "path": "source/apps/carbon-api/ifc_replacement_imports.c",
+      "original_path": "apps/carbon-api/ifc_replacement_imports.c",
+      "sha256": "22f0f143d9fd39d28f9093f0f677c10fc9a119e02575561591cb7e436bb85b41"
+    },
+    {
+      "path": "source/apps/carbon-api/ifc_replacement_imports.h",
+      "original_path": "apps/carbon-api/ifc_replacement_imports.h",
+      "sha256": "8b9ee0f827382eafbb40fe64a76a410298d05b0d0b3c3fd2383fbaca053be0c9"
+    },
+    {
+      "path": "source/apps/carbon-api/ifc_replacements.c",
+      "original_path": "apps/carbon-api/ifc_replacements.c",
+      "sha256": "2a2dc0c7c8f77599debe50539596d698ab7be12eefc31ce05f1df2bdedd37959"
+    },
+    {
+      "path": "source/apps/carbon-api/ifc_replacements.h",
+      "original_path": "apps/carbon-api/ifc_replacements.h",
+      "sha256": "6ec59c0f507198086c058f0fa62adc4414b24331899fd60d24f190c54da35a7b"
+    },
+    {
+      "path": "source/apps/carbon-api/imports.c",
+      "original_path": "apps/carbon-api/imports.c",
+      "sha256": "bff5df8eb3a3bccf1a5effcb8d96595548983c9bdab19c74f5def63356f11060"
+    },
+    {
+      "path": "source/apps/carbon-api/imports.h",
+      "original_path": "apps/carbon-api/imports.h",
+      "sha256": "402f2deb89b1a94e7dea0f258f7cec8668a74aa747fd55df27d72aefc65c58dc"
+    },
+    {
+      "path": "source/apps/carbon-api/internal.h",
+      "original_path": "apps/carbon-api/internal.h",
+      "sha256": "e0f16f9b1d10b4c841e2f21851cefb17db974c40da8d61472bc4ffdd2cdee985"
+    },
+    {
+      "path": "source/apps/carbon-api/inventories.c",
+      "original_path": "apps/carbon-api/inventories.c",
+      "sha256": "1ae9d3cb8d8cd19223a33d923e6c7f91586e276227b6be87f226d452839a2293"
+    },
+    {
+      "path": "source/apps/carbon-api/jobs.c",
+      "original_path": "apps/carbon-api/jobs.c",
+      "sha256": "8431401a91898284ab91435b091ff3fefa92f0ab3feeb68573185a0e60f12fc3"
+    },
+    {
+      "path": "source/apps/carbon-api/main.c",
+      "original_path": "apps/carbon-api/main.c",
+      "sha256": "fae7810fe876a463fb5fb255b096c4ea43df91eae2ecf40b241cf1bcb4d7376d"
+    },
+    {
+      "path": "source/apps/carbon-api/mapping.c",
+      "original_path": "apps/carbon-api/mapping.c",
+      "sha256": "e24adad041fc9089cc011e9329b0c1e2f4bf4e69b8b11054ff5f966e862bec9f"
+    },
+    {
+      "path": "source/apps/carbon-api/mapping_context.c",
+      "original_path": "apps/carbon-api/mapping_context.c",
+      "sha256": "cafd89573886e1cb92f3f4823a2e08a681a53454cd162b50ba5385e78cb3b980"
+    },
+    {
+      "path": "source/apps/carbon-api/mapping_context.h",
+      "original_path": "apps/carbon-api/mapping_context.h",
+      "sha256": "d00e2c3f8e776b3862469ff9d6feb86a6216442a86f69ee85273fcf524fdf6c9"
+    },
+    {
+      "path": "source/apps/carbon-api/mapping_resources.c",
+      "original_path": "apps/carbon-api/mapping_resources.c",
+      "sha256": "f592ead3789753b9ab2946e76ea9c4f6d75c3d176ccf4ad7e5d8c0e0cd823625"
+    },
+    {
+      "path": "source/apps/carbon-api/operational_model_sources.c",
+      "original_path": "apps/carbon-api/operational_model_sources.c",
+      "sha256": "064b5d544ac6a444554ab7adc3111e490fded8800331cc818ac1744bac78a45e"
+    },
+    {
+      "path": "source/apps/carbon-api/operational_model_sources.h",
+      "original_path": "apps/carbon-api/operational_model_sources.h",
+      "sha256": "f21be3a88e9b24832688272c552b2bb1bc75b93096d586623ea9cf6d34dd26a0"
+    },
+    {
+      "path": "source/apps/carbon-api/physical_previews.c",
+      "original_path": "apps/carbon-api/physical_previews.c",
+      "sha256": "7b9b42f54ae9ba207816856f014839e6c6b50d162da65c3aab3c428943582ee3"
+    },
+    {
+      "path": "source/apps/carbon-api/physical_previews.h",
+      "original_path": "apps/carbon-api/physical_previews.h",
+      "sha256": "70c923e407d7ecdae8d4f6c3d8ecac6232827590c16eabc21e8002a0c38ce65e"
+    },
+    {
+      "path": "source/apps/carbon-api/physical_sources.c",
+      "original_path": "apps/carbon-api/physical_sources.c",
+      "sha256": "eef299bde0cca7da88b67e8b045475867e248265f7e5e21832ec4eb0a31b8144"
+    },
+    {
+      "path": "source/apps/carbon-api/physical_sources.h",
+      "original_path": "apps/carbon-api/physical_sources.h",
+      "sha256": "c373a8faf6127d030808516772890ae96829580bbae4b5aea27bffffbde19af2"
+    },
+    {
+      "path": "source/apps/carbon-api/policy_views.c",
+      "original_path": "apps/carbon-api/policy_views.c",
+      "sha256": "623ccf8b55bf622b925513cc4d75599154d34f2c8246be07246e27f97558a221"
+    },
+    {
+      "path": "source/apps/carbon-api/policy_views.h",
+      "original_path": "apps/carbon-api/policy_views.h",
+      "sha256": "60b5d8160d21e00dd7d457c5ae89af0dcbf2126be07dbc8b02578e7af5e27641"
+    },
+    {
+      "path": "source/apps/carbon-api/pv_numeric_sources.c",
+      "original_path": "apps/carbon-api/pv_numeric_sources.c",
+      "sha256": "297ab7cb2e458cb35379463b34e8db71204a57ded3f4019326e93cb7001316fb"
+    },
+    {
+      "path": "source/apps/carbon-api/pv_numeric_sources.h",
+      "original_path": "apps/carbon-api/pv_numeric_sources.h",
+      "sha256": "f92d80ec3da9508e04fa276a3c5d527c6428bb161172a979e63cf787deb72fa0"
+    },
+    {
+      "path": "source/apps/carbon-api/quantities.c",
+      "original_path": "apps/carbon-api/quantities.c",
+      "sha256": "7058e5133e75817e7c045c9aa34845ce1fc9dacb51ebb12500c85e7a0846a636"
+    },
+    {
+      "path": "source/apps/carbon-api/quantity_reads.c",
+      "original_path": "apps/carbon-api/quantity_reads.c",
+      "sha256": "22300e9960bc0ae66d7dfa15af164d7594d20e0327a9ccd7bcf6b522ee2b869c"
+    },
+    {
+      "path": "source/apps/carbon-api/readers.c",
+      "original_path": "apps/carbon-api/readers.c",
+      "sha256": "119d105c4800b30ac0360078715ff21ed7bc9897378655312b16ad94ec06e54f"
+    },
+    {
+      "path": "source/apps/carbon-api/rebases.c",
+      "original_path": "apps/carbon-api/rebases.c",
+      "sha256": "e9059eaba0f38e307267dd2a99da5d17da8c3e750c722ed9c16d4fdb1bff2c85"
+    },
+    {
+      "path": "source/apps/carbon-api/rebases.h",
+      "original_path": "apps/carbon-api/rebases.h",
+      "sha256": "b21787a471b00b9bf1714dd55be96f4856fac27d912341af5fb57ae384918012"
+    },
+    {
+      "path": "source/apps/carbon-api/recommendations.c",
+      "original_path": "apps/carbon-api/recommendations.c",
+      "sha256": "13c41b5e7799c164499411b1ea7e2123b76e90b75c507b2da61553bbc962ae51"
+    },
+    {
+      "path": "source/apps/carbon-api/recommendations.h",
+      "original_path": "apps/carbon-api/recommendations.h",
+      "sha256": "f1edd427016a6e0f283db9e31a244b517f1c1fe654b0813f093632cf1a3672ad"
+    },
+    {
+      "path": "source/apps/carbon-api/report_bundle.c",
+      "original_path": "apps/carbon-api/report_bundle.c",
+      "sha256": "e4c2fba33b54370d62638541b4447cc885a961a01fa1e4f102d940f493464577"
+    },
+    {
+      "path": "source/apps/carbon-api/report_custody.c",
+      "original_path": "apps/carbon-api/report_custody.c",
+      "sha256": "25dd42cb397e658342b9210d0182e510708f7f613bdb78984588e176b2ce2455"
+    },
+    {
+      "path": "source/apps/carbon-api/report_custody.h",
+      "original_path": "apps/carbon-api/report_custody.h",
+      "sha256": "a9904dd56b0d54c7ce6d3f83706c143c40e548ca3e41fa9198af5fc798748df8"
+    },
+    {
+      "path": "source/apps/carbon-api/report_store.c",
+      "original_path": "apps/carbon-api/report_store.c",
+      "sha256": "11cd838f5d65440597ed54641fae75dd8cc8d97c26987a3b1f86c0def68b6e38"
+    },
+    {
+      "path": "source/apps/carbon-api/report_store.h",
+      "original_path": "apps/carbon-api/report_store.h",
+      "sha256": "1f732b5a19a0b879b15c1d19ca3d2a41796fc1f2a6dcf2e3f3cf67df8280fe2e"
+    },
+    {
+      "path": "source/apps/carbon-api/report_worker.c",
+      "original_path": "apps/carbon-api/report_worker.c",
+      "sha256": "6babb38ef726e48193aacb10689cf80137295cb046a4e351ae4ef697daa13ff7"
+    },
+    {
+      "path": "source/apps/carbon-api/reports.c",
+      "original_path": "apps/carbon-api/reports.c",
+      "sha256": "1e01e46e8694f20c9cde0c5ec214fb07e1ede5893c4419fe5afeae6f6babe469"
+    },
+    {
+      "path": "source/apps/carbon-api/reports.h",
+      "original_path": "apps/carbon-api/reports.h",
+      "sha256": "bec8b72ddbbdce3f937e3f6934867b1003ad18b5bf8fa6a90017924711b397b7"
+    },
+    {
+      "path": "source/apps/carbon-api/resources.c",
+      "original_path": "apps/carbon-api/resources.c",
+      "sha256": "9beb81c32746955cc2148a7b3d596a348f60d7cb18b92ff738d3db60566508e0"
+    },
+    {
+      "path": "source/apps/carbon-api/response_access.c",
+      "original_path": "apps/carbon-api/response_access.c",
+      "sha256": "7c91e33207401b33309f836926707cb6d92bf85131f23683ed25ed342da1df31"
+    },
+    {
+      "path": "source/apps/carbon-api/review_batches.c",
+      "original_path": "apps/carbon-api/review_batches.c",
+      "sha256": "4821c9baa106ac10d42bb020f4044a5150c31a800cff17c8f89ce5e7d61718ab"
+    },
+    {
+      "path": "source/apps/carbon-api/review_batches.h",
+      "original_path": "apps/carbon-api/review_batches.h",
+      "sha256": "b382ce24979fd16c0672f804f0474be6dfcd9e3af01d86743c70bdfcef46602b"
+    },
+    {
+      "path": "source/apps/carbon-api/review_context.c",
+      "original_path": "apps/carbon-api/review_context.c",
+      "sha256": "678b7cb1ad5da034e35f256c7b8e15008beda5c90e95dd4a3a2d78e80337c2ce"
+    },
+    {
+      "path": "source/apps/carbon-api/review_context.h",
+      "original_path": "apps/carbon-api/review_context.h",
+      "sha256": "50ba4105fb39b6fdc1f45baf4fbd040b89c6bfd3c097e415a547fb90574229d2"
+    },
+    {
+      "path": "source/apps/carbon-api/reviews.c",
+      "original_path": "apps/carbon-api/reviews.c",
+      "sha256": "186558c11d1aab59342b300eaa52abc47b55bf89c04ed52f877d8ac1149d7a2d"
+    },
+    {
+      "path": "source/apps/carbon-api/scenario_sources.c",
+      "original_path": "apps/carbon-api/scenario_sources.c",
+      "sha256": "c0ad4eabff5a311ea73450813b3d17baed9d0c8180e32608956f365dd7a0384c"
+    },
+    {
+      "path": "source/apps/carbon-api/scenario_store.h",
+      "original_path": "apps/carbon-api/scenario_store.h",
+      "sha256": "042a95e182f1d6cdd40f0d08648837b3f85e4ea1a0343542f3dd52ebc1ad3591"
+    },
+    {
+      "path": "source/apps/carbon-api/scenario_subjects.c",
+      "original_path": "apps/carbon-api/scenario_subjects.c",
+      "sha256": "9502caa80e16b22061af3007e1045c64185537279cd72af6c7ccd5cb340ca992"
+    },
+    {
+      "path": "source/apps/carbon-api/scenario_subjects.h",
+      "original_path": "apps/carbon-api/scenario_subjects.h",
+      "sha256": "42fd819bd7c060d90be19be25255b2adf126e33e4b4f85d83f0d69f4795a7d37"
+    },
+    {
+      "path": "source/apps/carbon-api/scenarios.c",
+      "original_path": "apps/carbon-api/scenarios.c",
+      "sha256": "c7fd7a350f9db6075d36654dbfe6665da0b378d5f3160cbe5d72dbce0ce77129"
+    },
+    {
+      "path": "source/apps/carbon-api/source_urls.c",
+      "original_path": "apps/carbon-api/source_urls.c",
+      "sha256": "2ddbb0a8cf44dc1dfcf01425022e9f23db9de033977b57d4653f8e5e522ec678"
+    },
+    {
+      "path": "source/apps/carbon-api/source_urls.h",
+      "original_path": "apps/carbon-api/source_urls.h",
+      "sha256": "021a137d5489ddfe3668f80cab0128fc5042bc9b38bebe2fbe845ead65a49c65"
+    },
+    {
+      "path": "source/apps/carbon-api/transport_allocations.c",
+      "original_path": "apps/carbon-api/transport_allocations.c",
+      "sha256": "d9e66c0a3223c190689718df662cb5101a98c3645156777ce99dfd985272cee1"
+    },
+    {
+      "path": "source/apps/carbon-api/transport_allocations.h",
+      "original_path": "apps/carbon-api/transport_allocations.h",
+      "sha256": "64f9cb4b3bb2225516c2fa7b66500cfdbf1ead750c6cfa93e62fccd8e36e9044"
+    },
+    {
+      "path": "source/apps/carbon-api/ui_views.c",
+      "original_path": "apps/carbon-api/ui_views.c",
+      "sha256": "abc0ee38915676101413e797d6eb1db55a959b93aeb6f8b2fe9b930b88069806"
+    },
+    {
+      "path": "source/apps/carbon-api/water_cycles.c",
+      "original_path": "apps/carbon-api/water_cycles.c",
+      "sha256": "eeadb41c374a3401233f73ae42d35902d767efe143c2a3ac432419c2a4ed4bb3"
+    },
+    {
+      "path": "source/apps/carbon-api/water_cycles.h",
+      "original_path": "apps/carbon-api/water_cycles.h",
+      "sha256": "935bdc5ff7a2e6eacbd29850e90dbaacddbc81462c7e6873b922c24785070b93"
+    },
+    {
+      "path": "source/apps/carbon-api/whole_life.h",
+      "original_path": "apps/carbon-api/whole_life.h",
+      "sha256": "1c89ce6765e31b5ae528c5d6764758ac9608eaf9856c91ac5955cc1e38a6be42"
+    },
+    {
+      "path": "source/apps/carbon-api/whole_life_calculations.c",
+      "original_path": "apps/carbon-api/whole_life_calculations.c",
+      "sha256": "f7f82d651572a62fac2b72a717fa63b69880f250f5e6c6b8b129b61ad0290bce"
+    },
+    {
+      "path": "source/apps/carbon-api/whole_life_common.c",
+      "original_path": "apps/carbon-api/whole_life_common.c",
+      "sha256": "7989cb040a13dcd5f252651b14358a1ef1b1328ea3e2917f75045aaf7a3453c6"
+    },
+    {
+      "path": "source/apps/carbon-api/whole_life_comparisons.c",
+      "original_path": "apps/carbon-api/whole_life_comparisons.c",
+      "sha256": "bb8c4bce7e234047944196c9c9a032aaeac1d6e67e089594be24e44b1f1f1b8e"
+    },
+    {
+      "path": "source/apps/carbon-api/whole_life_comparisons.h",
+      "original_path": "apps/carbon-api/whole_life_comparisons.h",
+      "sha256": "536e4a96e264763a220ec2c01d57c612e2f3b39dac6111d92dc82300cee60112"
+    },
+    {
+      "path": "source/apps/carbon-api/whole_life_import_common.c",
+      "original_path": "apps/carbon-api/whole_life_import_common.c",
+      "sha256": "1c17f5fede8707cd31e8683650eb717bd56d04605c2c431cca3b5bbb7cf306fb"
+    },
+    {
+      "path": "source/apps/carbon-api/whole_life_import_internal.h",
+      "original_path": "apps/carbon-api/whole_life_import_internal.h",
+      "sha256": "b63991b4e54271609e0b1b6401c5bd1df5d12eca6c8488771869637a47b32e1a"
+    },
+    {
+      "path": "source/apps/carbon-api/whole_life_import_worker.c",
+      "original_path": "apps/carbon-api/whole_life_import_worker.c",
+      "sha256": "fd82240a5ce829de3ae5ec73ee36e197313740b2d8dd0925dde3243d092cb15a"
+    },
+    {
+      "path": "source/apps/carbon-api/whole_life_imports.c",
+      "original_path": "apps/carbon-api/whole_life_imports.c",
+      "sha256": "16ec7d59401bee1fea28cc1bbe2371886af9986a8e84cb1312d123351d6249d9"
+    },
+    {
+      "path": "source/apps/carbon-api/whole_life_imports.h",
+      "original_path": "apps/carbon-api/whole_life_imports.h",
+      "sha256": "8424b76e9ced0d756367711cd20a211c3246da0871b624051e2720ad059a50c3"
+    },
+    {
+      "path": "source/apps/carbon-api/whole_life_inputs.c",
+      "original_path": "apps/carbon-api/whole_life_inputs.c",
+      "sha256": "665ab89e550a489da8327f7f0128657cd4bf86d9cfaf2ddec302d7812c6dec56"
+    },
+    {
+      "path": "source/apps/carbon-api/whole_life_internal.h",
+      "original_path": "apps/carbon-api/whole_life_internal.h",
+      "sha256": "125a12be15ab3d53f09c8deaccf2b8c5109a201006471091c7c7c1470ca65c88"
+    },
+    {
+      "path": "source/apps/carbon-api/whole_life_policies.c",
+      "original_path": "apps/carbon-api/whole_life_policies.c",
+      "sha256": "63e4bf8b02ee2c4ba734c6fd4c724aa5c86c604a0c0fe34977d6167d7ca69412"
+    },
+    {
+      "path": "source/apps/carbon-api/whole_life_resources.c",
+      "original_path": "apps/carbon-api/whole_life_resources.c",
+      "sha256": "ce644eaa64bdd593184c26be97073a356a31259a011d405a5a5944bd866d1682"
+    },
+    {
+      "path": "source/apps/carbon-api/whole_life_resources.h",
+      "original_path": "apps/carbon-api/whole_life_resources.h",
+      "sha256": "045390283f64f5e026bad9d401f4ff5f1ee83a20f72f2496f0736cabc190f1f1"
+    },
+    {
+      "path": "source/apps/carbon-api/whole_life_review_views.c",
+      "original_path": "apps/carbon-api/whole_life_review_views.c",
+      "sha256": "ab261fa6ed84aec16643254d5c1fb3f75d4baf7656339bc441a316d9c6f3b711"
+    },
+    {
+      "path": "source/apps/carbon-api/whole_life_scenarios.c",
+      "original_path": "apps/carbon-api/whole_life_scenarios.c",
+      "sha256": "35813d1ebd0e5100b18f6894cfe82c65b69caaed1b04ab2d3b9531cab4d011f2"
+    },
+    {
+      "path": "source/apps/carbon-api/workbench.c",
+      "original_path": "apps/carbon-api/workbench.c",
+      "sha256": "03adae9fe575202fbc24493162913e591bf2cfd4577c17f4101b200757ded27c"
+    },
+    {
+      "path": "source/apps/carbon-api/workbench.h",
+      "original_path": "apps/carbon-api/workbench.h",
+      "sha256": "781b1d03b5592d152f737dd1fcfef330e9ce20cb916f9d71c25d9efd34e6c089"
+    },
+    {
+      "path": "source/apps/carbon-api/workbench_fds.h",
+      "original_path": "apps/carbon-api/workbench_fds.h",
+      "sha256": "f5a377d4238036f6b378ba38ab24c31e0540340086833c3250d0f9d19579557e"
+    },
+    {
+      "path": "source/apps/carbon-api/workbench_jobs.c",
+      "original_path": "apps/carbon-api/workbench_jobs.c",
+      "sha256": "50fed81ac3e1b6eed14c3d5477ec2b730a1f74a59dfc7527c979167e9e644326"
+    },
+    {
+      "path": "source/apps/carbon-core/main.c",
+      "original_path": "apps/carbon-core/main.c",
+      "sha256": "8c60ad5d99f1a8e828947366bdeaca36f583d7d263e398df4ef5e0b666b15a74"
+    },
+    {
+      "path": "source/apps/carbon-document-parser/main.c",
+      "original_path": "apps/carbon-document-parser/main.c",
+      "sha256": "0b45a3745002345f1364e29bf9d2ae50a47c51d389bf17379c42e5e690e9ca96"
+    },
+    {
+      "path": "source/apps/carbon-library/main.c",
+      "original_path": "apps/carbon-library/main.c",
+      "sha256": "ca9949aad700827ad94077acbbd135096bf0037b53b41b6354c839a11a5fe4fa"
+    },
+    {
+      "path": "source/apps/carbon-maintenance/main.c",
+      "original_path": "apps/carbon-maintenance/main.c",
+      "sha256": "2150db62ad2d7a0ad2eaa2fef6d93f0249fa025e169bf8f10548192b7f13a2c9"
+    },
+    {
+      "path": "source/apps/carbon-report-renderer/main.c",
+      "original_path": "apps/carbon-report-renderer/main.c",
+      "sha256": "b65c90cbd135aa4c6d015f72f3677f5d046771cbe09f58652b64a42fdfde0517"
+    },
+    {
+      "path": "source/apps/carbon-source-fetcher/main.c",
+      "original_path": "apps/carbon-source-fetcher/main.c",
+      "sha256": "59a1b5939ad43db4607c87a352392d562b3c6bcfb063c4b9ecd2a49c4bf23a5d"
+    },
+    {
+      "path": "source/apps/carbon-web/src/App.tsx",
+      "original_path": "apps/carbon-web/src/App.tsx",
+      "sha256": "13219ee34d3b6d1a7c6bca206274b7bd40635b2f14f98481c860a67ec81b408b",
+      "original_sha256": "881158d4e2b8b774660966a2731730ab3b1732e6dbde63fd5f0d6f4a6ce4cd0d",
+      "adaptation": "Use original project routing with independent plain navigation."
+    },
+    {
+      "path": "source/apps/carbon-web/src/api/client.ts",
+      "original_path": "apps/carbon-web/src/api/client.ts",
+      "sha256": "a470417685815dcb2dfe464dca8f679e349b60b233b5ffd363f23068259344e5"
+    },
+    {
+      "path": "source/apps/carbon-web/src/api/errors.ts",
+      "original_path": "apps/carbon-web/src/api/errors.ts",
+      "sha256": "a4d9dec47a7ad6b9c69e5e0b84f2a4b157ee70e553531dc370dcce609f99ecf8"
+    },
+    {
+      "path": "source/apps/carbon-web/src/api/events.ts",
+      "original_path": "apps/carbon-web/src/api/events.ts",
+      "sha256": "8baed8531e8c4e9b667c8b3c7d6f780223f25f07c6cdddc953b21f2c8cd9a4a0"
+    },
+    {
+      "path": "source/apps/carbon-web/src/api/form-schemas.json",
+      "original_path": "apps/carbon-web/src/api/form-schemas.json",
+      "sha256": "dfe80d348577ba707c99ebe11bb435f1e0afa9b4641d4f0db5d4ef55b54b36a3"
+    },
+    {
+      "path": "source/apps/carbon-web/src/api/jobUpdates.ts",
+      "original_path": "apps/carbon-web/src/api/jobUpdates.ts",
+      "sha256": "5666f3be2d5d95cad4b7ce01da5f77505bcfbe5d8deb02ad18a82f33840baf9e"
+    },
+    {
+      "path": "source/apps/carbon-web/src/api/operations.ts",
+      "original_path": "apps/carbon-web/src/api/operations.ts",
+      "sha256": "3d39d70443151ea8037ae6ac63ddca689c1e8a772d1670f617d033a1e815b559"
+    },
+    {
+      "path": "source/apps/carbon-web/src/api/registry.ts",
+      "original_path": "apps/carbon-web/src/api/registry.ts",
+      "sha256": "44163ab514310da3fb54d670cfd577363ec7fc5f9d13c15512353cb2dbf26d96"
+    },
+    {
+      "path": "source/apps/carbon-web/src/api/transport.ts",
+      "original_path": "apps/carbon-web/src/api/transport.ts",
+      "sha256": "281681d7d7b3147372839b0b4b5cae11619fa7939602447c6e9e8fba3fa76a93"
+    },
+    {
+      "path": "source/apps/carbon-web/src/api/validators.generated.d.mts",
+      "original_path": "apps/carbon-web/src/api/validators.generated.d.mts",
+      "sha256": "14cbc8000d9ff2ca006a4eb1a9262fa68ce1915d12cd80f3c10763864d60f11e"
+    },
+    {
+      "path": "source/apps/carbon-web/src/api/validators.generated.mjs",
+      "original_path": "apps/carbon-web/src/api/validators.generated.mjs",
+      "sha256": "5492e4f46667a91b365498df1c6b3a49c2084f231c57bbd3eea9fa979df775c0"
+    },
+    {
+      "path": "source/apps/carbon-web/src/appearance.css",
+      "original_path": "apps/carbon-web/src/appearance.css",
+      "sha256": "b0ac676eea4fd81ff7d8a1f3556c51145b50eca826102686133ba414d993a93d"
+    },
+    {
+      "path": "source/apps/carbon-web/src/auth.tsx",
+      "original_path": "apps/carbon-web/src/auth.tsx",
+      "sha256": "a70cdafd400c150a416575c3e38e38528716f362083e2d01f2a23fc7537f29f9"
+    },
+    {
+      "path": "source/apps/carbon-web/src/components/AppearanceControls.tsx",
+      "original_path": "apps/carbon-web/src/components/AppearanceControls.tsx",
+      "sha256": "1501c9d4afc26552b22f896960298b1b05de801bdd9c64350f95aa33b7c499e9"
+    },
+    {
+      "path": "source/apps/carbon-web/src/components/AveragePeriodDisclosure.tsx",
+      "original_path": "apps/carbon-web/src/components/AveragePeriodDisclosure.tsx",
+      "sha256": "c3cc258e070348ccee7097ce5572dc081b60748ea8b962feaf27d275ad7eeee9"
+    },
+    {
+      "path": "source/apps/carbon-web/src/components/AveragePeriodDisclosureV2.tsx",
+      "original_path": "apps/carbon-web/src/components/AveragePeriodDisclosureV2.tsx",
+      "sha256": "8ef49c6a891de3c948fbdeb745fb9a02db127a46a1ad3789b3acdd0677271144"
+    },
+    {
+      "path": "source/apps/carbon-web/src/components/BuildingEnergyCharts.tsx",
+      "original_path": "apps/carbon-web/src/components/BuildingEnergyCharts.tsx",
+      "sha256": "43b10a518f42978cfb791dd293bc8d80ef548e42eb1401abc11b00ec491a5722"
+    },
+    {
+      "path": "source/apps/carbon-web/src/components/ComponentProposals.tsx",
+      "original_path": "apps/carbon-web/src/components/ComponentProposals.tsx",
+      "sha256": "1d0aaea48ea707b25f58755b70cb1878af3f979d5a171662576053cdc05e4288"
+    },
+    {
+      "path": "source/apps/carbon-web/src/components/DataTable.css",
+      "original_path": "apps/carbon-web/src/components/DataTable.css",
+      "sha256": "1a2d4201adb16512cb21f1241484a19c8e9e3d93360e298302d67044cae64757"
+    },
+    {
+      "path": "source/apps/carbon-web/src/components/DataTable.tsx",
+      "original_path": "apps/carbon-web/src/components/DataTable.tsx",
+      "sha256": "c1e7d14095c1f88c9788113b06ef5dd5fcfae436e3d495d9cf20db9a6c313316"
+    },
+    {
+      "path": "source/apps/carbon-web/src/components/GuestProjectAccess.tsx",
+      "original_path": "apps/carbon-web/src/components/GuestProjectAccess.tsx",
+      "sha256": "6e45e529d01df3324adea1118fb719e17472cfee410435aeedbea07690be4d72"
+    },
+    {
+      "path": "source/apps/carbon-web/src/components/IconSelect.tsx",
+      "original_path": "apps/carbon-web/src/components/IconSelect.tsx",
+      "sha256": "e0451b340d1f7b95be8080a91ebe85b77b43a19d4fb80856fa8c204be0142eef"
+    },
+    {
+      "path": "source/apps/carbon-web/src/components/IfcEnergyWorkbench.css",
+      "original_path": "apps/carbon-web/src/components/IfcEnergyWorkbench.css",
+      "sha256": "ba72c9cdd1e867fe959cc7b0933a13f0fae9a3bf692ba6fed8c7d0541ffcbc0d"
+    },
+    {
+      "path": "source/apps/carbon-web/src/components/IfcEnergyWorkbench.tsx",
+      "original_path": "apps/carbon-web/src/components/IfcEnergyWorkbench.tsx",
+      "sha256": "32827c61063d6b378db84d3b28f6efcecf654eadebb551feff5d52195606c4ac"
+    },
+    {
+      "path": "source/apps/carbon-web/src/components/InventoryBatchReview.tsx",
+      "original_path": "apps/carbon-web/src/components/InventoryBatchReview.tsx",
+      "sha256": "f17c550b4c92795c229ac68c9b68f9f96430e023a75db355dc53e78391f8a984"
+    },
+    {
+      "path": "source/apps/carbon-web/src/components/LoginActions.css",
+      "original_path": "apps/carbon-web/src/components/LoginActions.css",
+      "sha256": "2e79f3223c057cef55c64d58c0bd00f387321ba9c319608f3eeceb5939445403"
+    },
+    {
+      "path": "source/apps/carbon-web/src/components/LoginActions.tsx",
+      "original_path": "apps/carbon-web/src/components/LoginActions.tsx",
+      "sha256": "c1f6c05a090f51a282d2b51cdaf31259fad7be4b22c44aed84a2fad1a290d1b7"
+    },
+    {
+      "path": "source/apps/carbon-web/src/components/LogoutButton.tsx",
+      "original_path": "apps/carbon-web/src/components/LogoutButton.tsx",
+      "sha256": "3463c8c5cb23e21efd1ac20a33334bdfe6782f4521b6907d37a2630c3a415b67"
+    },
+    {
+      "path": "source/apps/carbon-web/src/components/ModelHelp.css",
+      "original_path": "apps/carbon-web/src/components/ModelHelp.css",
+      "sha256": "19ccbe28be358868b012ad00a1dfd587e32206426f5437e378ac8dd67fa12ec3"
+    },
+    {
+      "path": "source/apps/carbon-web/src/components/ModelHelp.tsx",
+      "original_path": "apps/carbon-web/src/components/ModelHelp.tsx",
+      "sha256": "f114f49ce2fa3d3e4a19567ceac63c1bdb074943d9889ecf2b5ab09a4b93e2b2"
+    },
+    {
+      "path": "source/apps/carbon-web/src/components/OrganizerAssemblyEditor.tsx",
+      "original_path": "apps/carbon-web/src/components/OrganizerAssemblyEditor.tsx",
+      "sha256": "473e6ac2ab1ac98c3f04014b0d2176332669813f2288477ffd5811268e0f68e2"
+    },
+    {
+      "path": "source/apps/carbon-web/src/components/OrganizerAssessmentEditor.css",
+      "original_path": "apps/carbon-web/src/components/OrganizerAssessmentEditor.css",
+      "sha256": "9f5bf1e3d7e91b02c07304b28a0c08120bce39a83b73ef56ddbe48efe582ce81"
+    },
+    {
+      "path": "source/apps/carbon-web/src/components/OrganizerAssessmentEditor.tsx",
+      "original_path": "apps/carbon-web/src/components/OrganizerAssessmentEditor.tsx",
+      "sha256": "69b3997cf15fa8fe459e25d8368f73f5bd1af55e19ab0eae16ade9aa7121d236"
+    },
+    {
+      "path": "source/apps/carbon-web/src/components/OrganizerCalculationSetup.tsx",
+      "original_path": "apps/carbon-web/src/components/OrganizerCalculationSetup.tsx",
+      "sha256": "2bb2c9f089b540a39bf227f0a867d4a5ad7771ad374080525fba517e65ee2027"
+    },
+    {
+      "path": "source/apps/carbon-web/src/components/OrganizerDemoStatics.tsx",
+      "original_path": "apps/carbon-web/src/components/OrganizerDemoStatics.tsx",
+      "sha256": "e597bc34caf10fb6dcfb3f052c38623c60b4d80ec9cafc446854fd44c4224219"
+    },
+    {
+      "path": "source/apps/carbon-web/src/components/OrganizerLoadPathView.tsx",
+      "original_path": "apps/carbon-web/src/components/OrganizerLoadPathView.tsx",
+      "sha256": "9b1e5d27510577249a222a616b34b39eda2e44cae31ff3a26b9912e63ce75b23"
+    },
+    {
+      "path": "source/apps/carbon-web/src/components/OrganizerModelDetails.tsx",
+      "original_path": "apps/carbon-web/src/components/OrganizerModelDetails.tsx",
+      "sha256": "0a338bb70d12509c69d88c7696d231d544bcb381247eb82fefbe5de3e70e16b8"
+    },
+    {
+      "path": "source/apps/carbon-web/src/components/OrganizerSourceEvidence.tsx",
+      "original_path": "apps/carbon-web/src/components/OrganizerSourceEvidence.tsx",
+      "sha256": "13aad6bd6e27c166f5a67a385c607231045cbf61c5348ab05dd911eeb5224ae1"
+    },
+    {
+      "path": "source/apps/carbon-web/src/components/ProjectNavigation.tsx",
+      "original_path": null,
+      "sha256": "87ed78ad685217e0350a3dcc03a07391c0cbd2b68fd7932825a354e45780e22e",
+      "adaptation": "New plain navigation for the export."
+    },
+    {
+      "path": "source/apps/carbon-web/src/components/QuarryStudy.tsx",
+      "original_path": "apps/carbon-web/src/components/QuarryStudy.tsx",
+      "sha256": "fd9fc8b01e6b21c84dc8c38557e59c1920c0e7086d165691dae3b0017e4d907d"
+    },
+    {
+      "path": "source/apps/carbon-web/src/components/ReviewBatch.tsx",
+      "original_path": "apps/carbon-web/src/components/ReviewBatch.tsx",
+      "sha256": "8d355d56c54cd825b18da090fc9e5e4209fc772e277f6a57df247191a398ff5d"
+    },
+    {
+      "path": "source/apps/carbon-web/src/components/SchemaForm.tsx",
+      "original_path": "apps/carbon-web/src/components/SchemaForm.tsx",
+      "sha256": "11bf473b409a4ba7d06ec6b8d41c660484c70ddc42653e949e69439d21f8b896"
+    },
+    {
+      "path": "source/apps/carbon-web/src/components/SnapshotSourceLane.tsx",
+      "original_path": "apps/carbon-web/src/components/SnapshotSourceLane.tsx",
+      "sha256": "dccbaf1e0e74a0ffea8ce3b46ca385fd16b4bfe01d7d7e7be35e40f099885130"
+    },
+    {
+      "path": "source/apps/carbon-web/src/components/ThermalMaterialCatalogue.tsx",
+      "original_path": "apps/carbon-web/src/components/ThermalMaterialCatalogue.tsx",
+      "sha256": "b2d6ff6da22e2d5463a068320d56950be15bbb47c5cc80409f73cb548451b453"
+    },
+    {
+      "path": "source/apps/carbon-web/src/components/Tooltip.tsx",
+      "original_path": "apps/carbon-web/src/components/Tooltip.tsx",
+      "sha256": "129f0bb43fd61c03c4e0cfd9a691cd66f0f259172737ed45b54e890a05c2f3bd"
+    },
+    {
+      "path": "source/apps/carbon-web/src/components/TransportAllocationDisclosure.tsx",
+      "original_path": "apps/carbon-web/src/components/TransportAllocationDisclosure.tsx",
+      "sha256": "ae90bf72611aceef9abc93765e677b359cd6554e93988df7f7667faa1aad29c2"
+    },
+    {
+      "path": "source/apps/carbon-web/src/components/WaterCycleAttribution.tsx",
+      "original_path": "apps/carbon-web/src/components/WaterCycleAttribution.tsx",
+      "sha256": "7948a20ac317e9eca512de299bf6031ee0cb21e94a10fd2f54ed50e9315b0f97"
+    },
+    {
+      "path": "source/apps/carbon-web/src/components/WaterCycleDisclosure.tsx",
+      "original_path": "apps/carbon-web/src/components/WaterCycleDisclosure.tsx",
+      "sha256": "2ca45cb70ed7f2737009c0aae98e3a164663c516ff32209adcfb702b3df3caa9"
+    },
+    {
+      "path": "source/apps/carbon-web/src/components/WorkbenchCalculation.tsx",
+      "original_path": "apps/carbon-web/src/components/WorkbenchCalculation.tsx",
+      "sha256": "198a1454ba8cd6cd865dcc1b65495fd3520b94936a0f2fe621eb78f06e4fa6c8"
+    },
+    {
+      "path": "source/apps/carbon-web/src/components/WorkbenchReview.tsx",
+      "original_path": "apps/carbon-web/src/components/WorkbenchReview.tsx",
+      "sha256": "d75ea8d5422f5d346b03c93017a7709e95f631ecff6cabda39c24ac37a1875d0"
+    },
+    {
+      "path": "source/apps/carbon-web/src/components/WorkbenchSession.tsx",
+      "original_path": "apps/carbon-web/src/components/WorkbenchSession.tsx",
+      "sha256": "95376b34346c14840478986b1945e8ed88c50e449c6accf08c257fbfde1afacb"
+    },
+    {
+      "path": "source/apps/carbon-web/src/components/notifications.ts",
+      "original_path": "apps/carbon-web/src/components/notifications.ts",
+      "sha256": "b2ee0e61a09c8d77a83a9642bfedc201c4ca3e201555ca293321f71171c14e5e"
+    },
+    {
+      "path": "source/apps/carbon-web/src/components/ui.tsx",
+      "original_path": "apps/carbon-web/src/components/ui.tsx",
+      "sha256": "e4fa3576f41690082b1253272a90a5bc90f42634de57721e279504f8f47a0a81"
+    },
+    {
+      "path": "source/apps/carbon-web/src/data.ts",
+      "original_path": "apps/carbon-web/src/data.ts",
+      "sha256": "be5d858ef57cd841754edf0680f8e7305efeab10308e8a84493458e0c3433709"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/assessmentReviews.ts",
+      "original_path": "apps/carbon-web/src/domain/assessmentReviews.ts",
+      "sha256": "34697c8896b1a069f60d4ae641f4ce424ea2d7b3bc53cf0265aab65c72bd5fa6"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/averageReplacements.ts",
+      "original_path": "apps/carbon-web/src/domain/averageReplacements.ts",
+      "sha256": "0e0d9cc2dff5dc776b4e51134d02125353e9fefd27e69e0a23b173efb3cfcebf"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/averageReplacementsV2.ts",
+      "original_path": "apps/carbon-web/src/domain/averageReplacementsV2.ts",
+      "sha256": "3604e534bcf55af1eab3bdbb7cbf0c364b238cc09287b6cf10fee7bd070f36ea"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/buildingEnergy.ts",
+      "original_path": "apps/carbon-web/src/domain/buildingEnergy.ts",
+      "sha256": "daba1fc24da9c49d73eb0bf84ab8e3889949bf2a59782b1476dd8b8abea11ebe"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/buildingEnergyHash.ts",
+      "original_path": "apps/carbon-web/src/domain/buildingEnergyHash.ts",
+      "sha256": "ebdfb241f67a0b0138e4d7f93ba72b7ff9b627bc8d1ea4edd56caf31540fa851"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/buildingEnergyModel.ts",
+      "original_path": "apps/carbon-web/src/domain/buildingEnergyModel.ts",
+      "sha256": "7d87a0994eb7422040b604d89effe1287b0b9daf31ea5fa672a05730492eca8b"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/buildingEnergyRun.ts",
+      "original_path": "apps/carbon-web/src/domain/buildingEnergyRun.ts",
+      "sha256": "ee6998a387403da6e174e6788b063a964c31dd3d003be2336abc71a4b7301a10"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/buildingPhotovoltaic.ts",
+      "original_path": "apps/carbon-web/src/domain/buildingPhotovoltaic.ts",
+      "sha256": "530830f4335ec6bf60910e33da3602af2536566014f9b2321bd992377d77655a"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/canonical.ts",
+      "original_path": "apps/carbon-web/src/domain/canonical.ts",
+      "sha256": "0f26eee2d9cac37cff4d1dded38aa3ea83328c364ab1a6cb566cdd0216d1632f"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/catalog.ts",
+      "original_path": "apps/carbon-web/src/domain/catalog.ts",
+      "sha256": "fe898449a6e52146c83c80bce8e211e4378b714454666ff2e2a564a54924bd1d"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/declaredMaintenance.ts",
+      "original_path": "apps/carbon-web/src/domain/declaredMaintenance.ts",
+      "sha256": "ffb272a27623c6f4f187136c9b30449914341bfec5848ad938d77b00786efe4f"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/demoStatics.ts",
+      "original_path": "apps/carbon-web/src/domain/demoStatics.ts",
+      "sha256": "1252d1b98ccb7dcb9813c3335cf5c39541a523e942a22685d8cbc31c34ed401f"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/energy.ts",
+      "original_path": "apps/carbon-web/src/domain/energy.ts",
+      "sha256": "c0d55f8029ae554835035f23669a1f6892aca3073acd4ded861923ff12bfe634"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/energyDemand.ts",
+      "original_path": "apps/carbon-web/src/domain/energyDemand.ts",
+      "sha256": "8bccb89cd7b40afd3527114f61d72a1393e9e0eec256b5e68bc9c3098d4a3e78"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/energyDemandPlan.ts",
+      "original_path": "apps/carbon-web/src/domain/energyDemandPlan.ts",
+      "sha256": "f4f14ba2a43800c5425ac0e582179143731d9c52e4ec4d45db4fb74bc21dc84e"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/epdAi.ts",
+      "original_path": "apps/carbon-web/src/domain/epdAi.ts",
+      "sha256": "59effc38456896ed135ad4668d26c59af0bd474e3cb8cb5482666cb1c6ad5d27"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/epdChecks.ts",
+      "original_path": "apps/carbon-web/src/domain/epdChecks.ts",
+      "sha256": "11fb84ee39d1caa76397740b39f1a408ef3fbd1323a87bb2696562598b7e578e"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/epdContext.ts",
+      "original_path": "apps/carbon-web/src/domain/epdContext.ts",
+      "sha256": "df379f82d184df8bf45e71c7a25204b127625da6947768428d43c60fe64178be"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/epdGlyphs.ts",
+      "original_path": "apps/carbon-web/src/domain/epdGlyphs.ts",
+      "sha256": "5cc428afa26b58a17e3d528aaf45d893c0cc5825bb2ef5eccc213a1f04ad21d3"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/epdMatching.ts",
+      "original_path": "apps/carbon-web/src/domain/epdMatching.ts",
+      "sha256": "ce3b068b9c8331c48c1af8d0cbcde5e89d980cb72e2c0e4c5ebe0dbe7215b04b"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/epdOcr.ts",
+      "original_path": "apps/carbon-web/src/domain/epdOcr.ts",
+      "sha256": "573b8c4feec96bdf58d00102063efc8eb03e9ea0fbea6e97c4e60c710f63d2e4"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/epdProgramme.ts",
+      "original_path": "apps/carbon-web/src/domain/epdProgramme.ts",
+      "sha256": "d67c081e1cb0ef1cd8704e1e46b56a4f98da6d1d4aee9971e107f3804b99de65"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/epdProposal.ts",
+      "original_path": "apps/carbon-web/src/domain/epdProposal.ts",
+      "sha256": "4ed2aa7f3953121936dd3a9fb0475eaf93b75a9170d88f352540026c3998b4b7"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/epdReview.ts",
+      "original_path": "apps/carbon-web/src/domain/epdReview.ts",
+      "sha256": "efec58a22c582589cc9e4e993996fe693d34531ce3b92a9333b0aaa5cdf273a9"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/epdSourceSets.ts",
+      "original_path": "apps/carbon-web/src/domain/epdSourceSets.ts",
+      "sha256": "174dc1b084dcd32ff3626762e068cca3aed6351d328328c13b0ae7247b4b7809"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/ifcInterpretation.ts",
+      "original_path": "apps/carbon-web/src/domain/ifcInterpretation.ts",
+      "sha256": "af275f6ae73f0df005cd6c83972fcad5109d7e6bb40d30da4067282ae3d688b8"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/ifcQuantities.ts",
+      "original_path": "apps/carbon-web/src/domain/ifcQuantities.ts",
+      "sha256": "3106c1c57ea82885e93438d1ea248b3704a0df312e04e75d1964902865c4a905"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/ifcReplacement.ts",
+      "original_path": "apps/carbon-web/src/domain/ifcReplacement.ts",
+      "sha256": "52218d5e4a0ed01e1a6e07b02f17664b6295ebdef6a269f038e2fb70be118bf4"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/ifcStudyModel.ts",
+      "original_path": "apps/carbon-web/src/domain/ifcStudyModel.ts",
+      "sha256": "05878ff072035615f41b8b7651ae93c7ccd89fde7196823ade92f2a9a3265910"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/inventory.ts",
+      "original_path": "apps/carbon-web/src/domain/inventory.ts",
+      "sha256": "f99721b9e7f612d515b2b6d9c98b40e5b647290d5576caf6a7f27fad0775a819"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/inventoryCompleteness.ts",
+      "original_path": "apps/carbon-web/src/domain/inventoryCompleteness.ts",
+      "sha256": "092aa4e5880801cced31d0166db866473a9742da9e690ef103ec36a2841d945e"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/manualQuantity.ts",
+      "original_path": "apps/carbon-web/src/domain/manualQuantity.ts",
+      "sha256": "4f62a1e7553d72f025608ea39ee3c9f3b496d00eace2f953eac0495fc348b9c3"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/mapping.ts",
+      "original_path": "apps/carbon-web/src/domain/mapping.ts",
+      "sha256": "1e787507e9c6691f7bc521d8350822d6551e9f4f2e44748dd7a4d752009d148d"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/materialThermalCatalog.ts",
+      "original_path": "apps/carbon-web/src/domain/materialThermalCatalog.ts",
+      "sha256": "35b265b27b6c45d9da9a6387f330e886e69c0264ce7948c8795ee82a2c1ca865"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/modelScenarios.ts",
+      "original_path": "apps/carbon-web/src/domain/modelScenarios.ts",
+      "sha256": "6ca89e450d0e0f6dab53c8f309b70a698f7c88616573623d947a3ec91daab6c4"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/openingThermalCatalog.ts",
+      "original_path": "apps/carbon-web/src/domain/openingThermalCatalog.ts",
+      "sha256": "d590b9e202197c9c2bd801f7035324c35d3a75b380b035a93a06c1a97681a860"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/organizerAssemblies.ts",
+      "original_path": "apps/carbon-web/src/domain/organizerAssemblies.ts",
+      "sha256": "55a661ba70a283c3ab7b1e0c7b2d45213b510007c69e52e89968adf2b0106a4a"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/organizerAssessment.ts",
+      "original_path": "apps/carbon-web/src/domain/organizerAssessment.ts",
+      "sha256": "b6dc609236189a251ae35d79acb5479313c92b63cbf090d6011020ff703b294a"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/organizerCalculation.ts",
+      "original_path": "apps/carbon-web/src/domain/organizerCalculation.ts",
+      "sha256": "003ff11e40c9c8c3488740357b41fafea9ab75a5e299a7b218261bc6fdc5466d"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/organizerIfcEvidence.ts",
+      "original_path": "apps/carbon-web/src/domain/organizerIfcEvidence.ts",
+      "sha256": "cb55437e9281395ba237f1e322cba399e4cdafc875bef924b64bff35037b6c9e"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/organizerIfcUnits.ts",
+      "original_path": "apps/carbon-web/src/domain/organizerIfcUnits.ts",
+      "sha256": "975cd3a1258de4f30a7017df478c7ca89afbf76f30f86337f9eb890b499e7b6d"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/organizerLoadPaths.ts",
+      "original_path": "apps/carbon-web/src/domain/organizerLoadPaths.ts",
+      "sha256": "5bab908a8c2fae4e916f627d577c3febc090f24096f1e80e5c1ba7a18ac9a2af"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/organizerPackage.ts",
+      "original_path": "apps/carbon-web/src/domain/organizerPackage.ts",
+      "sha256": "40f99083c6028fc4db51ae0a40169cc0f8cc74d1986d68be54073e42440374d3"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/organizerScenario.ts",
+      "original_path": "apps/carbon-web/src/domain/organizerScenario.ts",
+      "sha256": "f265b1c90305476f3ce4a8bde148fcca5762074bcff729ecad4ce90f4f076f60"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/organizerStep.ts",
+      "original_path": "apps/carbon-web/src/domain/organizerStep.ts",
+      "sha256": "f62d29fc800eb84d6a35a5d7d909e66500a2a8b3a022494d8949bf33612fbe52"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/physicalChanges.ts",
+      "original_path": "apps/carbon-web/src/domain/physicalChanges.ts",
+      "sha256": "7fda265053d73ab8ed84d327c2f8a6625d8413ced2cffaa759f982615e0fd0e0"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/physicalInputs.ts",
+      "original_path": "apps/carbon-web/src/domain/physicalInputs.ts",
+      "sha256": "31fd07c50b3d3a5b2da1af9843a7f261b851457d687a038f6d88aef6e7bf38ad"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/planSources.ts",
+      "original_path": "apps/carbon-web/src/domain/planSources.ts",
+      "sha256": "84bb1cc65b41842df8e65606a4ef76f87a2a5ad14f53c54720fe4902cf2b2d93"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/projectSetup.ts",
+      "original_path": "apps/carbon-web/src/domain/projectSetup.ts",
+      "sha256": "68b9e2efb38dc195b2de6bc8165b539dfcb4a67f633c9d3fc340f4890a06f6de"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/pvNumeric.ts",
+      "original_path": "apps/carbon-web/src/domain/pvNumeric.ts",
+      "sha256": "dd9b0289f5aa250adece0e56e121007baef7a3ea482f460a6daecd206675a2a3"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/pvNumericPlan.ts",
+      "original_path": "apps/carbon-web/src/domain/pvNumericPlan.ts",
+      "sha256": "0dab58a7f78e2db5f6db30453c585827611a03368067ea63073c8b6a05faead6"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/pvSources.ts",
+      "original_path": "apps/carbon-web/src/domain/pvSources.ts",
+      "sha256": "08a62bb7b6bc83162696e2d9f209718ce6cd5bb1b9cab94b23393c663e093186"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/quantityBasis.ts",
+      "original_path": "apps/carbon-web/src/domain/quantityBasis.ts",
+      "sha256": "c85b205063beafc8dfba5851f496448592cadde7b60c798e015fb6dbd893d8e9"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/quantityBatch.ts",
+      "original_path": "apps/carbon-web/src/domain/quantityBatch.ts",
+      "sha256": "033a4775ba229bd1e28924c7b5cd15e984588ffbc000f0ba5be81831743269fe"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/quantityRebase.ts",
+      "original_path": "apps/carbon-web/src/domain/quantityRebase.ts",
+      "sha256": "cd6a9b2abeba2ec7b09e43c231644fa023da50660257501fa7b5cf1d6bbb7ed4"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/quarryStudy.ts",
+      "original_path": "apps/carbon-web/src/domain/quarryStudy.ts",
+      "sha256": "3f8fcd5d28ebe819a21b0d4d84986c7b5f0cf3d8bb32672eb169542bcf424170"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/readSchedule.ts",
+      "original_path": "apps/carbon-web/src/domain/readSchedule.ts",
+      "sha256": "1ee1f0752bab20c398ed7dd2ae0b90868d15c7a6e137de69c276d194e12a909c"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/recommendationAcceptance.ts",
+      "original_path": "apps/carbon-web/src/domain/recommendationAcceptance.ts",
+      "sha256": "afe6f894cbb37694addd54e98e81574e048306b78946702afa963ab53c637397"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/records.ts",
+      "original_path": "apps/carbon-web/src/domain/records.ts",
+      "sha256": "43d8b8e46e08d54371e6100f15797ce6cdae466b8f76adf6b309e6b1ae8c3de0"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/resultsEvidence.ts",
+      "original_path": "apps/carbon-web/src/domain/resultsEvidence.ts",
+      "sha256": "bc48a1a02ded85a1f76b964208bc0f5f70ce609178bb25deec2a876219248350"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/review.ts",
+      "original_path": "apps/carbon-web/src/domain/review.ts",
+      "sha256": "ed6d75f45425d1e105f31e25f5dfa519f6597b81714331a71273ff84b3b3c44a"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/reviewBatch.ts",
+      "original_path": "apps/carbon-web/src/domain/reviewBatch.ts",
+      "sha256": "8d647c2c61937bc442da8a817168fbef264a46e174fb9d858f517b023d854d42"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/reviewProposal.ts",
+      "original_path": "apps/carbon-web/src/domain/reviewProposal.ts",
+      "sha256": "efea8c065f791973ac7f42c88b3c5fc706bf7d6eaef4d60b087b71ef1cb382a3"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/scenarioSubjects.ts",
+      "original_path": "apps/carbon-web/src/domain/scenarioSubjects.ts",
+      "sha256": "e3b4e12a07a3837aca708a6deb91f0385da6ec70e7cedf24fc18dd554bfd586f"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/transportAllocation.ts",
+      "original_path": "apps/carbon-web/src/domain/transportAllocation.ts",
+      "sha256": "3d642c0129efe079116b544acfaa45058d25308f985515f885df9a9d298d3a83"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/urlSources.ts",
+      "original_path": "apps/carbon-web/src/domain/urlSources.ts",
+      "sha256": "c754c524b12625a7587da2db24d0272833773ccf2f7f054496d2a57ce7f5da90"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/waterCycles.ts",
+      "original_path": "apps/carbon-web/src/domain/waterCycles.ts",
+      "sha256": "91cb23459a27cd4d386c5d8895544563c4606fc3710e02ac17de1e7c789d2466"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/waterPlan.ts",
+      "original_path": "apps/carbon-web/src/domain/waterPlan.ts",
+      "sha256": "6949f983cc3906a5db0fb27e20f4a2fd78e23b23f0f017a86929820e4eae9bce"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/wholeLifePlan.ts",
+      "original_path": "apps/carbon-web/src/domain/wholeLifePlan.ts",
+      "sha256": "ec724a1bb89f130c0b31510c1e4068158d1916b11ee79ccf5ef0e435359503f2"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/workbenchComponents.ts",
+      "original_path": "apps/carbon-web/src/domain/workbenchComponents.ts",
+      "sha256": "69a72ade38f8c85b6b71f4286bd0ad6c6452fb569209a6ea6510325f4b5ab7ca"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/workbenchDocuments.ts",
+      "original_path": "apps/carbon-web/src/domain/workbenchDocuments.ts",
+      "sha256": "96948f472a0aa730021f7c30b2b7b386dc03057a80d4249058c8c1bd9a7e4343"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/workbenchImport.ts",
+      "original_path": "apps/carbon-web/src/domain/workbenchImport.ts",
+      "sha256": "8d89ca50fdc025087604bf183a08bd422a1151cebe7b5ea4dd2f36f1b6237e10"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/workbenchJobs.ts",
+      "original_path": "apps/carbon-web/src/domain/workbenchJobs.ts",
+      "sha256": "4bd6d3cf2c4fea7f33209e1dae0a322fd9ecaac81aad3d315caef43125e6bafc"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/workbenchJourney.ts",
+      "original_path": "apps/carbon-web/src/domain/workbenchJourney.ts",
+      "sha256": "e8d9a656be2ca54f5ff7110279049d160fad05ee3e141164febc4a64750ec248"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/workbenchPersistence.ts",
+      "original_path": "apps/carbon-web/src/domain/workbenchPersistence.ts",
+      "sha256": "2bc09928e85cc58123661951943fe44492add9532dbb5a655dca7cbc539b5d84"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/workbenchQueue.ts",
+      "original_path": "apps/carbon-web/src/domain/workbenchQueue.ts",
+      "sha256": "ac5bd13de0a1213a4426ac5a756dc985cefcac75a4f9afe4ff66bfe61f7a964e"
+    },
+    {
+      "path": "source/apps/carbon-web/src/domain/workbenchSchedule.ts",
+      "original_path": "apps/carbon-web/src/domain/workbenchSchedule.ts",
+      "sha256": "b54a2f98c57f2ed01373e9bfb4e723555e87e16735e4166a19af3c877c9b9918"
+    },
+    {
+      "path": "source/apps/carbon-web/src/fonts.css",
+      "original_path": "apps/carbon-web/src/fonts.css",
+      "sha256": "3e1f00c2d00f85dff59015275712ee528a33782885d28205cbe29c684bb019ab"
+    },
+    {
+      "path": "source/apps/carbon-web/src/i18n/README.md",
+      "original_path": "apps/carbon-web/src/i18n/README.md",
+      "sha256": "22fd3006baecdd66c3640074506bfc5374c3f1a55dea3532f24b42fa959b4d29"
+    },
+    {
+      "path": "source/apps/carbon-web/src/i18n/en.json",
+      "original_path": "apps/carbon-web/src/i18n/en.json",
+      "sha256": "65f5d5f5b425bc7e0e69ed504ad0fad3cda4e06758624fb14b29a884fbe4bc4e"
+    },
+    {
+      "path": "source/apps/carbon-web/src/i18n/index.ts",
+      "original_path": "apps/carbon-web/src/i18n/index.ts",
+      "sha256": "00cef96d1905a06b455e80b3ce3a5cc4f5fe1e26b93cc8fe02f998c2c4149987"
+    },
+    {
+      "path": "source/apps/carbon-web/src/overview.css",
+      "original_path": "apps/carbon-web/src/overview.css",
+      "sha256": "431bccec7f219451c122dd099b92e7bf525602b673c04dac566a3266d2cfc3ff"
+    },
+    {
+      "path": "source/apps/carbon-web/src/pages/AssessmentReviews.tsx",
+      "original_path": "apps/carbon-web/src/pages/AssessmentReviews.tsx",
+      "sha256": "dad3032320fce7200bdf3f45202dbec77561dde9efe377bee5edb879a2813452"
+    },
+    {
+      "path": "source/apps/carbon-web/src/pages/AverageReplacementMapping.tsx",
+      "original_path": "apps/carbon-web/src/pages/AverageReplacementMapping.tsx",
+      "sha256": "d4312dee94204c8166eccd55625115d94d83471d2ff1784bad732e4939d21263"
+    },
+    {
+      "path": "source/apps/carbon-web/src/pages/AverageReplacements.tsx",
+      "original_path": "apps/carbon-web/src/pages/AverageReplacements.tsx",
+      "sha256": "58537b603e2277593832e8325d1493328fd6aa53546571655762eccd30dcbb05"
+    },
+    {
+      "path": "source/apps/carbon-web/src/pages/AverageReplacementsV2.tsx",
+      "original_path": "apps/carbon-web/src/pages/AverageReplacementsV2.tsx",
+      "sha256": "5faa21bca214e94af5c85f25f2d7e697fda79e1a1414fdc57e362ee88c71da30"
+    },
+    {
+      "path": "source/apps/carbon-web/src/pages/AverageReplacementsV2Mapping.tsx",
+      "original_path": "apps/carbon-web/src/pages/AverageReplacementsV2Mapping.tsx",
+      "sha256": "c1f530b185422c95a80a372afc8ab9c30c1cad53a1ba19c2a026485ac79c9349"
+    },
+    {
+      "path": "source/apps/carbon-web/src/pages/BaseSnapshotView.tsx",
+      "original_path": "apps/carbon-web/src/pages/BaseSnapshotView.tsx",
+      "sha256": "3b535dcb32e960c13cce28f54f3317345c753f49f922d637feca4a30dac91f2c"
+    },
+    {
+      "path": "source/apps/carbon-web/src/pages/BuildingUse.css",
+      "original_path": "apps/carbon-web/src/pages/BuildingUse.css",
+      "sha256": "d1c360fc447f573b05c1d8322a48e2df98f0a2ea89d1db52cad17a6e6efa0269"
+    },
+    {
+      "path": "source/apps/carbon-web/src/pages/BuildingUse.tsx",
+      "original_path": "apps/carbon-web/src/pages/BuildingUse.tsx",
+      "sha256": "2076ff05531ffc47919150cce9eed1d4315d156e7f1777d4dde424e5d4a1b352"
+    },
+    {
+      "path": "source/apps/carbon-web/src/pages/ComparisonDetails.tsx",
+      "original_path": "apps/carbon-web/src/pages/ComparisonDetails.tsx",
+      "sha256": "a83d7a37679016283094ff56694aa49a2db0035d40549c5914ab479c3c6eb46e"
+    },
+    {
+      "path": "source/apps/carbon-web/src/pages/DeclaredMaintenance.tsx",
+      "original_path": "apps/carbon-web/src/pages/DeclaredMaintenance.tsx",
+      "sha256": "06ae93c0d73697ac750c5fd408468e49fa506e948148ecc760a4c76a995732e8"
+    },
+    {
+      "path": "source/apps/carbon-web/src/pages/EnergyAuthoring.tsx",
+      "original_path": "apps/carbon-web/src/pages/EnergyAuthoring.tsx",
+      "sha256": "5a2a878302cdb6995eb3239fc87c2ea8e4dea4f1e5152a57051846911f3840b2"
+    },
+    {
+      "path": "source/apps/carbon-web/src/pages/EnergyDemandAuthoring.tsx",
+      "original_path": "apps/carbon-web/src/pages/EnergyDemandAuthoring.tsx",
+      "sha256": "7c64d1ee27fb50f448b6e7e1f8f7b39337d7e416dadc78a355334cc5c685541a"
+    },
+    {
+      "path": "source/apps/carbon-web/src/pages/EpdContexts.tsx",
+      "original_path": "apps/carbon-web/src/pages/EpdContexts.tsx",
+      "sha256": "0bc9f352e915bc9a78ec2af1e4bc811de6440d0c0f8cd60e517070483b12df71"
+    },
+    {
+      "path": "source/apps/carbon-web/src/pages/EpdMatching.tsx",
+      "original_path": "apps/carbon-web/src/pages/EpdMatching.tsx",
+      "sha256": "2080897032e5b72f56a17638b94f7371661816633d36b18979a50cf8faaf52f7"
+    },
+    {
+      "path": "source/apps/carbon-web/src/pages/EpdProposals.tsx",
+      "original_path": "apps/carbon-web/src/pages/EpdProposals.tsx",
+      "sha256": "b799cbc3f3b266d44907d2b387f05f1ba4aba282206ff04e614afd7ccd030e37"
+    },
+    {
+      "path": "source/apps/carbon-web/src/pages/EpdSourceSets.tsx",
+      "original_path": "apps/carbon-web/src/pages/EpdSourceSets.tsx",
+      "sha256": "b3e356ed670477bd1b5e948da5c9753203fed491018d704ba9a29065f9e5e8ef"
+    },
+    {
+      "path": "source/apps/carbon-web/src/pages/IfcReplacement.tsx",
+      "original_path": "apps/carbon-web/src/pages/IfcReplacement.tsx",
+      "sha256": "b4bd5c5e51c129ff60bee0e3b21fb17fd0e9570e47f1f57c71cdc8baa0845b2f"
+    },
+    {
+      "path": "source/apps/carbon-web/src/pages/Inventory.tsx",
+      "original_path": "apps/carbon-web/src/pages/Inventory.tsx",
+      "sha256": "86a83ce67aec1c7aa809f07f41ec39a1dd2aec32f8f2a44fa2b35c2a27720a17"
+    },
+    {
+      "path": "source/apps/carbon-web/src/pages/InventoryCompleteness.tsx",
+      "original_path": "apps/carbon-web/src/pages/InventoryCompleteness.tsx",
+      "sha256": "04f9bdcf44cc6b141a6ef95adb0a774f956fca474c8f76c3570fbaa1684b7a6c"
+    },
+    {
+      "path": "source/apps/carbon-web/src/pages/OrganizerProject.css",
+      "original_path": "apps/carbon-web/src/pages/OrganizerProject.css",
+      "sha256": "ce919baf3002fb77cb196980892070e1d4d57fc15c6f8a5120e395691325c752"
+    },
+    {
+      "path": "source/apps/carbon-web/src/pages/OrganizerProject.tsx",
+      "original_path": "apps/carbon-web/src/pages/OrganizerProject.tsx",
+      "sha256": "b7329b7fbe9a566ec0ebf5042996d9095361e06834c0ef8c23006af6c5eec7a8"
+    },
+    {
+      "path": "source/apps/carbon-web/src/pages/OrganizerResults.tsx",
+      "original_path": "apps/carbon-web/src/pages/OrganizerResults.tsx",
+      "sha256": "6004e2ac1b80a0ab84ae6d199b9bbfebfba283eaff9c8862f817f2b1029b38cc"
+    },
+    {
+      "path": "source/apps/carbon-web/src/pages/PhysicalChanges.tsx",
+      "original_path": "apps/carbon-web/src/pages/PhysicalChanges.tsx",
+      "sha256": "1a52770c9be095a84be7d6bbc870bd6c389e2d468f82992825273bd62394437d"
+    },
+    {
+      "path": "source/apps/carbon-web/src/pages/PhysicalInputs.tsx",
+      "original_path": "apps/carbon-web/src/pages/PhysicalInputs.tsx",
+      "sha256": "1a6ac0cf3e398af3c2e3db9fc3b9a711fa039ad11a2479cb1cda90afc739c002"
+    },
+    {
+      "path": "source/apps/carbon-web/src/pages/ProductAlternativeEditor.tsx",
+      "original_path": "apps/carbon-web/src/pages/ProductAlternativeEditor.tsx",
+      "sha256": "25551530956cd98c4a4bcf86dba20b525c5a2087dfcad78b630dca95a3368451"
+    },
+    {
+      "path": "source/apps/carbon-web/src/pages/ProjectActivity.tsx",
+      "original_path": "apps/carbon-web/src/pages/ProjectActivity.tsx",
+      "sha256": "78ad3176726468e182db3a06a035b8dde99714a840777097c23c8f81715c4f14"
+    },
+    {
+      "path": "source/apps/carbon-web/src/pages/ProjectInputs.tsx",
+      "original_path": "apps/carbon-web/src/pages/ProjectInputs.tsx",
+      "sha256": "bfed0a95cd2c23ce47f0ac4318139bd71c3617edb1db968edaf85b771e731f2c"
+    },
+    {
+      "path": "source/apps/carbon-web/src/pages/ProjectModel.tsx",
+      "original_path": "apps/carbon-web/src/pages/ProjectModel.tsx",
+      "sha256": "d786f8213c3b0cc85b465bae87843a472af5db6a8586150988607400ec33a303"
+    },
+    {
+      "path": "source/apps/carbon-web/src/pages/ProjectOverview.tsx",
+      "original_path": "apps/carbon-web/src/pages/ProjectOverview.tsx",
+      "sha256": "ad3fa3c814f091b78eb389baf1045c2ddce9e6eb6f1b8909e946438980504be2"
+    },
+    {
+      "path": "source/apps/carbon-web/src/pages/ProjectResults.css",
+      "original_path": "apps/carbon-web/src/pages/ProjectResults.css",
+      "sha256": "3ab7e51b7150fb84411e7bba7c8de7892a81cf9d10e4b292faacf95156e0564a"
+    },
+    {
+      "path": "source/apps/carbon-web/src/pages/ProjectResults.tsx",
+      "original_path": "apps/carbon-web/src/pages/ProjectResults.tsx",
+      "sha256": "a6ae8062e21f5c0509d88edf3349cca84777c8e66215d8e8884c60a349a9d298"
+    },
+    {
+      "path": "source/apps/carbon-web/src/pages/ProjectWorkbench.tsx",
+      "original_path": "apps/carbon-web/src/pages/ProjectWorkbench.tsx",
+      "sha256": "a40906f7ed99855b360721efbe5cd33bb8b3a496f50eef762801a3b521a256cf"
+    },
+    {
+      "path": "source/apps/carbon-web/src/pages/Projects.css",
+      "original_path": "apps/carbon-web/src/pages/Projects.css",
+      "sha256": "02e0d3e6cfeaf9c1dbcedd196583627babf253c3153d71e77910646fbc86e1d5"
+    },
+    {
+      "path": "source/apps/carbon-web/src/pages/Projects.tsx",
+      "original_path": "apps/carbon-web/src/pages/Projects.tsx",
+      "sha256": "6eaa46dff775bd49607f330ddaf21b2c4e02528a088252eb3c3e1e9df4f710bb"
+    },
+    {
+      "path": "source/apps/carbon-web/src/pages/PvNumeric.tsx",
+      "original_path": "apps/carbon-web/src/pages/PvNumeric.tsx",
+      "sha256": "3ea6a218190f509f860e9b4e5ba0fb9552b1256f32da55361d6327ec3e5893dc"
+    },
+    {
+      "path": "source/apps/carbon-web/src/pages/PvSources.tsx",
+      "original_path": "apps/carbon-web/src/pages/PvSources.tsx",
+      "sha256": "676856bd0a82a8d63ca649487bfed271ac1137e4af45500cba7e379e75578d6a"
+    },
+    {
+      "path": "source/apps/carbon-web/src/pages/QuantityBasisAuthoring.tsx",
+      "original_path": "apps/carbon-web/src/pages/QuantityBasisAuthoring.tsx",
+      "sha256": "cb60d61b3c337ba9d7d6ccf157a65f9119cedcde8f004bd8e347324ef97f6f11"
+    },
+    {
+      "path": "source/apps/carbon-web/src/pages/QuantityRebase.tsx",
+      "original_path": "apps/carbon-web/src/pages/QuantityRebase.tsx",
+      "sha256": "dff3b58906054f0838e28409ba58961ed3933a68c8dce18267684a7c2246fafb"
+    },
+    {
+      "path": "source/apps/carbon-web/src/pages/RecommendationAcceptance.tsx",
+      "original_path": "apps/carbon-web/src/pages/RecommendationAcceptance.tsx",
+      "sha256": "1385fd1a4400cb77991969544884bc8f757305d6d736cf099cac534f4c1a3a6b"
+    },
+    {
+      "path": "source/apps/carbon-web/src/pages/Resources.tsx",
+      "original_path": "apps/carbon-web/src/pages/Resources.tsx",
+      "sha256": "240d0d72a67936cc120458521c483b3beba747b1496313132df8c7efec8a5f1b"
+    },
+    {
+      "path": "source/apps/carbon-web/src/pages/Results.tsx",
+      "original_path": "apps/carbon-web/src/pages/Results.tsx",
+      "sha256": "6d83d632720da49e29ac56338a857e7560f8301b6d4b12437aea534739d9a9be"
+    },
+    {
+      "path": "source/apps/carbon-web/src/pages/ResultsCharts.css",
+      "original_path": "apps/carbon-web/src/pages/ResultsCharts.css",
+      "sha256": "fdbdf3176e96f0f14bb8220c0710b2d1ac5d9ac11abc4571ee92a41d9afffda1"
+    },
+    {
+      "path": "source/apps/carbon-web/src/pages/ResultsCharts.tsx",
+      "original_path": "apps/carbon-web/src/pages/ResultsCharts.tsx",
+      "sha256": "616691d19fb6bb70a0519d879e93f06e06a92d13c69ad3130ac5a85203b88e57"
+    },
+    {
+      "path": "source/apps/carbon-web/src/pages/ResultsEvidence.tsx",
+      "original_path": "apps/carbon-web/src/pages/ResultsEvidence.tsx",
+      "sha256": "a2cf6acf281b5356552f528633f5230617aa8a7f7ccd01cc494822e07f9c6a26"
+    },
+    {
+      "path": "source/apps/carbon-web/src/pages/Sources.tsx",
+      "original_path": "apps/carbon-web/src/pages/Sources.tsx",
+      "sha256": "cf57983873c4fb40ca7d5aaaa3c848438111767543fa593793efed2a0e8f021c"
+    },
+    {
+      "path": "source/apps/carbon-web/src/pages/UrlSources.tsx",
+      "original_path": "apps/carbon-web/src/pages/UrlSources.tsx",
+      "sha256": "991003b3123e71aed3d4806132ee49cca2ea7048020e037132c3b8bfd16ba4b5"
+    },
+    {
+      "path": "source/apps/carbon-web/src/pages/WaterCycles.tsx",
+      "original_path": "apps/carbon-web/src/pages/WaterCycles.tsx",
+      "sha256": "dddde1eb0466a64cabc0aaff9e22c47c178ad3f9d8e172bf0a462126acebc36d"
+    },
+    {
+      "path": "source/apps/carbon-web/src/pages/WholeLife.tsx",
+      "original_path": "apps/carbon-web/src/pages/WholeLife.tsx",
+      "sha256": "a3302a522bc9f3e6b181f718085284a7c1eca3f250956e77ba3f960e9ba2fa81"
+    },
+    {
+      "path": "source/apps/carbon-web/src/pages/WorkbenchFlow.tsx",
+      "original_path": "apps/carbon-web/src/pages/WorkbenchFlow.tsx",
+      "sha256": "c076e3c4ce5f7f9556bfae5140cca8e8b3078af2934323615112a73481db219a"
+    },
+    {
+      "path": "source/apps/carbon-web/src/preferences.ts",
+      "original_path": "apps/carbon-web/src/preferences.ts",
+      "sha256": "3fedcef3d778fbe612075b90fe58ab2aa545f56332618dec0644f4f50e9f1521"
+    },
+    {
+      "path": "source/apps/carbon-web/src/styles.css",
+      "original_path": "apps/carbon-web/src/styles.css",
+      "sha256": "bd6a90a64f8aceaa4bfeee5671f1cd49de82e65f385b1e368c04033d691b9e0d"
+    },
+    {
+      "path": "source/apps/carbon-web/src/viewers/FragmentsViewer.tsx",
+      "original_path": "apps/carbon-web/src/viewers/FragmentsViewer.tsx",
+      "sha256": "4692b8f3de5375f253f2719e4436e8b994e5d2d33df070c90d096a2f9265f332"
+    },
+    {
+      "path": "source/apps/carbon-web/src/viewers/IfcInterpretation.tsx",
+      "original_path": "apps/carbon-web/src/viewers/IfcInterpretation.tsx",
+      "sha256": "cbcbab3a9d5b44cc25e061a1bc1f46023aca86c1a28cec575e62ba5988c210af"
+    },
+    {
+      "path": "source/apps/carbon-web/src/viewers/IfcModelViewer.tsx",
+      "original_path": "apps/carbon-web/src/viewers/IfcModelViewer.tsx",
+      "sha256": "98c762478dfe59c496125097397c56680131cf80911b9593536f08312a8163bd"
+    },
+    {
+      "path": "source/apps/carbon-web/src/viewers/IfcQuantityInterpretation.tsx",
+      "original_path": "apps/carbon-web/src/viewers/IfcQuantityInterpretation.tsx",
+      "sha256": "f55761dd7aef09a3b88d8b61c4828fc97ceafcd9cc249f3657d6a3aa0b38ed75"
+    },
+    {
+      "path": "source/apps/carbon-web/src/viewers/ModelInventory.tsx",
+      "original_path": "apps/carbon-web/src/viewers/ModelInventory.tsx",
+      "sha256": "b024c4431adda9fe08b7c75fc641f471232546b39dad198603970fc67514ac7b"
+    },
+    {
+      "path": "source/apps/carbon-web/src/viewers/PdfEvidenceViewer.tsx",
+      "original_path": "apps/carbon-web/src/viewers/PdfEvidenceViewer.tsx",
+      "sha256": "6119b793966f58f6ce180287e523df07a54335a339d8f89f692a8b4eef152f0a"
+    },
+    {
+      "path": "source/apps/carbon-web/src/viewers/StudyModelCanvas.tsx",
+      "original_path": "apps/carbon-web/src/viewers/StudyModelCanvas.tsx",
+      "sha256": "26209ba37c41c02cfd970e6866c375bc625c916d50176455fc4358cd0e93a495"
+    },
+    {
+      "path": "source/apps/carbon-web/src/viewers/artifact.ts",
+      "original_path": "apps/carbon-web/src/viewers/artifact.ts",
+      "sha256": "64e829523fd207e3035cfeb6895f3655d3c229651d4b50e947b555772f289adc"
+    },
+    {
+      "path": "source/apps/carbon-web/src/viewers/elementColors.ts",
+      "original_path": "apps/carbon-web/src/viewers/elementColors.ts",
+      "sha256": "5e1e113614b65c22d5fda13914eac48b841ce27b3c5a592dae20540888290bb8"
+    },
+    {
+      "path": "source/apps/carbon-web/src/viewers/fragmentsScene.ts",
+      "original_path": "apps/carbon-web/src/viewers/fragmentsScene.ts",
+      "sha256": "741eeca76dda6ef60d9a7dab21a81ec24852b0e75cdaf7bb7e9bcbea902855bb"
+    },
+    {
+      "path": "source/apps/carbon-web/src/viewers/geometryCache.ts",
+      "original_path": "apps/carbon-web/src/viewers/geometryCache.ts",
+      "sha256": "0e052ec09e518fe0d57be1c5900d53afa224ad412a91534c890c373c2ea68675"
+    },
+    {
+      "path": "source/apps/carbon-web/src/viewers/ifc-convert.worker.ts",
+      "original_path": "apps/carbon-web/src/viewers/ifc-convert.worker.ts",
+      "sha256": "8ce6bd92ed24eb61216b6c51b3772d97f3f064eaf9188419e7a87c8ad821c5fc"
+    },
+    {
+      "path": "source/apps/carbon-web/src/viewers/ifcArchive.ts",
+      "original_path": "apps/carbon-web/src/viewers/ifcArchive.ts",
+      "sha256": "ec28384c7617d686137f521dca8e5e5ca49fcb2196a3be73228b826749743472"
+    },
+    {
+      "path": "source/apps/carbon-web/src/viewers/ifcConversion.ts",
+      "original_path": "apps/carbon-web/src/viewers/ifcConversion.ts",
+      "sha256": "819fffc715a3ea45579ff37632c49dda00de8ae1575f1d2f6c2281b0425ea2e7"
+    },
+    {
+      "path": "source/apps/carbon-web/src/viewers/ifcIdentity.ts",
+      "original_path": "apps/carbon-web/src/viewers/ifcIdentity.ts",
+      "sha256": "2decabb30eff4ac948a23e5ebc109055e263cd8436dbee43cdd3748390100a37"
+    },
+    {
+      "path": "source/apps/carbon-web/src/viewers/pdfCoordinates.ts",
+      "original_path": "apps/carbon-web/src/viewers/pdfCoordinates.ts",
+      "sha256": "0bb53fbe67a8165939d55e0fffb8acd64653836d66cac90350d0ea8899e07b6d"
+    },
+    {
+      "path": "source/apps/carbon-web/src/viewers/readEpdOcrPdf.ts",
+      "original_path": "apps/carbon-web/src/viewers/readEpdOcrPdf.ts",
+      "sha256": "0d0ad51d75c290c874c0753d978ee0f18b1ea9f427f50f902532b363765fdfc2"
+    },
+    {
+      "path": "source/apps/carbon-web/src/viewers/readEpdPdf.ts",
+      "original_path": "apps/carbon-web/src/viewers/readEpdPdf.ts",
+      "sha256": "6236a225d007bc1b832561069bc8822f66d4a668603a9b319f42c70cb2112cf1"
+    },
+    {
+      "path": "source/apps/carbon-web/src/workers/buildingEnergy.worker.ts",
+      "original_path": "apps/carbon-web/src/workers/buildingEnergy.worker.ts",
+      "sha256": "ffeb340a63a13faa5a46b69a7e0dc91af6e80564aff9f3a0c416ce02936e71cd"
+    },
+    {
+      "path": "source/apps/carbon-web/src/workers/schedule.worker.ts",
+      "original_path": "apps/carbon-web/src/workers/schedule.worker.ts",
+      "sha256": "704d18408b38099e5af28e549bdf806085c74842c0268abbb75553f307dbdd8e"
+    },
+    {
+      "path": "source/apps/carbon-web/tests/fixtures/organizerAssembly.ts",
+      "original_path": "apps/carbon-web/tests/fixtures/organizerAssembly.ts",
+      "sha256": "93a077859f03a65855ee63aae3a2633144026805ead166212eccf84e7e20ea74"
+    },
+    {
+      "path": "source/apps/carbon-web/tests/fixtures/resultsEvidence.ts",
+      "original_path": "apps/carbon-web/tests/fixtures/resultsEvidence.ts",
+      "sha256": "4d7f4976961d21b3f550e66282276e5eb7573dfdbaef7c311a2f1fe3df793cfb"
+    },
+    {
+      "path": "source/apps/carbon-web/tests/organizerAssemblies.test.ts",
+      "original_path": "apps/carbon-web/tests/organizerAssemblies.test.ts",
+      "sha256": "82bf76a81ee27dabfac02848e199b114aad8cdedb3a7986581d964bc76a390d7"
+    },
+    {
+      "path": "source/apps/carbon-web/tests/resultsCharts.test.tsx",
+      "original_path": "apps/carbon-web/tests/resultsCharts.test.tsx",
+      "sha256": "47f8fb92c35c8e35b19b5dd5502240095e5adfc01a625842360472fe5b636d4a"
+    },
+    {
+      "path": "source/apps/carbon-web/tests/resultsEvidence.test.ts",
+      "original_path": "apps/carbon-web/tests/resultsEvidence.test.ts",
+      "sha256": "90f953412fa9bc46715b394d35c807820bf6f60f7b4bd5f8e2aad4bed25b8cbc"
+    },
+    {
+      "path": "source/apps/carbon-web/tools/generate_api.py",
+      "original_path": "apps/carbon-web/tools/generate_api.py",
+      "sha256": "e6cf30df5d1c3fce4568a90d537e418ac87e4473143f4f87739f77f365905fe4"
+    },
+    {
+      "path": "source/apps/carbon-web/tools/generate_connected_sources.py",
+      "original_path": "apps/carbon-web/tools/generate_connected_sources.py",
+      "sha256": "a9e3f18c4f42b609c2e18fd8862fed8d1dffe3ab218a39bd19cc7e8cd328d18d"
+    },
+    {
+      "path": "source/apps/carbon-web/tools/verify_frontend.py",
+      "original_path": "apps/carbon-web/tools/verify_frontend.py",
+      "sha256": "92a2f903ff3877a31db0c2c961cfffffde269a5ba6ca79b81f10b5902d57fe33"
+    },
+    {
+      "path": "source/apps/carbon-web/validation/average-connected-03/attach.c",
+      "original_path": "apps/carbon-web/validation/average-connected-03/attach.c",
+      "sha256": "302b63b6e0df8fdc9d1b82107f5cd27c7438d3c2555c762c73bc8084c4904507"
+    },
+    {
+      "path": "source/apps/carbon-web/validation/average-web-final-03/source-copy-supervisor.py",
+      "original_path": "apps/carbon-web/validation/average-web-final-03/source-copy-supervisor.py",
+      "sha256": "6d96d07993bb9e4304d4d24be259b3446673892f91ef2e52e70fd8f14a2b1640"
+    },
+    {
+      "path": "source/apps/carbon-web/validation/average-web-final-03/supervisor.py",
+      "original_path": "apps/carbon-web/validation/average-web-final-03/supervisor.py",
+      "sha256": "26abd72702db55ab8f2d806fe4c8c743df8d3286ccca7975d994c57b7e2e4ba7"
+    },
+    {
+      "path": "source/apps/carbon-web/vendor/README.md",
+      "original_path": "apps/carbon-web/vendor/README.md",
+      "sha256": "6144f0d7840ac57192d492b63aba57f24ecee6d7079b33fc7b3ea3b47408c052"
+    },
+    {
+      "path": "source/apps/carbon-web/vendor/xlsx-0.20.3.tgz",
+      "original_path": "apps/carbon-web/vendor/xlsx-0.20.3.tgz",
+      "sha256": "8dc73fc3b00203e72d176e85b50938627c7b086e607c682e8d3c22c02bb99fe8"
+    },
+    {
+      "path": "source/apps/carbon-worker/main.c",
+      "original_path": "apps/carbon-worker/main.c",
+      "sha256": "684461230a08021f9d1cfd0952fc046cbe70af3d7f157db780c1323005e962cb"
+    },
+    {
+      "path": "source/apps/carbon-worker/workbench_processor.py",
+      "original_path": "apps/carbon-worker/workbench_processor.py",
+      "sha256": "f3a2d0acc5e2e00011c0b523e975dc4b04feeb9589d12aca857c3f1c48e7e97f"
+    },
+    {
+      "path": "source/packages/ai-extraction/include/bc/ai_extraction.h",
+      "original_path": "packages/ai-extraction/include/bc/ai_extraction.h",
+      "sha256": "e59fd8f74ec80deb45093d8776d7484c1d4cee2b13f1d79e3d3ea00833c44e00"
+    },
+    {
+      "path": "source/packages/ai-extraction/src/cli.c",
+      "original_path": "packages/ai-extraction/src/cli.c",
+      "sha256": "3ce0204316e4d034afcc2b9cab89fb367f4c2cfe8b86b002e2544b6a323d9763"
+    },
+    {
+      "path": "source/packages/ai-extraction/src/provider.c",
+      "original_path": "packages/ai-extraction/src/provider.c",
+      "sha256": "0b54f1b7fab5dc84cbba421a8567d906e3b6c76e8a8268f9c028c7e5807d3795"
+    },
+    {
+      "path": "source/packages/ai-extraction/src/settings.c",
+      "original_path": "packages/ai-extraction/src/settings.c",
+      "sha256": "5d97692268ac0fb98827759b1a33d4109f7c28e2011011ba3f2cddb222133912"
+    },
+    {
+      "path": "source/packages/archive/bootstrap.py",
+      "original_path": "packages/archive/bootstrap.py",
+      "sha256": "506cf73b4a46fd9c1c938ce179acde07ee17769b5650644f83103faa9001207c"
+    },
+    {
+      "path": "source/packages/archive/dependencies.lock.json",
+      "original_path": "packages/archive/dependencies.lock.json",
+      "sha256": "f59ed3950fb5b467ad0e45a20d5efe2a9b37a579057e2b3230f4800afdd846f3"
+    },
+    {
+      "path": "source/packages/archive/include/bc/archive.h",
+      "original_path": "packages/archive/include/bc/archive.h",
+      "sha256": "65c7493b9226bc50657770b8ab920307fd0f0b22c41c4fd3299e6785b45a7c93"
+    },
+    {
+      "path": "source/packages/archive/src/archive.c",
+      "original_path": "packages/archive/src/archive.c",
+      "sha256": "4dcc39eec31901b0ced31303ad985cc4e54330523e8acf6f81624432c9a3f543"
+    },
+    {
+      "path": "source/packages/average-replacements-v2/include/bc/average_replacements_v2.h",
+      "original_path": "packages/average-replacements-v2/include/bc/average_replacements_v2.h",
+      "sha256": "2d31f9420a485fdca9e5a6d3cb82c3b83bc0e4a84dceea722ef4da77403db549"
+    },
+    {
+      "path": "source/packages/average-replacements-v2/include/bc/average_v2_application.h",
+      "original_path": "packages/average-replacements-v2/include/bc/average_v2_application.h",
+      "sha256": "dd1804bf2a278e0fc9f098a63856079dbbd1cc58d0928f327dc95ad13c3355d4"
+    },
+    {
+      "path": "source/packages/average-replacements-v2/include/bc/average_v2_capture.h",
+      "original_path": "packages/average-replacements-v2/include/bc/average_v2_capture.h",
+      "sha256": "6056c3085dfac83f7089c4e55d0281b2e6cdcc6ab323bd14806efd0f9f33d755"
+    },
+    {
+      "path": "source/packages/average-replacements-v2/include/bc/average_v2_period.h",
+      "original_path": "packages/average-replacements-v2/include/bc/average_v2_period.h",
+      "sha256": "aca9994f5c60c4247226775b92715a3d5a90b6c1367bcd675a84f471a2f87e5f"
+    },
+    {
+      "path": "source/packages/average-replacements-v2/include/bc/average_v2_source_store.h",
+      "original_path": "packages/average-replacements-v2/include/bc/average_v2_source_store.h",
+      "sha256": "177594e174d3ada7bdf4706f5cca6065f8f7aa168a2828ed4ff40c463c586885"
+    },
+    {
+      "path": "source/packages/average-replacements-v2/include/bc/average_v2_store.h",
+      "original_path": "packages/average-replacements-v2/include/bc/average_v2_store.h",
+      "sha256": "e473e1ca335b919d3529954481ce29669d3f04f37fd258851061fcbbdc66c9ea"
+    },
+    {
+      "path": "source/packages/average-replacements-v2/src/application.c",
+      "original_path": "packages/average-replacements-v2/src/application.c",
+      "sha256": "612950dab247ee4dbc31384ba8fb0e91595acba1027f60ffb5c0d296756a5163"
+    },
+    {
+      "path": "source/packages/average-replacements-v2/src/average_replacements_v2.c",
+      "original_path": "packages/average-replacements-v2/src/average_replacements_v2.c",
+      "sha256": "26797b58d990a83fec6fef1fcbebdbbca1dc23301b5faec722ea1cfa441e9d86"
+    },
+    {
+      "path": "source/packages/average-replacements-v2/src/captured_replay.c",
+      "original_path": "packages/average-replacements-v2/src/captured_replay.c",
+      "sha256": "0528149f7a6208829b6babd4bb09eadd52ecc3859a4f2d5662891c1d45a396e9"
+    },
+    {
+      "path": "source/packages/average-replacements-v2/src/index.c",
+      "original_path": "packages/average-replacements-v2/src/index.c",
+      "sha256": "567654abb48f71e01ebdb0d35863b0251ffb9f488f11b40ff476c5962f55f40d"
+    },
+    {
+      "path": "source/packages/average-replacements-v2/src/internal.h",
+      "original_path": "packages/average-replacements-v2/src/internal.h",
+      "sha256": "1bba621c62748d1d151998ec5bf58726c3c64baa0c4fac412b48f7875ca209b5"
+    },
+    {
+      "path": "source/packages/average-replacements-v2/src/period.c",
+      "original_path": "packages/average-replacements-v2/src/period.c",
+      "sha256": "af513e8c6edf35b2374c628a5bfc15ee3c51876cb98e7148a0602af085e36c7a"
+    },
+    {
+      "path": "source/packages/average-replacements-v2/src/pg_admission.c",
+      "original_path": "packages/average-replacements-v2/src/pg_admission.c",
+      "sha256": "842bc0664004a18fe7650a337affbd04bc53ebdb2f9598d2867e1d08aa7d586a"
+    },
+    {
+      "path": "source/packages/average-replacements-v2/src/pg_application.c",
+      "original_path": "packages/average-replacements-v2/src/pg_application.c",
+      "sha256": "65ae49071d22075e7dcdd8891602f71c411376fdb43d809b09bf76a105d87069"
+    },
+    {
+      "path": "source/packages/average-replacements-v2/src/pg_binding.c",
+      "original_path": "packages/average-replacements-v2/src/pg_binding.c",
+      "sha256": "29ab00d82f1ff3f1281e08a943da145f8c209a64e52171263f8bf600a7b5ce76"
+    },
+    {
+      "path": "source/packages/average-replacements-v2/src/pg_capture.c",
+      "original_path": "packages/average-replacements-v2/src/pg_capture.c",
+      "sha256": "775f8e2525290332a052b2642668493cad3baa03664811fccb1138f9d34173d2"
+    },
+    {
+      "path": "source/packages/average-replacements-v2/src/pg_core.c",
+      "original_path": "packages/average-replacements-v2/src/pg_core.c",
+      "sha256": "5ad270f18119b408d7479eba00b44180f7252fdc775ea29f16dabac2f7d14710"
+    },
+    {
+      "path": "source/packages/average-replacements-v2/src/pg_internal.h",
+      "original_path": "packages/average-replacements-v2/src/pg_internal.h",
+      "sha256": "79c1bcc0868d3ba6d2df3b6803baa13ff580070e818836e66cafb6dfc7722b92"
+    },
+    {
+      "path": "source/packages/average-replacements-v2/src/pg_materials.c",
+      "original_path": "packages/average-replacements-v2/src/pg_materials.c",
+      "sha256": "d829cdcb9a4d98a60502e0a7d7670e6187a3a329debd5a650b09008f825f59bb"
+    },
+    {
+      "path": "source/packages/average-replacements-v2/src/pg_model.c",
+      "original_path": "packages/average-replacements-v2/src/pg_model.c",
+      "sha256": "02f2f55f94022e9f483e1930423aa837cc14382626bdb07a970673e82864e7a5"
+    },
+    {
+      "path": "source/packages/average-replacements-v2/src/pg_plan.c",
+      "original_path": "packages/average-replacements-v2/src/pg_plan.c",
+      "sha256": "379707cf6171f2cb7d727759a4f5720eb60c3a8344538872d491c3501a3673bd"
+    },
+    {
+      "path": "source/packages/average-replacements-v2/src/pg_progress.c",
+      "original_path": "packages/average-replacements-v2/src/pg_progress.c",
+      "sha256": "59ce33fa07fd141c0728d26b28744a06c5a34170054ea9e6b9be483432d768fb"
+    },
+    {
+      "path": "source/packages/average-replacements-v2/src/pg_provenance.c",
+      "original_path": "packages/average-replacements-v2/src/pg_provenance.c",
+      "sha256": "d376f40097b4b96d589138c94bc54c882298e6fabde46ab29714bd4e5a272850"
+    },
+    {
+      "path": "source/packages/average-replacements-v2/src/pg_read.c",
+      "original_path": "packages/average-replacements-v2/src/pg_read.c",
+      "sha256": "0d7533aef40f4ac35c07a4b63dafae54030fe1a75f53b89dc248f793e13c5892"
+    },
+    {
+      "path": "source/packages/average-replacements-v2/src/source_store.c",
+      "original_path": "packages/average-replacements-v2/src/source_store.c",
+      "sha256": "2a9e0a547b4beaa2cc20629c1ce389a59b8ffed0de65c1498c038073ef86c548"
+    },
+    {
+      "path": "source/packages/average-replacements/include/bc/average_replacement_store.h",
+      "original_path": "packages/average-replacements/include/bc/average_replacement_store.h",
+      "sha256": "3095df4e15104fefb0209a05a9d6882506f95a1ef2f2a85feac62ce8c29c771a"
+    },
+    {
+      "path": "source/packages/average-replacements/include/bc/average_replacements.h",
+      "original_path": "packages/average-replacements/include/bc/average_replacements.h",
+      "sha256": "4b9900f3c3e17b02fad6e4bd34270225997f0a5ae1b310d6c782e2b0b939eda4"
+    },
+    {
+      "path": "source/packages/average-replacements/src/average_replacements.c",
+      "original_path": "packages/average-replacements/src/average_replacements.c",
+      "sha256": "b6844917c8ea584ce512d4f4adb11d80ae3efebceee83be7184cf382248f398d"
+    },
+    {
+      "path": "source/packages/average-replacements/src/store.c",
+      "original_path": "packages/average-replacements/src/store.c",
+      "sha256": "0f4ed6b4f84dc81983c7d75dc4366a39db313c462113e4b26bc83a891b600685"
+    },
+    {
+      "path": "source/packages/average-replacements/src/store_internal.h",
+      "original_path": "packages/average-replacements/src/store_internal.h",
+      "sha256": "ea69ad1576c7af80f71f302c649bb1ac1b44d7abd262b263079fa637a8fb644a"
+    },
+    {
+      "path": "source/packages/base-import-jobs/include/bc/base_import_jobs.h",
+      "original_path": "packages/base-import-jobs/include/bc/base_import_jobs.h",
+      "sha256": "3ee157dd93064db1a8e13e591dbaeccf4959630f718fd5c8e138226a91364705"
+    },
+    {
+      "path": "source/packages/base-import-jobs/include/bc/epd_context.h",
+      "original_path": "packages/base-import-jobs/include/bc/epd_context.h",
+      "sha256": "56b85eced7ca3c7f45ba611e1ec12d1054c45d5b5d48236acef468aaa1fd38d4"
+    },
+    {
+      "path": "source/packages/base-import-jobs/include/bc/ifc_interpretation.h",
+      "original_path": "packages/base-import-jobs/include/bc/ifc_interpretation.h",
+      "sha256": "2b730178e8eec03e50373e48a50320247341ee7788116c877e9d286c5282d0b2"
+    },
+    {
+      "path": "source/packages/base-import-jobs/include/bc/ifc_quantities.h",
+      "original_path": "packages/base-import-jobs/include/bc/ifc_quantities.h",
+      "sha256": "939c62c3d532481d766908adc5397e4ec233923e20c842173b34c785918495bb"
+    },
+    {
+      "path": "source/packages/base-import-jobs/include/bc/ifc_replacement.h",
+      "original_path": "packages/base-import-jobs/include/bc/ifc_replacement.h",
+      "sha256": "160ea540b7020d4f03cddc3918378c767f61400fa30cd83f98cf58bc2166f184"
+    },
+    {
+      "path": "source/packages/base-import-jobs/migrations/0007-base-imports.sql",
+      "original_path": "packages/base-import-jobs/migrations/0007-base-imports.sql",
+      "sha256": "353dda5450b3939e1796af13304504fe12ef9690e6637028a2a2a160f80b9fd3"
+    },
+    {
+      "path": "source/packages/base-import-jobs/migrations/0013-epd-normalization.sql",
+      "original_path": "packages/base-import-jobs/migrations/0013-epd-normalization.sql",
+      "sha256": "ca224b341f8e176ddb2d2d64cb8d61d65db9be7851274ae8745f3dbd0bf9cd3f"
+    },
+    {
+      "path": "source/packages/base-import-jobs/migrations/0014-ifc-interpretations.sql",
+      "original_path": "packages/base-import-jobs/migrations/0014-ifc-interpretations.sql",
+      "sha256": "b8207658bc291787a6417cf957ad63af0879abbcd0d4e44b6251957bcf6a2467"
+    },
+    {
+      "path": "source/packages/base-import-jobs/migrations/0015-ifc-replacement.sql",
+      "original_path": "packages/base-import-jobs/migrations/0015-ifc-replacement.sql",
+      "sha256": "69804473052ac7cc8254ccf2cad5bb9c8cc6bd44ae082a4f888c595e3c68ff60"
+    },
+    {
+      "path": "source/packages/base-import-jobs/migrations/0016-public-web-sources.sql",
+      "original_path": "packages/base-import-jobs/migrations/0016-public-web-sources.sql",
+      "sha256": "d1d2e6a398beb8aa71df607f01a21e238d3933e7fddf5147cb3943cbefa57cc6"
+    },
+    {
+      "path": "source/packages/base-import-jobs/src/commit.c",
+      "original_path": "packages/base-import-jobs/src/commit.c",
+      "sha256": "cf3d09911707fdae8e06a9a8ca9d71f8a9c27c83a4177e0baa7f199a8b39cc53"
+    },
+    {
+      "path": "source/packages/base-import-jobs/src/common.c",
+      "original_path": "packages/base-import-jobs/src/common.c",
+      "sha256": "b350497436c3eeda6054cc4cd43b49e2e3a54d139d5dea7958d2edd29aaf305e"
+    },
+    {
+      "path": "source/packages/base-import-jobs/src/enqueue.c",
+      "original_path": "packages/base-import-jobs/src/enqueue.c",
+      "sha256": "ae6c47c3b3b9dd722f8a3af39386ce6d292145a3620e7183b3c5bf1bb25f408a"
+    },
+    {
+      "path": "source/packages/base-import-jobs/src/epd_context.c",
+      "original_path": "packages/base-import-jobs/src/epd_context.c",
+      "sha256": "80e2cbb028c26e04593507e7b264d9b3ea55af37ead43b9734b04a692aee191b"
+    },
+    {
+      "path": "source/packages/base-import-jobs/src/epd_context.h",
+      "original_path": "packages/base-import-jobs/src/epd_context.h",
+      "sha256": "d7c01b0e15a72c93c0b9dceb29b24b71361e103f81fd491def1b39abc9fcc860"
+    },
+    {
+      "path": "source/packages/base-import-jobs/src/ifc_candidates.c",
+      "original_path": "packages/base-import-jobs/src/ifc_candidates.c",
+      "sha256": "fbedc30664720eaef9ee934a901c73c7b730109a4f018f166eff2201ef74e03f"
+    },
+    {
+      "path": "source/packages/base-import-jobs/src/ifc_candidates.h",
+      "original_path": "packages/base-import-jobs/src/ifc_candidates.h",
+      "sha256": "66f04df604e23f51831a07b496dd3d69063c3eaf9717ea992d6014d315e276a1"
+    },
+    {
+      "path": "source/packages/base-import-jobs/src/ifc_geometry.c",
+      "original_path": "packages/base-import-jobs/src/ifc_geometry.c",
+      "sha256": "9d2e89e91debf4c7746780b0ef28bb7d3214d51a5697db18ef5cd3b8832edd8c"
+    },
+    {
+      "path": "source/packages/base-import-jobs/src/ifc_geometry.h",
+      "original_path": "packages/base-import-jobs/src/ifc_geometry.h",
+      "sha256": "b0d15068d6a706d018f69afd8b61a32a0390904bcc5fce7333012314fb190eeb"
+    },
+    {
+      "path": "source/packages/base-import-jobs/src/ifc_interpretation.c",
+      "original_path": "packages/base-import-jobs/src/ifc_interpretation.c",
+      "sha256": "6dad66ba17c3c06829a5c9c9cdc411df96e7caa97932dccb2b9514c12df033d9"
+    },
+    {
+      "path": "source/packages/base-import-jobs/src/ifc_interpretation_store.c",
+      "original_path": "packages/base-import-jobs/src/ifc_interpretation_store.c",
+      "sha256": "156c246b7fa24452e19f7ecf3b3bd910942ae62a40aefaaa93e3fa40cda2b544"
+    },
+    {
+      "path": "source/packages/base-import-jobs/src/ifc_quantitative_geometry.c",
+      "original_path": "packages/base-import-jobs/src/ifc_quantitative_geometry.c",
+      "sha256": "0dbb81c347bb1dd554dfc8cf56b25b4d753ef41b9058e90e69f8b3f770561e8d"
+    },
+    {
+      "path": "source/packages/base-import-jobs/src/ifc_quantitative_geometry.h",
+      "original_path": "packages/base-import-jobs/src/ifc_quantitative_geometry.h",
+      "sha256": "ed2b82f301f46d8616b6b1c7931bc29a97cee81bd20c76454e701af805931629"
+    },
+    {
+      "path": "source/packages/base-import-jobs/src/ifc_quantities_projection.inc",
+      "original_path": "packages/base-import-jobs/src/ifc_quantities_projection.inc",
+      "sha256": "6c19dbace3999809298580f9acc1041406d6cbdc23de5bed65f69b9ed5101b1b"
+    },
+    {
+      "path": "source/packages/base-import-jobs/src/ifc_replacement.c",
+      "original_path": "packages/base-import-jobs/src/ifc_replacement.c",
+      "sha256": "08420d969bed35f80541251c57de46c95f62f704b27abece8a19b0e11cc21d0e"
+    },
+    {
+      "path": "source/packages/base-import-jobs/src/ifc_replacement_commit.c",
+      "original_path": "packages/base-import-jobs/src/ifc_replacement_commit.c",
+      "sha256": "7dc4733aa466f9acc061aa58f2097683dfe29659c86f1089d133881e64e75555"
+    },
+    {
+      "path": "source/packages/base-import-jobs/src/ifc_replacement_internal.h",
+      "original_path": "packages/base-import-jobs/src/ifc_replacement_internal.h",
+      "sha256": "00516332cd440ac09f8a5b931d934f26e69ab69b77dcfa425452e53000b19f33"
+    },
+    {
+      "path": "source/packages/base-import-jobs/src/ifc_replacement_store.c",
+      "original_path": "packages/base-import-jobs/src/ifc_replacement_store.c",
+      "sha256": "5b4c3cfde454bd3ae67bacb484f13758d174e2469c39a55031f3ec9ade091aed"
+    },
+    {
+      "path": "source/packages/base-import-jobs/src/internal.h",
+      "original_path": "packages/base-import-jobs/src/internal.h",
+      "sha256": "27151d3b2dc1c893f15db28c5b2e6d4c150969954f8b8f20535267501cc4383a"
+    },
+    {
+      "path": "source/packages/base-import-jobs/src/multipart.c",
+      "original_path": "packages/base-import-jobs/src/multipart.c",
+      "sha256": "58405a17b64e932b821fdf897b229f973f5a3dee13271871ae5f572ae7f2489a"
+    },
+    {
+      "path": "source/packages/base-import-jobs/src/parser.c",
+      "original_path": "packages/base-import-jobs/src/parser.c",
+      "sha256": "c09de1c38001d5116ec6d5b3fcef3acf7766129f2315cad614afecf721667cf8"
+    },
+    {
+      "path": "source/packages/base-import-jobs/src/prepare.c",
+      "original_path": "packages/base-import-jobs/src/prepare.c",
+      "sha256": "85269f9535e37967e34db2dc090b69125e59d3303b2834f4e12e7233d21c4095"
+    },
+    {
+      "path": "source/packages/base-import-jobs/src/readers.c",
+      "original_path": "packages/base-import-jobs/src/readers.c",
+      "sha256": "cad1c15ffe27a6a1c74d93f59d4e223662aafe1d432e01a9efbb9ad160eac2f6"
+    },
+    {
+      "path": "source/packages/base-import-jobs/src/source_receipts.c",
+      "original_path": "packages/base-import-jobs/src/source_receipts.c",
+      "sha256": "6a91e8e8e4673ac23e5a6bb68fed99d08058d451df6615a3f2ec74712c185592"
+    },
+    {
+      "path": "source/packages/base-import-jobs/src/structured_epd.c",
+      "original_path": "packages/base-import-jobs/src/structured_epd.c",
+      "sha256": "c9a782225a2940fca6545ff1a2ff029a1858543d81cd477789fa65a409e5d364"
+    },
+    {
+      "path": "source/packages/base-import-jobs/src/structured_epd.h",
+      "original_path": "packages/base-import-jobs/src/structured_epd.h",
+      "sha256": "7e5ff339c22c9abbcc436711748243e83e258e09a66ee3e6ea941828ea45a32c"
+    },
+    {
+      "path": "source/packages/base-import-jobs/src/web_source.c",
+      "original_path": "packages/base-import-jobs/src/web_source.c",
+      "sha256": "c769cbb90866e0a77a7a2a5bb5e72b78e99d8541eebdf84914441039483bb00b"
+    },
+    {
+      "path": "source/packages/base-import-jobs/src/web_source.h",
+      "original_path": "packages/base-import-jobs/src/web_source.h",
+      "sha256": "de318c880e4a56709fdd105ac92019702ae18a5f7fbe3acd5b4d3a22ddf253f7"
+    },
+    {
+      "path": "source/packages/base-import-jobs/src/worker.c",
+      "original_path": "packages/base-import-jobs/src/worker.c",
+      "sha256": "64335c5979b3763e9f0aa0bf097df9609e6a56936a5bc6a3eabdac9af80dc5f3"
+    },
+    {
+      "path": "source/packages/calculation-jobs/include/bc/average_replacement_sources.h",
+      "original_path": "packages/calculation-jobs/include/bc/average_replacement_sources.h",
+      "sha256": "9323b603770ea294ed378ce149c06f9027b20a7703f4588767a4f578af2dfeb9"
+    },
+    {
+      "path": "source/packages/calculation-jobs/include/bc/average_replacements_v2_sources.h",
+      "original_path": "packages/calculation-jobs/include/bc/average_replacements_v2_sources.h",
+      "sha256": "e4f38b2239efb4997928a050a18c718d900a4a7421c20434836637a46caaa973"
+    },
+    {
+      "path": "source/packages/calculation-jobs/include/bc/calculation_jobs.h",
+      "original_path": "packages/calculation-jobs/include/bc/calculation_jobs.h",
+      "sha256": "aceb127a90f19d01f5b4e54772e7f699dbc9ef02484884142fa5284433e25d1d"
+    },
+    {
+      "path": "source/packages/calculation-jobs/include/bc/declared_maintenance_sources.h",
+      "original_path": "packages/calculation-jobs/include/bc/declared_maintenance_sources.h",
+      "sha256": "6dc01122dd29f0862de1e8a76cff2f505a22fe1e22087b39100cf62fcc9f5504"
+    },
+    {
+      "path": "source/packages/calculation-jobs/include/bc/operational_model_sources.h",
+      "original_path": "packages/calculation-jobs/include/bc/operational_model_sources.h",
+      "sha256": "763ee233f79a317874618e9bb81339de8aa8e5c17944ede9d058061268c34f93"
+    },
+    {
+      "path": "source/packages/calculation-jobs/include/bc/pv_numeric_sources.h",
+      "original_path": "packages/calculation-jobs/include/bc/pv_numeric_sources.h",
+      "sha256": "fded9796d877e763dc04a936bb984697a92fae907bd00c3e27b9e9eee504e830"
+    },
+    {
+      "path": "source/packages/calculation-jobs/include/bc/transport_allocations.h",
+      "original_path": "packages/calculation-jobs/include/bc/transport_allocations.h",
+      "sha256": "7502c4528410b6244ebe8bdfa0b9dd4ea5b21a064c0eec714e889e37294dcc69"
+    },
+    {
+      "path": "source/packages/calculation-jobs/include/bc/water_cycle_sources.h",
+      "original_path": "packages/calculation-jobs/include/bc/water_cycle_sources.h",
+      "sha256": "f9f3a9a135d42e2cb30d3c7f935e8ffe9c2064f13574d9a31439ab8f4c581d7e"
+    },
+    {
+      "path": "source/packages/calculation-jobs/migrations/0003-calculations.sql",
+      "original_path": "packages/calculation-jobs/migrations/0003-calculations.sql",
+      "sha256": "627acae300d7382887b650f23750c9ed086f5d7589e48f7fca5af4c41f49cc4d"
+    },
+    {
+      "path": "source/packages/calculation-jobs/migrations/0017-calculation-line-capacity.sql",
+      "original_path": "packages/calculation-jobs/migrations/0017-calculation-line-capacity.sql",
+      "sha256": "73e7df36775f4615db8c06f0bf69ab003b958755db388ed4b7b2c7c1ee2e8a97"
+    },
+    {
+      "path": "source/packages/calculation-jobs/migrations/0018-report-manifest-capacity.sql",
+      "original_path": "packages/calculation-jobs/migrations/0018-report-manifest-capacity.sql",
+      "sha256": "77e044fe411f643eb7bd7542b6ebbb8b0325e8c9b97a0ee2f0a5da3eb0aa3aa0"
+    },
+    {
+      "path": "source/packages/calculation-jobs/src/average_dispatch.h",
+      "original_path": "packages/calculation-jobs/src/average_dispatch.h",
+      "sha256": "f342b37f4bd6cb4f49a335343e63bd7926433ddba40bfc824481ab27f2d983ee"
+    },
+    {
+      "path": "source/packages/calculation-jobs/src/average_replacement_sources.c",
+      "original_path": "packages/calculation-jobs/src/average_replacement_sources.c",
+      "sha256": "f05ee34c8d27214ff336e7f9df1ae48bd1d6eb581a25bffdfb7e72bfef86da0b"
+    },
+    {
+      "path": "source/packages/calculation-jobs/src/average_replacements_v2_selector.c",
+      "original_path": "packages/calculation-jobs/src/average_replacements_v2_selector.c",
+      "sha256": "c3e0f3c3a7a12eea40a82875f4d36254abb6be14150462c819d29d74605f8cd8"
+    },
+    {
+      "path": "source/packages/calculation-jobs/src/average_replacements_v2_sources.c",
+      "original_path": "packages/calculation-jobs/src/average_replacements_v2_sources.c",
+      "sha256": "887e6e9b5fd3fb7ab3e54bafcb4a246a6dac1cad14a5621478352c2c52ebcc73"
+    },
+    {
+      "path": "source/packages/calculation-jobs/src/average_v2_jobs_internal.h",
+      "original_path": "packages/calculation-jobs/src/average_v2_jobs_internal.h",
+      "sha256": "92f6444624ad0862b926094ebb02326b5954cc7ad6d9379973fc40f235a4a653"
+    },
+    {
+      "path": "source/packages/calculation-jobs/src/common.c",
+      "original_path": "packages/calculation-jobs/src/common.c",
+      "sha256": "9978861100a411b2c70407119529c7d5fafa2c39d3ab7a5210a2614d259587f9"
+    },
+    {
+      "path": "source/packages/calculation-jobs/src/coverage.c",
+      "original_path": "packages/calculation-jobs/src/coverage.c",
+      "sha256": "be12957143cf75d32146da6e67781e6e69586955aeee43c34feff8b0cddf6cff"
+    },
+    {
+      "path": "source/packages/calculation-jobs/src/declared_maintenance_sources.c",
+      "original_path": "packages/calculation-jobs/src/declared_maintenance_sources.c",
+      "sha256": "94653699306abb9c09a9b4da21dbc0d5d200827594252d55fa2120f45116f327"
+    },
+    {
+      "path": "source/packages/calculation-jobs/src/enqueue.c",
+      "original_path": "packages/calculation-jobs/src/enqueue.c",
+      "sha256": "cc6d5496c2cd1d57830d06a515b5d171914291f9f754701b87548ee6f1f42716"
+    },
+    {
+      "path": "source/packages/calculation-jobs/src/internal.h",
+      "original_path": "packages/calculation-jobs/src/internal.h",
+      "sha256": "caa399d8876686131922e7e276637adb6937acd490f2ebe59937afbb2dd852d9"
+    },
+    {
+      "path": "source/packages/calculation-jobs/src/operational_model_captured.c",
+      "original_path": "packages/calculation-jobs/src/operational_model_captured.c",
+      "sha256": "e545ba1f65f6af9c3e67e4e1be7252ea930ea7741d6026698e398a5d5764ca7a"
+    },
+    {
+      "path": "source/packages/calculation-jobs/src/operational_model_sources.c",
+      "original_path": "packages/calculation-jobs/src/operational_model_sources.c",
+      "sha256": "60a550dde4acbb2a2cdcc628e83e72f69323c9dedd38ee1098c8ae54665a2cb5"
+    },
+    {
+      "path": "source/packages/calculation-jobs/src/publish.c",
+      "original_path": "packages/calculation-jobs/src/publish.c",
+      "sha256": "f10ae71e89d119e00fd77ecb17be62a02d7d39a3f137518f4503ba6d01f3b19c"
+    },
+    {
+      "path": "source/packages/calculation-jobs/src/pv_numeric_captured.c",
+      "original_path": "packages/calculation-jobs/src/pv_numeric_captured.c",
+      "sha256": "9cea19afd37b49dd5124a00cfa4dee5524524e02593b3703242672c12f0f37fc"
+    },
+    {
+      "path": "source/packages/calculation-jobs/src/pv_numeric_sources.c",
+      "original_path": "packages/calculation-jobs/src/pv_numeric_sources.c",
+      "sha256": "bb56df86eaa6a3360de7c39a3f8207dbf17cb24bbbae727b2c33ab4c06973018"
+    },
+    {
+      "path": "source/packages/calculation-jobs/src/readers.c",
+      "original_path": "packages/calculation-jobs/src/readers.c",
+      "sha256": "384d51ef8a724d94495e85168bafc0764f96833f71106b3564cb22313904358d"
+    },
+    {
+      "path": "source/packages/calculation-jobs/src/reviews.c",
+      "original_path": "packages/calculation-jobs/src/reviews.c",
+      "sha256": "4ea00e3539b10823d39946dc28183701521659f7b50b906b92332d088d7e333b"
+    },
+    {
+      "path": "source/packages/calculation-jobs/src/transport_allocations.c",
+      "original_path": "packages/calculation-jobs/src/transport_allocations.c",
+      "sha256": "13f61dd24b14f979586f03d53940e0a4dfba5a3c9909978a72b223d7e3f03f08"
+    },
+    {
+      "path": "source/packages/calculation-jobs/src/water_cycle_sources.c",
+      "original_path": "packages/calculation-jobs/src/water_cycle_sources.c",
+      "sha256": "db2e618e35ddcc6f281303ec4bee2442a62f059404587ca2393b1ea1613bfd35"
+    },
+    {
+      "path": "source/packages/calculation-jobs/src/water_dispatch.h",
+      "original_path": "packages/calculation-jobs/src/water_dispatch.h",
+      "sha256": "e0a80cdf49ea28fe952d416ec4be7e3a5f6bcbd502e434769716f0d26cec3d28"
+    },
+    {
+      "path": "source/packages/calculation-jobs/src/worker.c",
+      "original_path": "packages/calculation-jobs/src/worker.c",
+      "sha256": "73078e34c5945bf0243b79c4966c303c4413be897f603d98f6da3a1ab9a88a63"
+    },
+    {
+      "path": "source/packages/calculation/include/bc/calculation.h",
+      "original_path": "packages/calculation/include/bc/calculation.h",
+      "sha256": "55c4aa0079f72b81a0da050b558441341b337fac81c8a5737223aa02b7e4a06e"
+    },
+    {
+      "path": "source/packages/calculation/include/bc/categorical_order.h",
+      "original_path": "packages/calculation/include/bc/categorical_order.h",
+      "sha256": "71d9115fff4b6018af4031cbf9a74fbed8a4edba94c46118893291e47ae2cd53"
+    },
+    {
+      "path": "source/packages/calculation/include/bc/completeness.h",
+      "original_path": "packages/calculation/include/bc/completeness.h",
+      "sha256": "c4d33202f7318ae321a5157eef2aaeef9a3943e254860c97204ccf6f98998052"
+    },
+    {
+      "path": "source/packages/calculation/include/bc/decimal.h",
+      "original_path": "packages/calculation/include/bc/decimal.h",
+      "sha256": "3b8814767edd2f96f882c6de044f28295f76e331986106a5b615e18c5ad8a04c"
+    },
+    {
+      "path": "source/packages/calculation/include/bc/quantity_basis.h",
+      "original_path": "packages/calculation/include/bc/quantity_basis.h",
+      "sha256": "a7ccfdcd172a479376c78ad2d6fc05e98bf4d40e27aa27615dd571dbe1e691a4"
+    },
+    {
+      "path": "source/packages/calculation/include/bc/transport_allocation.h",
+      "original_path": "packages/calculation/include/bc/transport_allocation.h",
+      "sha256": "4ce8cf4cae6293c049bab63462eeb90b28a0c1adb5462ab3a30f6f5b3ff97bd1"
+    },
+    {
+      "path": "source/packages/calculation/include/bc/water_cycle.h",
+      "original_path": "packages/calculation/include/bc/water_cycle.h",
+      "sha256": "b7b396f3c42dcc275ff82d9c2939011b4f3391ea750687e689252050f5711774"
+    },
+    {
+      "path": "source/packages/calculation/include/bc/whole_life.h",
+      "original_path": "packages/calculation/include/bc/whole_life.h",
+      "sha256": "c32751f6a5655cd3aee4bd42bc0f6722daf5dd10a11778715bb036d649ef2796"
+    },
+    {
+      "path": "source/packages/calculation/src/calculation.c",
+      "original_path": "packages/calculation/src/calculation.c",
+      "sha256": "975f694447198cf73c101118660b2169f1a81e4dea84ffc01bc61630d9fe2fb0"
+    },
+    {
+      "path": "source/packages/calculation/src/categorical_order.c",
+      "original_path": "packages/calculation/src/categorical_order.c",
+      "sha256": "ba319ee80156e4816244232b98ab6be8570b83adfeaa6e7813b6b52f81d22b84"
+    },
+    {
+      "path": "source/packages/calculation/src/completeness.c",
+      "original_path": "packages/calculation/src/completeness.c",
+      "sha256": "ccf72d1699e1d0964bcd39569f9cc2d498b3be843ca332b69a3102d394b6512b"
+    },
+    {
+      "path": "source/packages/calculation/src/completeness.h",
+      "original_path": "packages/calculation/src/completeness.h",
+      "sha256": "e00715b97c8c26fba0b696b4f1fb424c89d8b3a740d2bf626e5f6f93d9174083"
+    },
+    {
+      "path": "source/packages/calculation/src/decimal.c",
+      "original_path": "packages/calculation/src/decimal.c",
+      "sha256": "a454accfc4ab2dfee81969dc0d6b67911236bdb4242e8ed1468875bd588c683a"
+    },
+    {
+      "path": "source/packages/calculation/src/index.h",
+      "original_path": "packages/calculation/src/index.h",
+      "sha256": "971762088363120cbbed32e2ac51b641775ead2a3df3c462636e3f65ed02530c"
+    },
+    {
+      "path": "source/packages/calculation/src/line_index.h",
+      "original_path": "packages/calculation/src/line_index.h",
+      "sha256": "cc30b15b9d93d2ff6e3a967b631d8600c3744cbfb1cd98eee0139e8f630762f4"
+    },
+    {
+      "path": "source/packages/calculation/src/quantity_basis.c",
+      "original_path": "packages/calculation/src/quantity_basis.c",
+      "sha256": "65ec4909ca493b85da3844c49fb648d59ca4ad968bad2d3577167c63cbe09814"
+    },
+    {
+      "path": "source/packages/calculation/src/transport_allocation.c",
+      "original_path": "packages/calculation/src/transport_allocation.c",
+      "sha256": "bcdadd39fa2a53f187627a7dfdae4e0e98d33cc7ba38bf27d2eed610fba1667e"
+    },
+    {
+      "path": "source/packages/calculation/src/water_cycle.c",
+      "original_path": "packages/calculation/src/water_cycle.c",
+      "sha256": "4fbc6509336bf07b7dcf65af3175fd8355361c677ac8d1fb896b1a45ba3136d7"
+    },
+    {
+      "path": "source/packages/calculation/src/whole_life.c",
+      "original_path": "packages/calculation/src/whole_life.c",
+      "sha256": "c6ca70fce21a5e002b0d6ff2e19c5b6fbf9e86d55ec159e70da4f565fa97d3dd"
+    },
+    {
+      "path": "source/packages/comparisons/include/bc/comparisons.h",
+      "original_path": "packages/comparisons/include/bc/comparisons.h",
+      "sha256": "7d31d9f6548c2d6213a96cea4709007aab6348f767091cdf136ace9e0c962e47"
+    },
+    {
+      "path": "source/packages/comparisons/migrations/0009-comparisons.sql",
+      "original_path": "packages/comparisons/migrations/0009-comparisons.sql",
+      "sha256": "b63334fdf98ac8efe6905fc50c1ad9d68416a4eb8cb3e066a1f16538d070d102"
+    },
+    {
+      "path": "source/packages/comparisons/src/alignment.c",
+      "original_path": "packages/comparisons/src/alignment.c",
+      "sha256": "6a864dc904c181bc1069d167560f3a1f06d187efa839fa80d29d7298959f3bfd"
+    },
+    {
+      "path": "source/packages/comparisons/src/comparison.c",
+      "original_path": "packages/comparisons/src/comparison.c",
+      "sha256": "8b102c4df435ca19795ef09503f4a54c675d3e70132e83dd8522e1892b2676b2"
+    },
+    {
+      "path": "source/packages/comparisons/src/conditions.c",
+      "original_path": "packages/comparisons/src/conditions.c",
+      "sha256": "82382e46f39d26674b01853c92c93ec3b5cfc1f39a4861f0608814011beda873"
+    },
+    {
+      "path": "source/packages/comparisons/src/internal.h",
+      "original_path": "packages/comparisons/src/internal.h",
+      "sha256": "b952e4b665fc3fbe7c2966d57b35b946d2b555b879ac323ec4b6c7efcf23db55"
+    },
+    {
+      "path": "source/packages/comparisons/src/replay.c",
+      "original_path": "packages/comparisons/src/replay.c",
+      "sha256": "d410cc181e8e2f2d6e3a0c6910ad2dca6829ed06b4dd71b6d6c6a559dc4a2ec2"
+    },
+    {
+      "path": "source/packages/contracts/dependencies.lock.json",
+      "original_path": "packages/contracts/dependencies.lock.json",
+      "sha256": "0307cb5800203ec421934529941d62c7a62e98db8b37d0ad98629b42431b74e9"
+    },
+    {
+      "path": "source/packages/contracts/generated/contracts.h",
+      "original_path": "packages/contracts/generated/contracts.h",
+      "sha256": "a198e5360d2dcaa503c8461a2cacad5a78b63e32878ed2e17937155f0324f409"
+    },
+    {
+      "path": "source/packages/contracts/generated/contracts.ts",
+      "original_path": "packages/contracts/generated/contracts.ts",
+      "sha256": "8675185de227c8bbe473391b252ed7df789574827a471cfa94348c3e0c4607cf"
+    },
+    {
+      "path": "source/packages/contracts/generated/manifest.json",
+      "original_path": "packages/contracts/generated/manifest.json",
+      "sha256": "840fe4bd16039033c760d4560043e2a53705d26b8217cf032466d46ac50ce3aa"
+    },
+    {
+      "path": "source/packages/contracts/generated/patterns.inc",
+      "original_path": "packages/contracts/generated/patterns.inc",
+      "sha256": "ad8f38249b4e7b056e071c7ea48d675b003993830acaf50618cd2ef347376d86"
+    },
+    {
+      "path": "source/packages/contracts/generated/schemas.c",
+      "original_path": "packages/contracts/generated/schemas.c",
+      "sha256": "9dc93fb2aa8fdf5765f9017e3096b48be6b32fdbd170ba9321d83e0eb9d25292"
+    },
+    {
+      "path": "source/packages/contracts/generated/schemas.ts",
+      "original_path": "packages/contracts/generated/schemas.ts",
+      "sha256": "3ce2ecb8d165e17796e0dfcc4eca0edc86b5ec660bced5388056aa6229e82373"
+    },
+    {
+      "path": "source/packages/contracts/include/bc/canonical.h",
+      "original_path": "packages/contracts/include/bc/canonical.h",
+      "sha256": "7d2264ed9b627b8023f724093407b698920a956259bf60ab69a46f60b7e3a799"
+    },
+    {
+      "path": "source/packages/contracts/include/bc/json.h",
+      "original_path": "packages/contracts/include/bc/json.h",
+      "sha256": "249f4ca2eed91bdcc671140e1849a07b523d0df15f6ff713d868cb9c570b1158"
+    },
+    {
+      "path": "source/packages/contracts/include/bc/schema.h",
+      "original_path": "packages/contracts/include/bc/schema.h",
+      "sha256": "a361d89c5c34c9eaa4236cd604827ec3bc2e2156d94c05daaec3afb3549ec25a"
+    },
+    {
+      "path": "source/packages/contracts/package-lock.json",
+      "original_path": "packages/contracts/package-lock.json",
+      "sha256": "70b167891fd1257733cd4f19ffefb10e129159dfe28a5c3fc02a38c66d9c6404"
+    },
+    {
+      "path": "source/packages/contracts/package.json",
+      "original_path": "packages/contracts/package.json",
+      "sha256": "623d86adf1b20d15471477aa287c15d89b530a6a21105913bdaa5ca20a52c6a4"
+    },
+    {
+      "path": "source/packages/contracts/src/canonical.c",
+      "original_path": "packages/contracts/src/canonical.c",
+      "sha256": "481a7d88278e7b0ab3ccdcb734c415c021a35895897babaf7c75bcca2dea5a21"
+    },
+    {
+      "path": "source/packages/contracts/src/index.ts",
+      "original_path": "packages/contracts/src/index.ts",
+      "sha256": "0915ebac27d13d1f15dd76f251f0a04fd1e118f153c8ee4a4439aa7e730c7151"
+    },
+    {
+      "path": "source/packages/contracts/src/json.c",
+      "original_path": "packages/contracts/src/json.c",
+      "sha256": "2ab5f4e40b174346ef1be3ee4c56b6ea6d9aecfd5b1cb634e6bd220558466a87"
+    },
+    {
+      "path": "source/packages/contracts/src/schema.c",
+      "original_path": "packages/contracts/src/schema.c",
+      "sha256": "8276f77dedd932f6a2a6cecca85df8b745b18cb5f9de0c198c17c594bada0b61"
+    },
+    {
+      "path": "source/packages/contracts/tsconfig.json",
+      "original_path": "packages/contracts/tsconfig.json",
+      "sha256": "0196ce3f96aa2c34966437185fe1a19ba3a53c5c1435eca5d874f40580524e20"
+    },
+    {
+      "path": "source/packages/declared-maintenance/include/bc/declared_maintenance.h",
+      "original_path": "packages/declared-maintenance/include/bc/declared_maintenance.h",
+      "sha256": "3bba1d5462fb8f40f46a029d823c3a4d71f644d7a4f5654ebbb337bc98395c27"
+    },
+    {
+      "path": "source/packages/declared-maintenance/include/bc/declared_maintenance_store.h",
+      "original_path": "packages/declared-maintenance/include/bc/declared_maintenance_store.h",
+      "sha256": "16fe9d0cc0d64e7cc7fce1e31b62aa0d79961d8570a79f60e9e179f8e7a5ef03"
+    },
+    {
+      "path": "source/packages/declared-maintenance/src/declared_maintenance.c",
+      "original_path": "packages/declared-maintenance/src/declared_maintenance.c",
+      "sha256": "1de633a23fd44cadeb954e6680cb19e8d43594ae0b8ff10289565fa239abb9c4"
+    },
+    {
+      "path": "source/packages/declared-maintenance/src/store.c",
+      "original_path": "packages/declared-maintenance/src/store.c",
+      "sha256": "dae285007caf443d2df55ea77f8b8693daa498a0a0fb2333905574400f8d7da0"
+    },
+    {
+      "path": "source/packages/document-parsers/ACCEPTANCE_STATUS.md",
+      "original_path": "packages/document-parsers/ACCEPTANCE_STATUS.md",
+      "sha256": "92dd193fadec5fca89d14af5f76f48123c5a15953b382060f8d68e047818c926"
+    },
+    {
+      "path": "source/packages/document-parsers/bootstrap.py",
+      "original_path": "packages/document-parsers/bootstrap.py",
+      "sha256": "c7a2022d615c255928f68e75b66682bea3468e9e4a4be41134579202f7bc39d4"
+    },
+    {
+      "path": "source/packages/document-parsers/bootstrap_ocr.py",
+      "original_path": "packages/document-parsers/bootstrap_ocr.py",
+      "sha256": "fea79dd4d3ee155d042aeb9b61c22b1f9eef2cc80f6f72f7cf5c46083518d2b9"
+    },
+    {
+      "path": "source/packages/document-parsers/dependencies.lock.json",
+      "original_path": "packages/document-parsers/dependencies.lock.json",
+      "sha256": "e3746b499acafc35cf45839ed8bb0c15666b7b3457eef6c466ffdfa6d04311ef"
+    },
+    {
+      "path": "source/packages/document-parsers/include/bc/document_parser.h",
+      "original_path": "packages/document-parsers/include/bc/document_parser.h",
+      "sha256": "ba79ad6a09878335770a5e9410997b8edd63194932a83710260cbe4447dad594"
+    },
+    {
+      "path": "source/packages/document-parsers/licenses/Boost-BSL-1.0.txt",
+      "original_path": "packages/document-parsers/licenses/Boost-BSL-1.0.txt",
+      "sha256": "c9bff75738922193e67fa726fa225535870d2aa1059f91452c411736284ad566"
+    },
+    {
+      "path": "source/packages/document-parsers/licenses/IfcOpenShell-GPL-3.txt",
+      "original_path": "packages/document-parsers/licenses/IfcOpenShell-GPL-3.txt",
+      "sha256": "1b3782ccad7b8614100cda30d3faf42fc39f2e97932908c543005053b654ca68"
+    },
+    {
+      "path": "source/packages/document-parsers/licenses/IfcOpenShell-LGPL-3.txt",
+      "original_path": "packages/document-parsers/licenses/IfcOpenShell-LGPL-3.txt",
+      "sha256": "e3a994d82e644b03a792a930f574002658412f62407f5fee083f2555c5f23118"
+    },
+    {
+      "path": "source/packages/document-parsers/licenses/Leptonica-BSD-2-Clause.txt",
+      "original_path": "packages/document-parsers/licenses/Leptonica-BSD-2-Clause.txt",
+      "sha256": "87829abb5bbb00b55a107365da89e9a33f86c4250169e5a1e5588505be7d5806"
+    },
+    {
+      "path": "source/packages/document-parsers/licenses/Tesseract-Apache-2.0.txt",
+      "original_path": "packages/document-parsers/licenses/Tesseract-Apache-2.0.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "source/packages/document-parsers/licenses/pdfium-distributor-MIT.txt",
+      "original_path": "packages/document-parsers/licenses/pdfium-distributor-MIT.txt",
+      "sha256": "ba26c1263131696b86c10496b5066b918a20b7161822a80c274d0080105f6c93"
+    },
+    {
+      "path": "source/packages/document-parsers/licenses/pdfium/abseil.txt",
+      "original_path": "packages/document-parsers/licenses/pdfium/abseil.txt",
+      "sha256": "c79a7fea0e3cac04cd43f20e7b648e5a0ff8fa5344e644b0ee09ca1162b62747"
+    },
+    {
+      "path": "source/packages/document-parsers/licenses/pdfium/agg23.txt",
+      "original_path": "packages/document-parsers/licenses/pdfium/agg23.txt",
+      "sha256": "c110d3ea2ad77467ce0dcff7d3337e6c8be8049a5103f4b9bd5fd911a77972e5"
+    },
+    {
+      "path": "source/packages/document-parsers/licenses/pdfium/dragonbox-Apache2-LLVM.txt",
+      "original_path": "packages/document-parsers/licenses/pdfium/dragonbox-Apache2-LLVM.txt",
+      "sha256": "9e45e856bedccee9f67254082ca11851d954de2fed7448c4bed19ad9aab99a91"
+    },
+    {
+      "path": "source/packages/document-parsers/licenses/pdfium/dragonbox-Boost.txt",
+      "original_path": "packages/document-parsers/licenses/pdfium/dragonbox-Boost.txt",
+      "sha256": "c9bff75738922193e67fa726fa225535870d2aa1059f91452c411736284ad566"
+    },
+    {
+      "path": "source/packages/document-parsers/licenses/pdfium/fast_float.txt",
+      "original_path": "packages/document-parsers/licenses/pdfium/fast_float.txt",
+      "sha256": "e562f3f974ced7e69dd1db77b820b36bcf8f30377f1aa105723fba449c53c4e6"
+    },
+    {
+      "path": "source/packages/document-parsers/licenses/pdfium/freetype.txt",
+      "original_path": "packages/document-parsers/licenses/pdfium/freetype.txt",
+      "sha256": "f4b133e25df1f86ad3ffea453aa0e613f0474f34778dbbb3e437e7b2724937d8"
+    },
+    {
+      "path": "source/packages/document-parsers/licenses/pdfium/harfbuzz.txt",
+      "original_path": "packages/document-parsers/licenses/pdfium/harfbuzz.txt",
+      "sha256": "ba8f810f2455c2f08e2d56bb49b72f37fcf68f1f4fade38977cfd7372050ad64"
+    },
+    {
+      "path": "source/packages/document-parsers/licenses/pdfium/highway.txt",
+      "original_path": "packages/document-parsers/licenses/pdfium/highway.txt",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "source/packages/document-parsers/licenses/pdfium/icu.txt",
+      "original_path": "packages/document-parsers/licenses/pdfium/icu.txt",
+      "sha256": "e55522d81edc687a341a4411e0776e54ca654e90147f354a90458aaced4116af"
+    },
+    {
+      "path": "source/packages/document-parsers/licenses/pdfium/lcms.txt",
+      "original_path": "packages/document-parsers/licenses/pdfium/lcms.txt",
+      "sha256": "7312b68c5b25e9bf2b828706fb4e29588f22705112f411fd42e1f7d84c3d139a"
+    },
+    {
+      "path": "source/packages/document-parsers/licenses/pdfium/libjpeg_turbo.ijg",
+      "original_path": "packages/document-parsers/licenses/pdfium/libjpeg_turbo.ijg",
+      "sha256": "75815e3bf6484201a3c3d17a1bbf10f2e8e3237f84df10a2357ea896db2a81d6"
+    },
+    {
+      "path": "source/packages/document-parsers/licenses/pdfium/libjpeg_turbo.md",
+      "original_path": "packages/document-parsers/licenses/pdfium/libjpeg_turbo.md",
+      "sha256": "96f5b328adbb78eeaaec6980d73fd558cb1e4d62560ed615646bc3cf5e532430"
+    },
+    {
+      "path": "source/packages/document-parsers/licenses/pdfium/libopenjpeg.txt",
+      "original_path": "packages/document-parsers/licenses/pdfium/libopenjpeg.txt",
+      "sha256": "c5ab0890a737c2dfa7ba675036554f6d17741d98629b0c2a145354d00617e6b2"
+    },
+    {
+      "path": "source/packages/document-parsers/licenses/pdfium/libpng.txt",
+      "original_path": "packages/document-parsers/licenses/pdfium/libpng.txt",
+      "sha256": "bdb0a645ea18c60507d0368379b1ac5474b92255fcc2d115e07486a7672ba526"
+    },
+    {
+      "path": "source/packages/document-parsers/licenses/pdfium/llvm-libc.txt",
+      "original_path": "packages/document-parsers/licenses/pdfium/llvm-libc.txt",
+      "sha256": "ebcd9bbf783a73d05c53ba4d586b8d5813dcdf3bbec50265860ccc885e606f47"
+    },
+    {
+      "path": "source/packages/document-parsers/licenses/pdfium/pdfium.txt",
+      "original_path": "packages/document-parsers/licenses/pdfium/pdfium.txt",
+      "sha256": "961eacd9633fff6d051db7208b755e9210e30efac7adec3e6a6d52798f0ccf0e"
+    },
+    {
+      "path": "source/packages/document-parsers/licenses/pdfium/simdutf.txt",
+      "original_path": "packages/document-parsers/licenses/pdfium/simdutf.txt",
+      "sha256": "fc8dbc04e03ad4efc08a647ffe7f995b811a95bc04c0e85a56d5277c6593fa5f"
+    },
+    {
+      "path": "source/packages/document-parsers/licenses/pdfium/zlib.txt",
+      "original_path": "packages/document-parsers/licenses/pdfium/zlib.txt",
+      "sha256": "33fd641c9f3b0e0be64bc78fea9e94807674cdd70c48477599226cb8956565fe"
+    },
+    {
+      "path": "source/packages/document-parsers/licenses/tessdata-fast-Apache-2.0.txt",
+      "original_path": "packages/document-parsers/licenses/tessdata-fast-Apache-2.0.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "source/packages/document-parsers/native/ifc.cpp",
+      "original_path": "packages/document-parsers/native/ifc.cpp",
+      "sha256": "b7c5b831b45050857be2d1c0c310667c275390af73f2544d4589d0723df4ac70"
+    },
+    {
+      "path": "source/packages/document-parsers/native/native.c",
+      "original_path": "packages/document-parsers/native/native.c",
+      "sha256": "bbacad846c87901299c7895379da22a824b148f9e867d9bdb0b47496963c7a96"
+    },
+    {
+      "path": "source/packages/document-parsers/native/native.h",
+      "original_path": "packages/document-parsers/native/native.h",
+      "sha256": "e3df26a10ce8f54a217551a7e7f85b894abab5627d29329808bcd39b3c73e99d"
+    },
+    {
+      "path": "source/packages/document-parsers/native/ocr.c",
+      "original_path": "packages/document-parsers/native/ocr.c",
+      "sha256": "e53d1440e3ed9328a8db0dd481723e58b89d794110f70452086a58fe7d250dd4"
+    },
+    {
+      "path": "source/packages/document-parsers/native/ocr.h",
+      "original_path": "packages/document-parsers/native/ocr.h",
+      "sha256": "14dbc4f422c721aecdffef4063975017ee937d88d1ab4f57921ae909082e10eb"
+    },
+    {
+      "path": "source/packages/document-parsers/native/ocr_profile.h",
+      "original_path": "packages/document-parsers/native/ocr_profile.h",
+      "sha256": "cfa32f0f3934bfa9b196d082a2d7148535d39a95ff665fd1fa2200acbd0c42c7"
+    },
+    {
+      "path": "source/packages/document-parsers/native/pdf.c",
+      "original_path": "packages/document-parsers/native/pdf.c",
+      "sha256": "c920f671cec4409e102f515e44f30d28fab0cc3e1463093c312a003975e218cb"
+    },
+    {
+      "path": "source/packages/document-parsers/native/step.c",
+      "original_path": "packages/document-parsers/native/step.c",
+      "sha256": "d2299f3ab1057f32ec8d00a5f758031034963dd69ce017a0aaca09d82fa6f07c"
+    },
+    {
+      "path": "source/packages/document-parsers/native/step.h",
+      "original_path": "packages/document-parsers/native/step.h",
+      "sha256": "6ac392a5738a732595265ed5c8bbdb4714d9bf800634ee513d7672a18035451d"
+    },
+    {
+      "path": "source/packages/document-parsers/native/zip.c",
+      "original_path": "packages/document-parsers/native/zip.c",
+      "sha256": "206a01ab387010b97618021edb8debe72bf3961ae5bdb6010bfe2d8b2ace2f68"
+    },
+    {
+      "path": "source/packages/document-parsers/native/zip.h",
+      "original_path": "packages/document-parsers/native/zip.h",
+      "sha256": "4e8f4fcb7c6b64ea302602af9d0f423ba4d711010ca70c3e686c44f6c7e4f254"
+    },
+    {
+      "path": "source/packages/document-parsers/ocr-dependencies.lock.json",
+      "original_path": "packages/document-parsers/ocr-dependencies.lock.json",
+      "sha256": "65ff256a0c07d17edb2e7d74a0e0f8e04e5ba6118bff38bf5aabcd3408821272"
+    },
+    {
+      "path": "source/packages/document-parsers/src/common.c",
+      "original_path": "packages/document-parsers/src/common.c",
+      "sha256": "855f3c61cc567c3c78609f48bd91e4f23155f102be5763d9efabc940c8b1a1b9"
+    },
+    {
+      "path": "source/packages/document-parsers/src/exchange.c",
+      "original_path": "packages/document-parsers/src/exchange.c",
+      "sha256": "9a2ed6a5564abe936ceea97e79f661271ba46b5c35c70e0139ebcdb3be1b88da"
+    },
+    {
+      "path": "source/packages/document-parsers/src/internal.h",
+      "original_path": "packages/document-parsers/src/internal.h",
+      "sha256": "5849d71fa9ec55602c71f0e8ecb0db0f2534e5b132c43bf0abd0dcc67a4a5c22"
+    },
+    {
+      "path": "source/packages/document-parsers/src/server.c",
+      "original_path": "packages/document-parsers/src/server.c",
+      "sha256": "647b937e501b5f2123c96e9f47777817d95b21593ae80a537d5e2c5e4cffc741"
+    },
+    {
+      "path": "source/packages/document-parsers/src/validation.c",
+      "original_path": "packages/document-parsers/src/validation.c",
+      "sha256": "1f57a4a14a0e8ac21e1f4cf063688646570381ffadf0c54a342c84bbd1e309fb"
+    },
+    {
+      "path": "source/packages/domain/include/bc/error.h",
+      "original_path": "packages/domain/include/bc/error.h",
+      "sha256": "54a4c179d099b2333562990599e91bba4eb01ac19c267948d205f0ccd029d2d1"
+    },
+    {
+      "path": "source/packages/domain/include/bc/memory.h",
+      "original_path": "packages/domain/include/bc/memory.h",
+      "sha256": "f882c2a6291ec84901184565bd9b4cd894b1b1d20b3758e3bfb4ca123d0e3f89"
+    },
+    {
+      "path": "source/packages/domain/include/bc/physical_id.h",
+      "original_path": "packages/domain/include/bc/physical_id.h",
+      "sha256": "67216e398343188f9499c96dcec24ae7e76861600b031d1d72290bc988eba896"
+    },
+    {
+      "path": "source/packages/domain/src/error.c",
+      "original_path": "packages/domain/src/error.c",
+      "sha256": "78078b5a66b1dceb1724c5794242f61b6289d30cba25198d059ffc6866b35a3c"
+    },
+    {
+      "path": "source/packages/domain/src/memory.c",
+      "original_path": "packages/domain/src/memory.c",
+      "sha256": "db719c6a7ecf33e6597387f82563e36ba1ed89ca414aa30eba8652edd98cc63b"
+    },
+    {
+      "path": "source/packages/domain/src/physical_id.c",
+      "original_path": "packages/domain/src/physical_id.c",
+      "sha256": "dcb1575157794c0ae3356d2607d6d45f12305388fd16e07710f983c63a22c2c3"
+    },
+    {
+      "path": "source/packages/epd-source-sets/include/bc/epd_source_set_store.h",
+      "original_path": "packages/epd-source-sets/include/bc/epd_source_set_store.h",
+      "sha256": "ea8cb30ba37718287d6c267877584120956e4ebb74c20f381ef946dc1fa3a47e"
+    },
+    {
+      "path": "source/packages/epd-source-sets/include/bc/epd_source_sets.h",
+      "original_path": "packages/epd-source-sets/include/bc/epd_source_sets.h",
+      "sha256": "66a8b3a9c4bbe461a07c6996096bc58b85b6804a6d646b828963a557aff35478"
+    },
+    {
+      "path": "source/packages/epd-source-sets/src/source_sets.c",
+      "original_path": "packages/epd-source-sets/src/source_sets.c",
+      "sha256": "ca3410bb35f3a08840d1fb4ae9ed9d948268fe1d5a487f46833ce77c1b318104"
+    },
+    {
+      "path": "source/packages/epd-source-sets/src/store.c",
+      "original_path": "packages/epd-source-sets/src/store.c",
+      "sha256": "b37d3eb46aa721eba05bc14a51e4c4eafafca70636db8d9933a161be76147e43"
+    },
+    {
+      "path": "source/packages/history/migrations/0008-history.sql",
+      "original_path": "packages/history/migrations/0008-history.sql",
+      "sha256": "18600768a97bc9a46348d8a8542c6c7c428d702ab4e58b1f608cdec1899f9d85"
+    },
+    {
+      "path": "source/packages/identity/bootstrap.py",
+      "original_path": "packages/identity/bootstrap.py",
+      "sha256": "23737a0cb33da8d4fae28c4b1f52ea339250112980fdfc91d645f9fb4e2ce3ff"
+    },
+    {
+      "path": "source/packages/identity/dependencies.lock.json",
+      "original_path": "packages/identity/dependencies.lock.json",
+      "sha256": "a7e04cc1bdbaf0c57c2664342b0bb8ca9d0a62126de052706ee4c78b756889a5"
+    },
+    {
+      "path": "source/packages/identity/include/bc/identity.h",
+      "original_path": "packages/identity/include/bc/identity.h",
+      "sha256": "dc4cceeac6589abae7fa342c619bd932fda110f9bf92d34147106ac071354218"
+    },
+    {
+      "path": "source/packages/identity/src/identity.c",
+      "original_path": "packages/identity/src/identity.c",
+      "sha256": "aeb37989dabe3994e563a6e9d4e6c052b57dd9be0d4fd6a78b79e7513c06d12a"
+    },
+    {
+      "path": "source/packages/identity/src/internal.h",
+      "original_path": "packages/identity/src/internal.h",
+      "sha256": "661dac15ce0e2b5c820404b00eb75fe7fc160ae6ba730ccf706cfd8bf426bd81"
+    },
+    {
+      "path": "source/packages/identity/src/jwks_cache.c",
+      "original_path": "packages/identity/src/jwks_cache.c",
+      "sha256": "8c37b950521ddf060982ee67a6d7654a6c89442746ea3ebd723686d49fa0b63d"
+    },
+    {
+      "path": "source/packages/imports/bootstrap.py",
+      "original_path": "packages/imports/bootstrap.py",
+      "sha256": "82022e1cfcbacf9489d9b8f7f12ef73cb7041f9c0802bda775893fe0e4290c79"
+    },
+    {
+      "path": "source/packages/imports/dependencies.lock.json",
+      "original_path": "packages/imports/dependencies.lock.json",
+      "sha256": "e15350f12ff9bd7a0f2a7b00e565c6df4babcc0f5a75c7f14172fa482e19dac4"
+    },
+    {
+      "path": "source/packages/imports/include/bc/multipart.h",
+      "original_path": "packages/imports/include/bc/multipart.h",
+      "sha256": "224a5ef635b9fdcd619567198b9cbc6b7255ad778dd7180fbd29cb2d03862dfb"
+    },
+    {
+      "path": "source/packages/imports/include/bc/quantity_import.h",
+      "original_path": "packages/imports/include/bc/quantity_import.h",
+      "sha256": "0a2a660f136e488b0848eeccf0ea141c188ab5d0ec0ca790c9707e09ab66c5ad"
+    },
+    {
+      "path": "source/packages/imports/include/bc/quantity_rebase.h",
+      "original_path": "packages/imports/include/bc/quantity_rebase.h",
+      "sha256": "778591f1875ffe4c8f4a7b4f01087666ada8d26c8ee7a69d70298447f86b9023"
+    },
+    {
+      "path": "source/packages/imports/migrations/0012-rebases.sql",
+      "original_path": "packages/imports/migrations/0012-rebases.sql",
+      "sha256": "001cc837209a10b57d21f7df85d9c28652d1ecb3e5fe6900021b25cd2b883aa9"
+    },
+    {
+      "path": "source/packages/imports/src/multipart.c",
+      "original_path": "packages/imports/src/multipart.c",
+      "sha256": "929ab5153f8d695d0b4374c9fa6112f995de551b631f8fe388407aa1c66c5619"
+    },
+    {
+      "path": "source/packages/imports/src/quantity_import.c",
+      "original_path": "packages/imports/src/quantity_import.c",
+      "sha256": "a6c29769f3156204bca3f4d10a0cfa3716a086aade8c35ed22cdbe1c85370266"
+    },
+    {
+      "path": "source/packages/imports/src/rebase.c",
+      "original_path": "packages/imports/src/rebase.c",
+      "sha256": "cbb5141641ff065a1f31df2f1e609661aa0e9650215c3b001b6ba0eb9a142ce1"
+    },
+    {
+      "path": "source/packages/jobs/include/bc/jobs.h",
+      "original_path": "packages/jobs/include/bc/jobs.h",
+      "sha256": "4fdc3861b4ddf8cf4a9511b0e32ebfc3eb27d4a68b531afe1f3d8019622af6a3"
+    },
+    {
+      "path": "source/packages/jobs/include/bc/support_context.h",
+      "original_path": "packages/jobs/include/bc/support_context.h",
+      "sha256": "c0283ece5e344313a3353b51950a3b152d527966ce4be8b33a10329accfe1154"
+    },
+    {
+      "path": "source/packages/jobs/migrations/0002-jobs.sql",
+      "original_path": "packages/jobs/migrations/0002-jobs.sql",
+      "sha256": "45c9c8b00f1ddafb5a53172fa053d799bc9dd5dd560c2762bbfaa9962b5b6876"
+    },
+    {
+      "path": "source/packages/jobs/src/common.c",
+      "original_path": "packages/jobs/src/common.c",
+      "sha256": "a2a68b7df301159b8dfa1afac63ea4435c2e1adbbaca5153234e8bf625acd006"
+    },
+    {
+      "path": "source/packages/jobs/src/internal.h",
+      "original_path": "packages/jobs/src/internal.h",
+      "sha256": "355e0c6b5c3cc330a3b6b04d34e21ed06ef7e8679f5a0231832b6df47a67732e"
+    },
+    {
+      "path": "source/packages/jobs/src/inventory.c",
+      "original_path": "packages/jobs/src/inventory.c",
+      "sha256": "0318d204467b1de1977b218afce7565e6d0e7d7dc12a1e65a50452b8cddd3cc9"
+    },
+    {
+      "path": "source/packages/jobs/src/jobs.c",
+      "original_path": "packages/jobs/src/jobs.c",
+      "sha256": "d85b0e4cab5705aceab301a3a9ec8328dde1ec6afc5885159cfd84dcda80a91d"
+    },
+    {
+      "path": "source/packages/jobs/src/quantity_bundle.c",
+      "original_path": "packages/jobs/src/quantity_bundle.c",
+      "sha256": "985fadfe10638f6cc25d3790abf44a022c91af31ff4162d70126b1ba6343c23e"
+    },
+    {
+      "path": "source/packages/jobs/src/quantity_commit.c",
+      "original_path": "packages/jobs/src/quantity_commit.c",
+      "sha256": "4cd5d43b72249e0462c81b193f9f4bd6d11e66c85a3ab46fdbfd51bbbb77464b"
+    },
+    {
+      "path": "source/packages/jobs/src/quantity_dependencies.c",
+      "original_path": "packages/jobs/src/quantity_dependencies.c",
+      "sha256": "5fe15d1497bcf75ff198dfeee8abd0a7a43abe6f6edaa028c611628cb35fc16d"
+    },
+    {
+      "path": "source/packages/jobs/src/quantity_internal.h",
+      "original_path": "packages/jobs/src/quantity_internal.h",
+      "sha256": "8b94585ff4d300e833ee4393befcfeb6d627bef8d33ed364dfc27ff6e5519546"
+    },
+    {
+      "path": "source/packages/jobs/src/quantity_jobs.c",
+      "original_path": "packages/jobs/src/quantity_jobs.c",
+      "sha256": "468fe926af25804380e2ba52040a5e2e4e846f9cf934ff2cf955475489fd97a9"
+    },
+    {
+      "path": "source/packages/jobs/src/quantity_publish.c",
+      "original_path": "packages/jobs/src/quantity_publish.c",
+      "sha256": "d0d587853a12d8695d7073efd021cbe2a7e55d7c3d151f727977791a0939ac0c"
+    },
+    {
+      "path": "source/packages/jobs/src/support_context.c",
+      "original_path": "packages/jobs/src/support_context.c",
+      "sha256": "302d25efdea7caf2b658785757944bbfbdbb532ca60408c48784d320d0f2aecd"
+    },
+    {
+      "path": "source/packages/jobs/src/worker.c",
+      "original_path": "packages/jobs/src/worker.c",
+      "sha256": "869fde28145179144f44cc13a3d80d8d00107526e4c5fdc23dc8659c6a647697"
+    },
+    {
+      "path": "source/packages/library/include/bc/library.h",
+      "original_path": "packages/library/include/bc/library.h",
+      "sha256": "cf8b49b8ecf726a52c23d509b15996667515d4055fb8adbd01c2018be66b474e"
+    },
+    {
+      "path": "source/packages/library/src/library.c",
+      "original_path": "packages/library/src/library.c",
+      "sha256": "53b792a3696f5dc54c35b86050180b78f683a02ec7c315a812bb8557f103e298"
+    },
+    {
+      "path": "source/packages/maintenance/include/bc/maintenance.h",
+      "original_path": "packages/maintenance/include/bc/maintenance.h",
+      "sha256": "2861cd8b9d1bf15151986200fb080033571f54518e15dbd93fee19d1914f1720"
+    },
+    {
+      "path": "source/packages/maintenance/src/database.c",
+      "original_path": "packages/maintenance/src/database.c",
+      "sha256": "e3cda3832b8e49da4a4a4dc5460dbd40a23091e5003f3247ed3d7abe94cbc340"
+    },
+    {
+      "path": "source/packages/maintenance/src/fs.c",
+      "original_path": "packages/maintenance/src/fs.c",
+      "sha256": "c26cfa4c00ac9abc00413b99b94956ac8dc80c3de899f3bb47d33fd6da922931"
+    },
+    {
+      "path": "source/packages/maintenance/src/internal.h",
+      "original_path": "packages/maintenance/src/internal.h",
+      "sha256": "b22f4ae4fdba926f6a63b811aa863dc2aa7d8d7886d023e35f424d98ea16e7b1"
+    },
+    {
+      "path": "source/packages/maintenance/src/maintenance.c",
+      "original_path": "packages/maintenance/src/maintenance.c",
+      "sha256": "1b1340fec7c7a4a6382bbc97ae870e6778d3a04a70d862fc9ee21b55712c6856"
+    },
+    {
+      "path": "source/packages/maintenance/src/process.c",
+      "original_path": "packages/maintenance/src/process.c",
+      "sha256": "02ab6f273ab6b8af5f3254add674a253f7d79ec27139f87ca026914e6040c80f"
+    },
+    {
+      "path": "source/packages/maintenance/src/replay.c",
+      "original_path": "packages/maintenance/src/replay.c",
+      "sha256": "29a5653cafa3c2a9ca80ce5ab23af344afdc04d09d6eff4a9f3c7938105a29b1"
+    },
+    {
+      "path": "source/packages/mapping/include/bc/mapping.h",
+      "original_path": "packages/mapping/include/bc/mapping.h",
+      "sha256": "a9846d392a4313f9b0ec30c2c99a049cbbb7dd1ab4922fa551029a7fcca319e8"
+    },
+    {
+      "path": "source/packages/mapping/src/common.c",
+      "original_path": "packages/mapping/src/common.c",
+      "sha256": "0adc96a2b5466880bfbbecd8c4c49e940033eb5e8847344faa13a528155e171b"
+    },
+    {
+      "path": "source/packages/mapping/src/evaluation.c",
+      "original_path": "packages/mapping/src/evaluation.c",
+      "sha256": "bae02e174a887d7d20e9c30786608cb50605aaacdb1763f876348540d4bca35a"
+    },
+    {
+      "path": "source/packages/mapping/src/identity.c",
+      "original_path": "packages/mapping/src/identity.c",
+      "sha256": "9629cf1089c667b2ce9a0622b951bb6a63412300351a28d967bb1a2c0d465aed"
+    },
+    {
+      "path": "source/packages/mapping/src/internal.h",
+      "original_path": "packages/mapping/src/internal.h",
+      "sha256": "5cb67897e69dde4ef9da17cfc68561a0b1eaf8e94dcd7fa99f514c7e8dc6e7a1"
+    },
+    {
+      "path": "source/packages/mapping/src/mapping.c",
+      "original_path": "packages/mapping/src/mapping.c",
+      "sha256": "f8cada9f4fe26fb34374ed19acd85ba8c9ae3be77b82cb9791b973ab63a44507"
+    },
+    {
+      "path": "source/packages/mapping/tools/build_mapping_fixture.py",
+      "original_path": "packages/mapping/tools/build_mapping_fixture.py",
+      "sha256": "582a93d550f098fcfd855d05d00e3267de2cb87464f04db39233f731bddc28dc"
+    },
+    {
+      "path": "source/packages/mapping/tools/check_mapping.py",
+      "original_path": "packages/mapping/tools/check_mapping.py",
+      "sha256": "63b138b0a9a3ab75e437fb3b5fc9e0b84ae9639843954db45f9c6664bd964ede"
+    },
+    {
+      "path": "source/packages/mapping/tools/check_mapping_pg.py",
+      "original_path": "packages/mapping/tools/check_mapping_pg.py",
+      "sha256": "bd309d0b9e85c6e42be5209383515b6edab733e24a3bd0d80b2782293afdbd75"
+    },
+    {
+      "path": "source/packages/operational-models/build_contract.py",
+      "original_path": "packages/operational-models/build_contract.py",
+      "sha256": "3cb933b09f4d676590a98af2cf4db387c4a599f9c70977de3cfc5104bf9e818f"
+    },
+    {
+      "path": "source/packages/operational-models/build_numeric_contract.py",
+      "original_path": "packages/operational-models/build_numeric_contract.py",
+      "sha256": "6cfb1f0e03c8f890609bcb9aeadeb6066f4d9ac5d889d8146548958b1161682b"
+    },
+    {
+      "path": "source/packages/operational-models/include/bc/operational_models.h",
+      "original_path": "packages/operational-models/include/bc/operational_models.h",
+      "sha256": "594ba670666999a6888913e401a88ffa5437e164be1be04224e2e59f90332a72"
+    },
+    {
+      "path": "source/packages/operational-models/include/bc/operational_source_schema.h",
+      "original_path": "packages/operational-models/include/bc/operational_source_schema.h",
+      "sha256": "c5538301a32b71b7b3810d525c9829b7cbd94cdbe0c10b54cad642236d4bafd2"
+    },
+    {
+      "path": "source/packages/operational-models/include/bc/pv_numeric.h",
+      "original_path": "packages/operational-models/include/bc/pv_numeric.h",
+      "sha256": "5662c7680e5bafa530f21941c3934239f8d6267f868277277799a026e2f41481"
+    },
+    {
+      "path": "source/packages/operational-models/include/bc/pv_numeric_schema.h",
+      "original_path": "packages/operational-models/include/bc/pv_numeric_schema.h",
+      "sha256": "414472f56a45a4a25ef5b696707dd981ac524b9bfa12b8a9133ce0042776a928"
+    },
+    {
+      "path": "source/packages/operational-models/src/pv_numeric.c",
+      "original_path": "packages/operational-models/src/pv_numeric.c",
+      "sha256": "876689d2165466d47bd8151f5fb716f71eb8a3e59c0b14f57bc91fedddc31ab8"
+    },
+    {
+      "path": "source/packages/operational-models/src/pv_source.c",
+      "original_path": "packages/operational-models/src/pv_source.c",
+      "sha256": "9671d41c77937829eda25b5cbf9a7a136f74c9fc411acf610bad688dc66041c3"
+    },
+    {
+      "path": "source/packages/pdf-renderer/include/bc/pdf_renderer.h",
+      "original_path": "packages/pdf-renderer/include/bc/pdf_renderer.h",
+      "sha256": "f7ee471bc4c91f96e73db035bc5c2eed9140fdc40db5b52ff352c9997a103391"
+    },
+    {
+      "path": "source/packages/pdf-renderer/src/child.c",
+      "original_path": "packages/pdf-renderer/src/child.c",
+      "sha256": "539053205006139595c8dc95957f44e808ee912e5e476592e624f47eb758a47f"
+    },
+    {
+      "path": "source/packages/pdf-renderer/src/spool.c",
+      "original_path": "packages/pdf-renderer/src/spool.c",
+      "sha256": "1de54df6ed0357bfe76cbd5c39bf9e8f8d34e7665959982c91a19057ed12a9ab"
+    },
+    {
+      "path": "source/packages/persistence/include/bc/artifact.h",
+      "original_path": "packages/persistence/include/bc/artifact.h",
+      "sha256": "fb3de7d72ec2bcf315fff913272bd7126052b7405d9403df787be1336634d959"
+    },
+    {
+      "path": "source/packages/persistence/include/bc/persistence.h",
+      "original_path": "packages/persistence/include/bc/persistence.h",
+      "sha256": "c1ff9f7bb245831321463e97fb43ce45eb501e91f14bc505d73fa7048e103413"
+    },
+    {
+      "path": "source/packages/persistence/migrations/0001.sql",
+      "original_path": "packages/persistence/migrations/0001.sql",
+      "sha256": "0a1349976a57f6298c986e970fec7e4bb531f465c63063b69960ad30b4fac926"
+    },
+    {
+      "path": "source/packages/persistence/migrations/0004-ui-views.sql",
+      "original_path": "packages/persistence/migrations/0004-ui-views.sql",
+      "sha256": "1e808c103d2642008be4f35d69136b62ab687195ae6e8a5e1b22473a5ddb71ba"
+    },
+    {
+      "path": "source/packages/persistence/migrations/0005-assessment-workflow.sql",
+      "original_path": "packages/persistence/migrations/0005-assessment-workflow.sql",
+      "sha256": "379a3bdb1330188df503669fe785287f7dbfdac54b729d5628af4173083ecb06"
+    },
+    {
+      "path": "source/packages/persistence/migrations/0006-reports.sql",
+      "original_path": "packages/persistence/migrations/0006-reports.sql",
+      "sha256": "e213aba4c8f2a000cdbe5f2b40ebd1bc7f211f74147b0d84cd7c2aa102911897"
+    },
+    {
+      "path": "source/packages/persistence/src/artifact.c",
+      "original_path": "packages/persistence/src/artifact.c",
+      "sha256": "01cd36761155e3e41e9d86db65c0e4b36cdfec1a4aafaba8fb87b25703023bc2"
+    },
+    {
+      "path": "source/packages/persistence/src/persistence.c",
+      "original_path": "packages/persistence/src/persistence.c",
+      "sha256": "5c9a248e5dbc1563ea635fc39f3414b209a85310697c1ee9c5a643bbebca92ed"
+    },
+    {
+      "path": "source/packages/reports/include/bc/reports.h",
+      "original_path": "packages/reports/include/bc/reports.h",
+      "sha256": "ecb09269f500d00d00523f4f5873b3a8af34964cd179f5c3644d22d3b35a8b52"
+    },
+    {
+      "path": "source/packages/reports/src/average_v2.c",
+      "original_path": "packages/reports/src/average_v2.c",
+      "sha256": "7b79c090c57c00a95a8015148749b905ea4d250684ae853df788963a4ae3b161"
+    },
+    {
+      "path": "source/packages/reports/src/html.c",
+      "original_path": "packages/reports/src/html.c",
+      "sha256": "b4995d8751b3259bc0e92605e6755afd6257a6471dd25864c2cd9111c9948df7"
+    },
+    {
+      "path": "source/packages/reports/src/internal.h",
+      "original_path": "packages/reports/src/internal.h",
+      "sha256": "a161f38949bcf8c11a05ebf3e6725ee23300d18c099149429979bee5657cecce"
+    },
+    {
+      "path": "source/packages/reports/src/ledger.c",
+      "original_path": "packages/reports/src/ledger.c",
+      "sha256": "b85aa0f71f60fd5bc4540527c7c8f83e0741db83a6b9d2ec5a2882ae05e2acbc"
+    },
+    {
+      "path": "source/packages/reports/src/pv_numeric.c",
+      "original_path": "packages/reports/src/pv_numeric.c",
+      "sha256": "88e3b96216eb5a710f335265a25e006e8f4e3084fd4c4ca39916f7ed9e9d112d"
+    },
+    {
+      "path": "source/packages/reports/src/report.c",
+      "original_path": "packages/reports/src/report.c",
+      "sha256": "0e0b9c588e2c075c9328044e14bf5d482b3565dbca67b1e005469f3e112e2844"
+    },
+    {
+      "path": "source/packages/reports/src/rights.c",
+      "original_path": "packages/reports/src/rights.c",
+      "sha256": "3af8101ddbf024e8ddac8a73cb628cc2e3a32f59638ecc1b506e06d229e68d86"
+    },
+    {
+      "path": "source/packages/reports/src/serializers.c",
+      "original_path": "packages/reports/src/serializers.c",
+      "sha256": "2ab1bf56305e945ac3d0b377151a98f0dc5c20cc61f29ed27db7338f4381bb91"
+    },
+    {
+      "path": "source/packages/reports/src/validation.c",
+      "original_path": "packages/reports/src/validation.c",
+      "sha256": "912d21cd4159241b07e8f52a221b6b750306de4e0372e208eddef7f4b9612e28"
+    },
+    {
+      "path": "source/packages/scenarios/COMMANDS.md",
+      "original_path": "packages/scenarios/COMMANDS.md",
+      "sha256": "230e32f5d01784ee5f70adb828ad9341fb38480f947f9e4023b7ebc6f2aefffd"
+    },
+    {
+      "path": "source/packages/scenarios/include/bc/recommendation.h",
+      "original_path": "packages/scenarios/include/bc/recommendation.h",
+      "sha256": "d561b8325c4a980693809022b61fb5159fa1448ee4e5efdf414981c13552e058"
+    },
+    {
+      "path": "source/packages/scenarios/include/bc/scenario_commands.h",
+      "original_path": "packages/scenarios/include/bc/scenario_commands.h",
+      "sha256": "9e936b1f1a34907e665268cd24652f169e8e8778ea438b63a96ad505d4c0b9b7"
+    },
+    {
+      "path": "source/packages/scenarios/include/bc/scenario_initial_anchor.h",
+      "original_path": "packages/scenarios/include/bc/scenario_initial_anchor.h",
+      "sha256": "f61b91d53c602248bd9467be6887ad23591869862132e6bd417a4763aba9a149"
+    },
+    {
+      "path": "source/packages/scenarios/include/bc/scenario_source_plan_v2.h",
+      "original_path": "packages/scenarios/include/bc/scenario_source_plan_v2.h",
+      "sha256": "4ad708673fdc84c9191839eae6b0c47e2e04c2922d929270dcc312abd95d7549"
+    },
+    {
+      "path": "source/packages/scenarios/include/bc/scenarios.h",
+      "original_path": "packages/scenarios/include/bc/scenarios.h",
+      "sha256": "da37023d4813bf572918086b68ff326fc9c0c9682bfe630de1b1c1afed5d2e3e"
+    },
+    {
+      "path": "source/packages/scenarios/src/base_physical.c",
+      "original_path": "packages/scenarios/src/base_physical.c",
+      "sha256": "9864a213f95b9d864aa59b3631c22e9026f7aaa237e4c47ce01a6c2b3cf6df7b"
+    },
+    {
+      "path": "source/packages/scenarios/src/base_physical.h",
+      "original_path": "packages/scenarios/src/base_physical.h",
+      "sha256": "39d05dc2c1ad3360bdba69fc6eca6c9f93efd326ea6ad955740bd7c477a31ebb"
+    },
+    {
+      "path": "source/packages/scenarios/src/command.c",
+      "original_path": "packages/scenarios/src/command.c",
+      "sha256": "e817505591ce5a4883822bd82928bd395735bb5b0a0b8fb82f762ba5d7813c3b"
+    },
+    {
+      "path": "source/packages/scenarios/src/command_index.h",
+      "original_path": "packages/scenarios/src/command_index.h",
+      "sha256": "f39190daf63657f50f3d4437bace559ba72a22a7c22adf56adc92bc1a224c87f"
+    },
+    {
+      "path": "source/packages/scenarios/src/events.c",
+      "original_path": "packages/scenarios/src/events.c",
+      "sha256": "2c637a8fcda762334ae63c150135ed20ac0ee6d976420980702213bb8533984e"
+    },
+    {
+      "path": "source/packages/scenarios/src/graph.h",
+      "original_path": "packages/scenarios/src/graph.h",
+      "sha256": "736624ac35daf959558a230aa87b0cc10fd9d57d64b7b0fc6b64e14b286ea159"
+    },
+    {
+      "path": "source/packages/scenarios/src/internal.h",
+      "original_path": "packages/scenarios/src/internal.h",
+      "sha256": "b46ed9154f23d04ab89319b7ce66d300a784350e3062a5c7a65cede300a6432b"
+    },
+    {
+      "path": "source/packages/scenarios/src/recommendation.c",
+      "original_path": "packages/scenarios/src/recommendation.c",
+      "sha256": "58876cb3b813958457f352be8cd07366d57efedea5d2c256a046dbe87001b7f5"
+    },
+    {
+      "path": "source/packages/scenarios/src/review.c",
+      "original_path": "packages/scenarios/src/review.c",
+      "sha256": "dd33b8c042150d205a32c98601c967e611d5bbd5f9e17d6ef57107d91ae3bc85"
+    },
+    {
+      "path": "source/packages/scenarios/src/scenarios.c",
+      "original_path": "packages/scenarios/src/scenarios.c",
+      "sha256": "e713f721e3b3dd177061433917169a06c8b6de788107579c8a578b44f2ef23e0"
+    },
+    {
+      "path": "source/packages/scenarios/src/source_index.h",
+      "original_path": "packages/scenarios/src/source_index.h",
+      "sha256": "2b716923f9cea6b5cc202f0b0edffd8ea74589526f559c1e287bc4206efb6e8d"
+    },
+    {
+      "path": "source/packages/scenarios/src/whole_life.c",
+      "original_path": "packages/scenarios/src/whole_life.c",
+      "sha256": "56901b7bbce6dc035a762f842bf55ef1414a8cd395d4f34f645fbba7e1d973b9"
+    },
+    {
+      "path": "source/packages/source-retrieval/include/bc/source_retrieval.h",
+      "original_path": "packages/source-retrieval/include/bc/source_retrieval.h",
+      "sha256": "10a85bde10e4f9d489b69d02e239496504be5ff95f76dcf547817d20463a3469"
+    },
+    {
+      "path": "source/packages/source-retrieval/src/address.c",
+      "original_path": "packages/source-retrieval/src/address.c",
+      "sha256": "0f002df7e1cd483d15d189f4059b7fda659005fa4015c56bfd474c02a64ce05f"
+    },
+    {
+      "path": "source/packages/source-retrieval/src/client.c",
+      "original_path": "packages/source-retrieval/src/client.c",
+      "sha256": "dc6d13383c26f6a2b83b530b3b909bc1cf8ca60b0e416afb93ae6f43775770c8"
+    },
+    {
+      "path": "source/packages/source-retrieval/src/common.c",
+      "original_path": "packages/source-retrieval/src/common.c",
+      "sha256": "b1166155c8b3d0a5967ace81efc34f7c5e384991fe6196e23ac6bc1dbaa33c35"
+    },
+    {
+      "path": "source/packages/source-retrieval/src/fetch.c",
+      "original_path": "packages/source-retrieval/src/fetch.c",
+      "sha256": "c9a8469be69efe13908bce76b885a930175b373f056ee6389843607e6062ea45"
+    },
+    {
+      "path": "source/packages/source-retrieval/src/internal.h",
+      "original_path": "packages/source-retrieval/src/internal.h",
+      "sha256": "70414e588ef0abbc46e4b25866e7f39fc197f23c6a60db5b86914619a0641207"
+    },
+    {
+      "path": "source/packages/source-retrieval/src/server.c",
+      "original_path": "packages/source-retrieval/src/server.c",
+      "sha256": "d2d29ced620a882f37c451ca84374453543456e02990fdc7a035691caf4e9163"
+    },
+    {
+      "path": "source/packages/whole-life-jobs/include/bc/whole_life_comparison.h",
+      "original_path": "packages/whole-life-jobs/include/bc/whole_life_comparison.h",
+      "sha256": "75eef47f86a23073e32130e9bbf37a0020135a88081ede6ff9622e70d7a75b77"
+    },
+    {
+      "path": "source/packages/whole-life-jobs/include/bc/whole_life_import.h",
+      "original_path": "packages/whole-life-jobs/include/bc/whole_life_import.h",
+      "sha256": "73479c7b883e62c9e1ba4d0c27d437ebbe5d3630e7af106d4350c230a41f8d4d"
+    },
+    {
+      "path": "source/packages/whole-life-jobs/include/bc/whole_life_jobs.h",
+      "original_path": "packages/whole-life-jobs/include/bc/whole_life_jobs.h",
+      "sha256": "c47a096adc99265c7ee6aa598b535202fc808c789a212a610ec924e67d6d06aa"
+    },
+    {
+      "path": "source/packages/whole-life-jobs/migrations/0010-whole-life.sql",
+      "original_path": "packages/whole-life-jobs/migrations/0010-whole-life.sql",
+      "sha256": "3549cf5b575e363a3f15a73e8d3ced0d89c5f9bf9d9d925298369f0fffac999a"
+    },
+    {
+      "path": "source/packages/whole-life-jobs/migrations/0011-whole-life-imports.sql",
+      "original_path": "packages/whole-life-jobs/migrations/0011-whole-life-imports.sql",
+      "sha256": "da23309f4b96a6886aeef2b99ce85a18c0bd0bb928842173f949ea86b88f9663"
+    },
+    {
+      "path": "source/packages/whole-life-jobs/src/calculation.c",
+      "original_path": "packages/whole-life-jobs/src/calculation.c",
+      "sha256": "dc188698a8c702d001e46e5c04b1c39146bc9e090fab3e4aac80bf8e37d794ba"
+    },
+    {
+      "path": "source/packages/whole-life-jobs/src/comparison.c",
+      "original_path": "packages/whole-life-jobs/src/comparison.c",
+      "sha256": "512de1442cf56dd62cb604673f23bd21807509b71f084f8c6b63bfa7717454b5"
+    },
+    {
+      "path": "source/packages/whole-life-jobs/src/import.c",
+      "original_path": "packages/whole-life-jobs/src/import.c",
+      "sha256": "4de8f2677b9642c907e85fa0a178bb2cdf1d06cdd1787d7b0ad09a1fa32e0d86"
+    },
+    {
+      "path": "source/packages/whole-life-jobs/src/service_context.c",
+      "original_path": "packages/whole-life-jobs/src/service_context.c",
+      "sha256": "078fa9b55b01dc2046631a33dff79dcbeb4449aad854191da43c8426789ac0c1"
+    },
+    {
+      "path": "source/packages/whole-life-jobs/src/service_context.h",
+      "original_path": "packages/whole-life-jobs/src/service_context.h",
+      "sha256": "d0433b0a1eb709318a975acf26b2984d6dbfeb776171ddaccea3476989061bd0"
+    }
+  ]
+}

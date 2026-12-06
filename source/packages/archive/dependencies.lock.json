@@ -1,0 +1,33 @@
+{
+  "lock_version": "1.0.0",
+  "verified_on": "2026-11-06",
+  "dependencies": [
+    {
+      "name": "libarchive",
+      "version": "3.8.11",
+      "url": "https://www.libarchive.org/downloads/libarchive-3.8.11.tar.xz",
+      "archive": "libarchive-3.8.11.tar.xz",
+      "sha256": "a3dc0872b1b39da34dc18ef1b944f0f11ffd37425d70ae04be679279f1cf43d2",
+      "digest_provenance": "Exact downloaded bytes match primary-upstream SHA2-256 sums over HTTPS; no release signature verified",
+      "checksums_url": "https://www.libarchive.org/downloads/libarchive-3.8.11.tar.xz.sums.txt",
+      "upstream": "https://www.libarchive.org/",
+      "license": "BSD-2-Clause with bundled licenses retained",
+      "source_derivation": {
+        "id": "zip-deflate-fatal-cleanup-v1",
+        "path": "libarchive/archive_write_set_format_zip.c",
+        "upstream_file_sha256": "5c6abfb7ca6f6b601736b75dc07cfe1d851e08e6b09d58eb2ce2fcb0c9f77f27",
+        "derived_file_sha256": "6d3c9a577d54c5bac75a6d56945cc5d1e3c824e5650f1241030b6883ea263afb",
+        "description": "Release initialized deflate stream on fatal ZIP output cleanup; normal ended streams have NULL state."
+      }
+    }
+  ],
+  "application_profile": {
+    "ordinary_zip": "stored",
+    "verified_average_v2_zip": "deflate6",
+    "enabled_optional_backends": [
+      "ZLIB"
+    ],
+    "all_other_optional_backends": "OFF",
+    "zlib_provenance": "Existing application build/runtime dependency; exact platform headers/library/version retained in native/image evidence"
+  }
+}
